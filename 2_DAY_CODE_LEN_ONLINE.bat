@@ -22,7 +22,7 @@ echo [*] Dang dong goi tat ca thay doi code local...
 
 echo.
 echo [*] Dang day code len GitHub (main)...
-"C:\Program Files\Git\cmd\git.exe" push origin main
+"C:\Program Files\Git\cmd\git.exe" push -u origin main
 
 echo.
 echo ========================================================
