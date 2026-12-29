@@ -60,21 +60,41 @@ class PostgresDriver {
     this.pool = new pg.Pool({
       connectionString: cleanUrl,
       ssl: useSsl ? { rejectUnauthorized: false } : false,
-      max: 10
+      max: 5,
+      idleTimeoutMillis: 20000,
+      connectionTimeoutMillis: 15000
+    });
+    // Critical for Neon Serverless: prevent process crash when Neon closes idle sockets on scale-to-zero
+    this.pool.on('error', (err) => {
+      console.warn('[PG Pool] Idle connection closed by server (auto-recovering):', err?.message || err);
     });
     this.dialect = 'postgres';
   }
-  async exec(sql) { await this.pool.query(sql); }
+  async _queryWithRetry(sql, params) {
+    try {
+      return await (params ? this.pool.query(sql, params) : this.pool.query(sql));
+    } catch (err) {
+      const code = err?.code || '';
+      const msg = String(err?.message || '');
+      const transient = code === '57P01' || code === '57P02' || code === '57P03' ||
+        code === 'ECONNRESET' || code === 'ETIMEDOUT' ||
+        /Connection terminated|terminating connection|timeout/i.test(msg);
+      if (!transient) throw err;
+      await new Promise((r) => setTimeout(r, 800));
+      return params ? this.pool.query(sql, params) : this.pool.query(sql);
+    }
+  }
+  async exec(sql) { await this._queryWithRetry(sql); }
   async get(sql, params = []) {
-    const res = await this.pool.query(toPgParams(sql), params);
+    const res = await this._queryWithRetry(toPgParams(sql), params);
     return res.rows[0] || null;
   }
   async all(sql, params = []) {
-    const res = await this.pool.query(toPgParams(sql), params);
+    const res = await this._queryWithRetry(toPgParams(sql), params);
     return res.rows;
   }
   async run(sql, params = []) {
-    return this.pool.query(toPgParams(sql), params);
+    return this._queryWithRetry(toPgParams(sql), params);
   }
   async close() { await this.pool.end(); }
 }

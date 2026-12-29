@@ -665,6 +665,10 @@ export async function createApp(options = {}) {
 // Start server directly when run as main module
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === __filename;
 if (isMain) {
+  process.on('unhandledRejection', (err) => {
+    console.error('[VietEng UnhandledRejection]', err);
+  });
+
   const port = Number.parseInt(process.env.PORT || '3000', 10);
   const host = process.env.HOST || '0.0.0.0';
   const { app, appDb } = await createApp();
