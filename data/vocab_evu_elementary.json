@@ -1,0 +1,4284 @@
+{
+  "curriculum": "Cambridge English Vocabulary in Use – Elementary (A1–A2) & Oxford 3000",
+  "version": "2.0",
+  "units": [
+    {
+      "id": "evu_01",
+      "order": 1,
+      "title_en": "Unit 1 · The family",
+      "title_vi": "Gia đình",
+      "cefr": "A1",
+      "source": "Cambridge EVU Elementary • Unit 1",
+      "description_vi": "Từ vựng cốt lõi về thành viên gia đình, họ hàng và cách giới thiệu người thân chuẩn Cambridge A1.",
+      "context_title": "Meet Minh's Family",
+      "context_en": "My name is Minh and I live in Da Nang with my parents and my younger sister. My grandparents live nearby, so we visit them every Sunday. My uncle is a doctor and my aunt is a teacher. Their son is my favourite cousin, and we often play football together. Last month, my older brother got married, so now I have a very kind sister-in-law. Next week, all our relatives will gather to celebrate my grandmother's birthday.",
+      "context_vi": "Tên tôi là Minh và tôi sống ở Đà Nẵng cùng bố mẹ và em gái. Ông bà tôi sống gần đó nên chúng tôi sang thăm ông bà mỗi Chủ nhật. Chú tôi là bác sĩ còn cô tôi là giáo viên. Con trai của họ là anh họ thân thiết nhất của tôi, và chúng tôi thường đá bóng cùng nhau. Tháng trước anh trai tôi đã kết hôn nên giờ tôi có một chị dâu rất tốt bụng. Tuần tới tất cả họ hàng sẽ tụ họp để mừng sinh nhật bà ngoại tôi.",
+      "words": [
+        {
+          "id": "evu01_13",
+          "word": "mother",
+          "ipa_uk": "/ˈmʌð.ər/",
+          "ipa_us": "/ˈmʌð.ɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "mẹ, má",
+          "definition_en": "A female parent of a child or animal.",
+          "example_en": "My mother wakes up early to prepare breakfast for the whole family.",
+          "example_vi": "Mẹ tôi dậy sớm để chuẩn bị bữa sáng cho cả gia đình.",
+          "collocations": [
+            "mother tongue (tiếng mẹ đẻ)",
+            "single mother"
+          ],
+          "synonyms": [
+            "mum (UK)",
+            "mom (US)"
+          ],
+          "word_family": [
+            "motherhood (n.)"
+          ],
+          "usage_note_vi": "Âm giữa là /ð/ (đặt nhẹ đầu lưỡi giữa hai răng, rung cổ họng)."
+        },
+        {
+          "id": "evu01_14",
+          "word": "father",
+          "ipa_uk": "/ˈfɑː.ðər/",
+          "ipa_us": "/ˈfɑː.ðɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "bố, cha, ba",
+          "definition_en": "A male parent of a child.",
+          "example_en": "My father teaches mathematics at a local high school.",
+          "example_vi": "Bố tôi dạy môn toán ở một trường cấp ba địa phương.",
+          "collocations": [
+            "father-in-law",
+            "like father, like son"
+          ],
+          "synonyms": [
+            "dad",
+            "daddy"
+          ],
+          "word_family": [
+            "fatherhood (n.)"
+          ],
+          "usage_note_vi": "Nguyên âm /ɑː/ dài, mở miệng rộng trước khi sang âm /ð/."
+        },
+        {
+          "id": "evu01_15",
+          "word": "brother",
+          "ipa_uk": "/ˈbrʌð.ər/",
+          "ipa_us": "/ˈbrʌð.ɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "anh trai, em trai",
+          "definition_en": "A boy or man who has the same parents as you.",
+          "example_en": "My older brother helps me practice English speaking every night.",
+          "example_vi": "Anh trai tôi giúp tôi luyện nói tiếng Anh mỗi tối.",
+          "collocations": [
+            "older brother",
+            "younger brother",
+            "twin brother"
+          ],
+          "synonyms": [
+            "sibling"
+          ],
+          "word_family": [
+            "brotherhood (n.)"
+          ],
+          "usage_note_vi": "Tiếng Anh phân biệt anh/em trai bằng \"older/elder brother\" và \"younger brother\"."
+        },
+        {
+          "id": "evu01_16",
+          "word": "sister",
+          "ipa_uk": "/ˈsɪs.tər/",
+          "ipa_us": "/ˈsɪs.tɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "chị gái, em gái",
+          "definition_en": "A girl or woman who has the same parents as you.",
+          "example_en": "My younger sister enjoys drawing animals in her notebook.",
+          "example_vi": "Em gái tôi thích vẽ các con vật vào sổ tay của bé.",
+          "collocations": [
+            "older sister",
+            "younger sister",
+            "little sister"
+          ],
+          "synonyms": [
+            "sibling"
+          ],
+          "word_family": [
+            "sisterhood (n.)"
+          ],
+          "usage_note_vi": "Dùng \"older/elder sister\" (chị gái) và \"younger/little sister\" (em gái)."
+        },
+        {
+          "id": "evu01_17",
+          "word": "son",
+          "ipa_uk": "/sʌn/",
+          "ipa_us": "/sʌn/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "con trai",
+          "definition_en": "Your male child.",
+          "example_en": "Their son won first prize in the school science competition.",
+          "example_vi": "Con trai của họ đã giành giải nhất cuộc thi khoa học ở trường.",
+          "collocations": [
+            "only son",
+            "eldest son",
+            "son-in-law (con rể)"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "grandson (cháu trai)"
+          ],
+          "usage_note_vi": "Đồng âm hoàn toàn với \"sun\" (mặt trời): đều đọc là /sʌn/."
+        },
+        {
+          "id": "evu01_18",
+          "word": "daughter",
+          "ipa_uk": "/ˈdɔː.tər/",
+          "ipa_us": "/ˈdɑː.t̬ɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "con gái",
+          "definition_en": "Your female child.",
+          "example_en": "They are very proud of their daughter.",
+          "example_vi": "Họ rất tự hào về cô con gái của mình.",
+          "collocations": [
+            "eldest daughter",
+            "daughter-in-law (con dâu)"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "granddaughter (cháu gái)"
+          ],
+          "usage_note_vi": "Cụm \"gh\" hoàn toàn CÂM -> đọc là /ˈdɔː.tər/."
+        },
+        {
+          "id": "evu01_19",
+          "word": "husband",
+          "ipa_uk": "/ˈhʌz.bənd/",
+          "ipa_us": "/ˈhʌz.bənd/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "chồng",
+          "definition_en": "The man that a woman is married to.",
+          "example_en": "Her husband works as a civil engineer in Da Nang.",
+          "example_vi": "Chồng cô ấy làm kỹ sư xây dựng ở Đà Nẵng.",
+          "collocations": [
+            "husband and wife",
+            "loving husband"
+          ],
+          "synonyms": [
+            "spouse (vợ/chồng)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Chữ \"s\" đọc là /z/: /ˈhʌz.bənd/."
+        },
+        {
+          "id": "evu01_20",
+          "word": "wife",
+          "ipa_uk": "/waɪf/",
+          "ipa_us": "/waɪf/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "vợ",
+          "definition_en": "The woman that a man is married to.",
+          "example_en": "He and his wife met while studying at university.",
+          "example_vi": "Anh ấy và vợ gặp nhau khi đang học đại học.",
+          "collocations": [
+            "husband and wife",
+            "housewife"
+          ],
+          "synonyms": [
+            "spouse"
+          ],
+          "word_family": [
+            "wives (số nhiều)"
+          ],
+          "usage_note_vi": "Số nhiều bất quy tắc: đổi \"fe\" thành \"ves\" -> \"wives\" (/waɪvz/)."
+        },
+        {
+          "id": "evu01_21",
+          "word": "grandfather",
+          "ipa_uk": "/ˈɡræn.fɑː.ðər/",
+          "ipa_us": "/ˈɡræn.fɑː.ðɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "ông (nội / ngoại)",
+          "definition_en": "The father of your mother or father.",
+          "example_en": "My grandfather grows roses and bonsai trees in our garden.",
+          "example_vi": "Ông tôi trồng hoa hồng và cây cảnh trong vườn nhà.",
+          "collocations": [
+            "maternal grandfather",
+            "paternal grandfather"
+          ],
+          "synonyms": [
+            "grandpa",
+            "granddad"
+          ],
+          "word_family": [
+            "grandparents (pl.)"
+          ],
+          "usage_note_vi": "Âm \"d\" trong \"grand\" thường đọc rất nhẹ hoặc lược khi nói tự nhiên."
+        },
+        {
+          "id": "evu01_22",
+          "word": "grandmother",
+          "ipa_uk": "/ˈɡræn.mʌð.ər/",
+          "ipa_us": "/ˈɡræn.mʌð.ɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "bà (nội / ngoại)",
+          "definition_en": "The mother of your mother or father.",
+          "example_en": "My grandmother tells wonderful stories about her childhood.",
+          "example_vi": "Bà tôi kể những câu chuyện tuyệt vời về tuổi thơ của bà.",
+          "collocations": [
+            "maternal grandmother",
+            "paternal grandmother"
+          ],
+          "synonyms": [
+            "grandma",
+            "granny"
+          ],
+          "word_family": [
+            "grandparents (pl.)"
+          ],
+          "usage_note_vi": "Cách gọi thân mật phổ biến nhất là \"Grandma\" (/ˈɡræn.mɑː/)."
+        },
+        {
+          "id": "evu01_01",
+          "word": "parents",
+          "ipa_uk": "/ˈpeə.rənts/",
+          "ipa_us": "/ˈper.ənts/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "bố mẹ, cha mẹ",
+          "definition_en": "Your mother and father together.",
+          "example_en": "My parents live in a quiet town near the sea.",
+          "example_vi": "Bố mẹ tôi sống ở một thị trấn yên bình gần biển.",
+          "collocations": [
+            "both parents",
+            "single parent",
+            "meet someone's parents"
+          ],
+          "synonyms": [
+            "mother and father",
+            "mum and dad"
+          ],
+          "word_family": [
+            "parent (n.)",
+            "parental (adj.)",
+            "parenting (n.)"
+          ],
+          "usage_note_vi": "Luôn dùng số nhiều 'parents' khi nói cả bố lẫn mẹ. 'a parent' chỉ nói một trong hai người."
+        },
+        {
+          "id": "evu01_02",
+          "word": "grandparents",
+          "ipa_uk": "/ˈɡræn.peə.rənts/",
+          "ipa_us": "/ˈɡræn.per.ənts/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "ông bà (nội/ngoại)",
+          "definition_en": "The parents of your mother or father.",
+          "example_en": "We always visit our grandparents during Tet holiday.",
+          "example_vi": "Chúng tôi luôn về thăm ông bà vào dịp Tết.",
+          "collocations": [
+            "maternal grandparents (ông bà ngoại)",
+            "paternal grandparents (ông bà nội)"
+          ],
+          "synonyms": [
+            "grandfather and grandmother"
+          ],
+          "word_family": [
+            "grandfather (n.)",
+            "grandmother (n.)",
+            "grandchild (n.)"
+          ],
+          "usage_note_vi": "Tiếng Anh không tách riêng từ ông bà nội/ngoại như tiếng Việt; chỉ thêm 'paternal' (nội) hoặc 'maternal' (ngoại) khi cần phân biệt rõ."
+        },
+        {
+          "id": "evu01_03",
+          "word": "relative",
+          "ipa_uk": "/ˈrel.ə.tɪv/",
+          "ipa_us": "/ˈrel.ə.t̬ɪv/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "họ hàng, người thân",
+          "definition_en": "A member of your family, especially one outside your immediate home.",
+          "example_en": "All my relatives came to my sister's wedding.",
+          "example_vi": "Tất cả họ hàng của tôi đều đến dự đám cưới chị gái tôi.",
+          "collocations": [
+            "close relative",
+            "distant relative",
+            "visit relatives"
+          ],
+          "synonyms": [
+            "relation",
+            "family member"
+          ],
+          "word_family": [
+            "relate (v.)",
+            "relationship (n.)",
+            "related (adj.)"
+          ],
+          "usage_note_vi": "Người Việt hay nhầm phát âm thành /ri-lây-típ/. Trọng âm rơi vào âm tiết 1: /ˈrel.ə.tɪv/."
+        },
+        {
+          "id": "evu01_04",
+          "word": "cousin",
+          "ipa_uk": "/ˈkʌz.ən/",
+          "ipa_us": "/ˈkʌz.ən/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "anh/chị/em họ",
+          "definition_en": "A child of your uncle or aunt.",
+          "example_en": "My cousin Lan studies architecture in Ho Chi Minh City.",
+          "example_vi": "Chị họ Lan của tôi học kiến trúc ở TP. Hồ Chí Minh.",
+          "collocations": [
+            "first cousin",
+            "distant cousin",
+            "stay with a cousin"
+          ],
+          "synonyms": [
+            "relative"
+          ],
+          "word_family": [
+            "cousins (pl.)"
+          ],
+          "usage_note_vi": "Chữ 'ou' đọc là /ʌ/ (như 'cơ-zần'), KHÔNG đọc là /kau-zin/. Dùng chung cho cả nam và nữ."
+        },
+        {
+          "id": "evu01_05",
+          "word": "uncle",
+          "ipa_uk": "/ˈʌŋ.kəl/",
+          "ipa_us": "/ˈʌŋ.kəl/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "chú, bác trai, cậu, dượng",
+          "definition_en": "The brother of your mother or father, or the husband of your aunt.",
+          "example_en": "My uncle taught me how to ride a bicycle.",
+          "example_vi": "Chú tôi đã dạy tôi cách đi xe đạp.",
+          "collocations": [
+            "great-uncle",
+            "uncle and aunt"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "aunt (n.)"
+          ],
+          "usage_note_vi": "Dùng chung cho chú, bác trai, cậu, dượng trong tiếng Việt."
+        },
+        {
+          "id": "evu01_06",
+          "word": "aunt",
+          "ipa_uk": "/ɑːnt/",
+          "ipa_us": "/ænt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "cô, dì, bác gái, thím, mợ",
+          "definition_en": "The sister of your mother or father, or the wife of your uncle.",
+          "example_en": "My aunt makes the best pho in the family.",
+          "example_vi": "Cô tôi nấu phở ngon nhất nhà.",
+          "collocations": [
+            "great-aunt",
+            "favourite aunt"
+          ],
+          "synonyms": [
+            "auntie (thân mật)"
+          ],
+          "word_family": [
+            "uncle (n.)"
+          ],
+          "usage_note_vi": "Giọng Anh-Anh đọc /ɑːnt/, giọng Anh-Mỹ thường đọc /ænt/ (giống từ 'ant' - con kiến)."
+        },
+        {
+          "id": "evu01_07",
+          "word": "nephew",
+          "ipa_uk": "/ˈnef.juː/",
+          "ipa_us": "/ˈnef.juː/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "cháu trai (con của anh/chị/em)",
+          "definition_en": "A son of your brother or sister.",
+          "example_en": "My nephew is five years old and loves dinosaurs.",
+          "example_vi": "Cháu trai tôi năm tuổi và rất thích khủng long.",
+          "collocations": [
+            "nieces and nephews"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "niece (n. - cháu gái)"
+          ],
+          "usage_note_vi": "Phân biệt với 'grandson' (cháu trai gọi bằng ông/bà). 'Nephew' là cháu gọi bằng cô/dì/chú/bác/cậu."
+        },
+        {
+          "id": "evu01_08",
+          "word": "niece",
+          "ipa_uk": "/niːs/",
+          "ipa_us": "/niːs/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "cháu gái (con của anh/chị/em)",
+          "definition_en": "A daughter of your brother or sister.",
+          "example_en": "I bought a storybook for my little niece.",
+          "example_vi": "Tôi đã mua một quyển truyện cho cô cháu gái nhỏ của mình.",
+          "collocations": [
+            "my eldest niece",
+            "nieces and nephews"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "nephew (n.)"
+          ],
+          "usage_note_vi": "Đọc âm /iː/ dài giống 'nice' không phải! Đọc là /niːs/ (như 'nít-x'), khác với 'nice' /naɪs/."
+        },
+        {
+          "id": "evu01_09",
+          "word": "sibling",
+          "ipa_uk": "/ˈsɪb.lɪŋ/",
+          "ipa_us": "/ˈsɪb.lɪŋ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "anh/chị/em ruột",
+          "definition_en": "A brother or sister.",
+          "example_en": "Do you have any siblings, or are you an only child?",
+          "example_vi": "Bạn có anh chị em ruột nào không, hay bạn là con một?",
+          "collocations": [
+            "older sibling",
+            "younger sibling",
+            "sibling rivalry"
+          ],
+          "synonyms": [
+            "brother or sister"
+          ],
+          "word_family": [
+            "siblings (pl.)"
+          ],
+          "usage_note_vi": "Từ cực kỳ hữu ích khi hỏi chung 'anh chị em ruột' thay vì nói dài dòng 'brothers or sisters'."
+        },
+        {
+          "id": "evu01_10",
+          "word": "only child",
+          "ipa_uk": "/ˌəʊn.li ˈtʃaɪld/",
+          "ipa_us": "/ˌoʊn.li ˈtʃaɪld/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "con một",
+          "definition_en": "A child who has no brothers or sisters.",
+          "example_en": "Nam is an only child, so he spends a lot of time reading.",
+          "example_vi": "Nam là con một nên cậu ấy dành nhiều thời gian đọc sách.",
+          "collocations": [
+            "be an only child",
+            "grow up as an only child"
+          ],
+          "synonyms": [
+            "single child"
+          ],
+          "word_family": [
+            "child (n.)",
+            "children (pl.)",
+            "childhood (n.)"
+          ],
+          "usage_note_vi": "Luôn dùng mạo từ 'an': 'an only child', KHÔNG dùng 'a only child'."
+        },
+        {
+          "id": "evu01_11",
+          "word": "get married",
+          "ipa_uk": "/ɡet ˈmær.id/",
+          "ipa_us": "/ɡet ˈmer.id/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "kết hôn, lập gia đình",
+          "definition_en": "To become the husband or wife of someone.",
+          "example_en": "My older brother got married last month.",
+          "example_vi": "Anh trai tôi đã kết hôn vào tháng trước.",
+          "collocations": [
+            "get married to someone",
+            "be married to someone"
+          ],
+          "synonyms": [
+            "marry",
+            "tie the knot"
+          ],
+          "word_family": [
+            "marry (v.)",
+            "marriage (n.)",
+            "married (adj.)"
+          ],
+          "usage_note_vi": "Nói kết hôn VỚI ai: dùng 'get married TO someone' (KHÔNG dùng 'married WITH'). Nhưng động từ 'marry' đi trực tiếp: 'He married Hoa'."
+        },
+        {
+          "id": "evu01_12",
+          "word": "sister-in-law",
+          "ipa_uk": "/ˈsɪs.tər.ɪn.lɔː/",
+          "ipa_us": "/ˈsɪs.tɚ.ɪn.lɑː/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "chị dâu / em dâu / chị em chồng hoặc vợ",
+          "definition_en": "The wife of your brother, or the sister of your husband or wife.",
+          "example_en": "My sister-in-law is a very friendly nurse.",
+          "example_vi": "Chị dâu tôi là một y tá rất thân thiện.",
+          "collocations": [
+            "mother-in-law",
+            "father-in-law",
+            "brother-in-law"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "in-laws (n. pl. - nhà chồng/nhà vợ)"
+          ],
+          "usage_note_vi": "Khi chuyển sang số nhiều, thêm 's' vào từ đầu: 'sisters-in-law', KHÔNG phải 'sister-in-laws'."
+        }
+      ]
+    },
+    {
+      "id": "evu_02_life",
+      "order": 2,
+      "title_en": "Unit 2 · Birth, marriage and death",
+      "title_vi": "Sinh, cưới, tang & Các mốc cuộc đời",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Unit 2",
+      "description_vi": "Từ vựng diễn đạt các sự kiện quan trọng trong vòng đời con người: ra đời, trưởng thành, kết hôn, kỷ niệm.",
+      "context_title": "Celebrating Life Milestones",
+      "context_en": "Our family has many happy memories. My cousin was born in April, and she grew up in Hue. Two years ago, she got engaged to her university classmate, and they held a warm wedding ceremony in a garden. Over two hundred guests came to congratulate the bride and groom. Next month, my grandparents will celebrate their fiftieth wedding anniversary.",
+      "context_vi": "Gia đình tôi có rất nhiều kỷ niệm hạnh phúc. Chị họ tôi sinh vào tháng Tư và lớn lên ở Huế. Hai năm trước chị ấy đính hôn với bạn đại học và tổ chức lễ cưới ấm cúng trong vườn. Hơn hai trăm khách mời đến chúc mừng cô dâu chú rể. Tháng tới ông bà tôi sẽ kỷ niệm 50 năm ngày cưới.",
+      "words": [
+        {
+          "id": "evu02l_01",
+          "word": "be born",
+          "ipa_uk": "/biː bɔːn/",
+          "ipa_us": "/biː bɔːrn/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "được sinh ra",
+          "definition_en": "To come out of your mother's body and start life.",
+          "example_en": "I was born in Hanoi in 2005.",
+          "example_vi": "Tôi sinh ra ở Hà Nội vào năm 2005.",
+          "collocations": [
+            "be born in + năm/nơi",
+            "be born on + ngày"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "birth (n.)",
+            "birthday (n.)"
+          ],
+          "usage_note_vi": "LỖI KINH ĐIỂN: Luôn dùng dạng bị động quá khứ \"WAS/WERE born\" (KHÔNG nói \"I born in...\")."
+        },
+        {
+          "id": "evu02l_02",
+          "word": "grow up",
+          "ipa_uk": "/ɡrəʊ ʌp/",
+          "ipa_us": "/ɡroʊ ʌp/",
+          "pos": "phrasal v.",
+          "cefr": "A1",
+          "meaning_vi": "lớn lên, trưởng thành",
+          "definition_en": "To gradually become an adult.",
+          "example_en": "She grew up in a peaceful coastal village.",
+          "example_vi": "Cô ấy lớn lên ở một ngôi làng ven biển yên bình.",
+          "collocations": [
+            "grow up in",
+            "grown-up (người lớn)"
+          ],
+          "synonyms": [
+            "mature"
+          ],
+          "word_family": [
+            "grow - grew - grown"
+          ],
+          "usage_note_vi": "\"Grow up\" là lớn lên ở đâu; \"bring up\" là nuôi nấng con cái."
+        },
+        {
+          "id": "evu02l_03",
+          "word": "wedding",
+          "ipa_uk": "/ˈwed.ɪŋ/",
+          "ipa_us": "/ˈwed.ɪŋ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "đám cưới, lễ cưới",
+          "definition_en": "A marriage ceremony and the celebration after it.",
+          "example_en": "They invited all their friends to the wedding.",
+          "example_vi": "Họ đã mời tất cả bạn bè đến dự đám cưới.",
+          "collocations": [
+            "wedding ceremony",
+            "wedding dress",
+            "wedding anniversary"
+          ],
+          "synonyms": [
+            "marriage ceremony"
+          ],
+          "word_family": [
+            "wed (v.)"
+          ],
+          "usage_note_vi": "\"Wedding\" là ngày lễ cưới; \"marriage\" là cuộc sống hôn nhân lâu dài."
+        },
+        {
+          "id": "evu02l_04",
+          "word": "bride",
+          "ipa_uk": "/braɪd/",
+          "ipa_us": "/braɪd/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "cô dâu",
+          "definition_en": "A woman on her wedding day.",
+          "example_en": "The bride looked radiant in her white ao dai.",
+          "example_vi": "Cô dâu trông thật rạng rỡ trong tà áo dài trắng.",
+          "collocations": [
+            "bride and groom",
+            "bridesmaid (phù dâu)"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "bridal (adj.)"
+          ],
+          "usage_note_vi": "Cặp từ luôn đi cùng: \"bride and groom\" (cô dâu và chú rể)."
+        },
+        {
+          "id": "evu02l_05",
+          "word": "groom",
+          "ipa_uk": "/ɡruːm/",
+          "ipa_us": "/ɡruːm/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "chú rể",
+          "definition_en": "A man on his wedding day.",
+          "example_en": "The groom smiled warmly as he welcomed the guests.",
+          "example_vi": "Chú rể mỉm cười ấm áp khi chào đón khách mời.",
+          "collocations": [
+            "bride and groom"
+          ],
+          "synonyms": [
+            "bridegroom"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Dạng đầy đủ là \"bridegroom\", giao tiếp hằng ngày dùng gọn \"groom\"."
+        },
+        {
+          "id": "evu02l_06",
+          "word": "get engaged",
+          "ipa_uk": "/ɡet ɪnˈɡeɪdʒd/",
+          "ipa_us": "/ɡet ɪnˈɡeɪdʒd/",
+          "pos": "v. phrase",
+          "cefr": "A2",
+          "meaning_vi": "đính hôn",
+          "definition_en": "To formally agree to marry someone.",
+          "example_en": "They got engaged after dating for three years.",
+          "example_vi": "Họ đã đính hôn sau ba năm hẹn hò.",
+          "collocations": [
+            "get engaged to someone",
+            "engagement ring"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "engagement (n.)"
+          ],
+          "usage_note_vi": "Đính hôn VỚI ai dùng giới từ \"TO\": \"engaged TO him\" (không dùng \"with\")."
+        },
+        {
+          "id": "evu02l_07",
+          "word": "anniversary",
+          "ipa_uk": "/ˌæn.ɪˈvɜː.sər.i/",
+          "ipa_us": "/ˌæn.əˈvɝː.sɚ.i/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "ngày kỷ niệm (hằng năm)",
+          "definition_en": "The date on which an important event happened in a previous year.",
+          "example_en": "My parents celebrated their 25th wedding anniversary yesterday.",
+          "example_vi": "Hôm qua bố mẹ tôi kỷ niệm 25 năm ngày cưới.",
+          "collocations": [
+            "wedding anniversary",
+            "celebrate an anniversary"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Trọng âm rơi vào âm tiết thứ 3: /ˌæn.əˈvɝː.sɚ.i/."
+        },
+        {
+          "id": "evu02l_08",
+          "word": "celebrate",
+          "ipa_uk": "/ˈsel.ə.breɪt/",
+          "ipa_us": "/ˈsel.ə.breɪt/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "ăn mừng, tổ chức kỷ niệm",
+          "definition_en": "To do something enjoyable for a special occasion.",
+          "example_en": "How do you usually celebrate Lunar New Year?",
+          "example_vi": "Bạn thường ăn mừng Tết Nguyên Đán như thế nào?",
+          "collocations": [
+            "celebrate a birthday",
+            "celebrate success"
+          ],
+          "synonyms": [
+            "mark an occasion"
+          ],
+          "word_family": [
+            "celebration (n.)"
+          ],
+          "usage_note_vi": "Trọng âm âm 1: /ˈsel.ə.breɪt/."
+        },
+        {
+          "id": "evu02l_09",
+          "word": "honeymoon",
+          "ipa_uk": "/ˈhʌn.i.muːn/",
+          "ipa_us": "/ˈhʌn.i.muːn/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "tuần trăng mật",
+          "definition_en": "A holiday taken by a couple immediately after their wedding.",
+          "example_en": "They went to Da Lat for their honeymoon.",
+          "example_vi": "Họ đi Đà Lạt để hưởng tuần trăng mật.",
+          "collocations": [
+            "go on honeymoon",
+            "honeymoon trip"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Ghép từ \"honey\" (mật ong) + \"moon\" (trăng)."
+        },
+        {
+          "id": "evu02l_10",
+          "word": "divorced",
+          "ipa_uk": "/dɪˈvɔːst/",
+          "ipa_us": "/dɪˈvɔːrst/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "đã ly hôn",
+          "definition_en": "No longer married because the marriage has legally ended.",
+          "example_en": "His parents got divorced when he was ten.",
+          "example_vi": "Bố mẹ cậu ấy đã ly hôn khi cậu ấy mười tuổi.",
+          "collocations": [
+            "get divorced",
+            "be divorced"
+          ],
+          "synonyms": [
+            "separated (ly thân)"
+          ],
+          "word_family": [
+            "divorce (n., v.)"
+          ],
+          "usage_note_vi": "Đi với động từ \"get divorced\" (hành động) hoặc \"be divorced\" (trạng thái)."
+        },
+        {
+          "id": "evu02l_11",
+          "word": "retire",
+          "ipa_uk": "/rɪˈtaɪər/",
+          "ipa_us": "/rɪˈtaɪr/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "nghỉ hưu",
+          "definition_en": "To stop working permanently, usually because of age.",
+          "example_en": "My grandfather retired from teaching at age sixty.",
+          "example_vi": "Ông tôi nghỉ hưu nghề giáo ở tuổi sáu mươi.",
+          "collocations": [
+            "retire from work",
+            "early retirement"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "retirement (n.)",
+            "retired (adj.)"
+          ],
+          "usage_note_vi": "Trạng thái đã nghỉ hưu: \"He is retired\"."
+        },
+        {
+          "id": "evu02l_12",
+          "word": "funeral",
+          "ipa_uk": "/ˈfjuː.nər.əl/",
+          "ipa_us": "/ˈfjuː.nɚ.əl/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "đám tang, lễ tang",
+          "definition_en": "A ceremony for burying or cremating a dead person.",
+          "example_en": "Many neighbours attended the old teacher's funeral to pay respect.",
+          "example_vi": "Nhiều hàng xóm đến dự tang lễ thầy giáo cũ để bày tỏ lòng kính trọng.",
+          "collocations": [
+            "attend a funeral",
+            "funeral service"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Trọng âm âm 1: /ˈfjuː.nɚ.əl/."
+        }
+      ]
+    },
+    {
+      "id": "evu_02",
+      "order": 3,
+      "title_en": "Unit 3 · Parts of the body & Appearance",
+      "title_vi": "Bộ phận cơ thể & Ngoại hình",
+      "cefr": "A1",
+      "source": "Cambridge EVU Elementary • Units 3 & 5",
+      "description_vi": "Từ vựng miêu tả cơ thể, khuôn mặt và ngoại hình cơ bản trong giao tiếp hằng ngày.",
+      "context_title": "Describing My Best Friend",
+      "context_en": "My best friend Huy is tall and slim with short straight hair. He has broad shoulders because he swims every morning. Yesterday he hurt his knee during basketball practice, so he rested his leg at home. Even when he is tired, he has a warm smile and bright eyes. His younger sister is quite different: she is medium height, has curly hair, and always wears glasses.",
+      "context_vi": "Bạn thân Huy của tôi cao và mảnh khảnh với mái tóc ngắn thẳng. Cậu ấy có bờ vai rộng vì sáng nào cũng đi bơi. Hôm qua cậu ấy bị đau đầu gối khi tập bóng rổ nên ở nhà nghỉ ngơi cho chân đỡ mỏi. Ngay cả khi mệt, cậu ấy vẫn có nụ cười ấm áp và đôi mắt sáng. Em gái cậu ấy thì khá khác: cô bé cao trung bình, tóc xoăn và luôn đeo kính.",
+      "words": [
+        {
+          "id": "evu02_01",
+          "word": "shoulder",
+          "ipa_uk": "/ˈʃəʊl.dər/",
+          "ipa_us": "/ˈʃoʊl.dɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "vai",
+          "definition_en": "One of the two parts of the body at each side of the neck where the arms join.",
+          "example_en": "He carried a heavy backpack on his shoulder.",
+          "example_vi": "Cậu ấy đeo một chiếc ba lô nặng trên vai.",
+          "collocations": [
+            "broad shoulders",
+            "shrug your shoulders",
+            "look over your shoulder"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "shoulder (v. - gánh vác)"
+          ],
+          "usage_note_vi": "Chú ý âm đầu là /ʃ/ (sh nặng), đọc giống 'sâu-đờ', không đọc là 'sâu-đờ' nhẹ."
+        },
+        {
+          "id": "evu02_02",
+          "word": "stomach",
+          "ipa_uk": "/ˈstʌm.ək/",
+          "ipa_us": "/ˈstʌm.ək/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "bụng, dạ dày",
+          "definition_en": "The organ inside your body where food goes after you eat it.",
+          "example_en": "Do not drink strong coffee on an empty stomach.",
+          "example_vi": "Đừng uống cà phê đặc khi bụng đói.",
+          "collocations": [
+            "empty stomach",
+            "stomach ache",
+            "upset stomach"
+          ],
+          "synonyms": [
+            "belly",
+            "tummy (thân mật)"
+          ],
+          "word_family": [
+            "stomachache (n.)"
+          ],
+          "usage_note_vi": "Đuôi '-ch' trong từ này đọc là /k/ (/ˈstʌm.ək/), KHÔNG đọc là /tʃ/."
+        },
+        {
+          "id": "evu02_03",
+          "word": "knee",
+          "ipa_uk": "/niː/",
+          "ipa_us": "/niː/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "đầu gối",
+          "definition_en": "The middle joint of the leg that allows it to bend.",
+          "example_en": "She fell off her bike and hurt her left knee.",
+          "example_vi": "Cô ấy ngã xe đạp và bị đau đầu gối trái.",
+          "collocations": [
+            "bend your knees",
+            "hurt your knee",
+            "on your knees"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "kneel (v. - quỳ gối)"
+          ],
+          "usage_note_vi": "Chữ 'k' là âm câm (silent k), đọc giống hệt /niː/ (giống 'know', 'knife')."
+        },
+        {
+          "id": "evu02_04",
+          "word": "finger",
+          "ipa_uk": "/ˈfɪŋ.ɡər/",
+          "ipa_us": "/ˈfɪŋ.ɡɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "ngón tay",
+          "definition_en": "One of the long thin parts on the end of your hand.",
+          "example_en": "She wore a silver ring on her finger.",
+          "example_vi": "Cô ấy đeo một chiếc nhẫn bạc trên ngón tay.",
+          "collocations": [
+            "index finger",
+            "ring finger",
+            "cross your fingers"
+          ],
+          "synonyms": [
+            "digit"
+          ],
+          "word_family": [
+            "fingernail (n.)",
+            "fingerprint (n.)"
+          ],
+          "usage_note_vi": "Ngón chân dùng từ 'toe' (/təʊ/), ngón tay cái thường gọi riêng là 'thumb' (/θʌm/, chữ b câm)."
+        },
+        {
+          "id": "evu02_05",
+          "word": "skin",
+          "ipa_uk": "/skɪn/",
+          "ipa_us": "/skɪn/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "da, làn da",
+          "definition_en": "The natural outer layer that covers a person's or animal's body.",
+          "example_en": "Wear sunscreen to protect your skin from the sun.",
+          "example_vi": "Hãy bôi kem chống nắng để bảo vệ làn da khỏi ánh nắng.",
+          "collocations": [
+            "dry skin",
+            "fair skin",
+            "skin care"
+          ],
+          "synonyms": [
+            "complexion"
+          ],
+          "word_family": [
+            "skinny (adj. - rất gầy)"
+          ],
+          "usage_note_vi": "Là danh từ không đếm được khi nói làn da người: 'soft skin', không dùng 'a skin'."
+        },
+        {
+          "id": "evu02_06",
+          "word": "slim",
+          "ipa_uk": "/slɪm/",
+          "ipa_us": "/slɪm/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "mảnh khảnh, thon gọn (mang nghĩa khen)",
+          "definition_en": "Attractively thin.",
+          "example_en": "She stays slim by walking to work every day.",
+          "example_vi": "Cô ấy giữ dáng thon gọn nhờ đi bộ đi làm mỗi ngày.",
+          "collocations": [
+            "tall and slim",
+            "slim figure",
+            "a slim chance"
+          ],
+          "synonyms": [
+            "slender",
+            "lean"
+          ],
+          "word_family": [
+            "slimness (n.)"
+          ],
+          "usage_note_vi": "'Slim' mang nghĩa tích cực (gầy đẹp, cân đối), còn 'skinny' thường mang nghĩa tiêu cực (gầy trơ xương)."
+        },
+        {
+          "id": "evu02_07",
+          "word": "curly",
+          "ipa_uk": "/ˈkɜː.li/",
+          "ipa_us": "/ˈkɝː.li/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "xoăn (tóc)",
+          "definition_en": "Having curls or a curved shape.",
+          "example_en": "My little sister has naturally curly black hair.",
+          "example_vi": "Em gái tôi có mái tóc đen xoăn tự nhiên.",
+          "collocations": [
+            "curly hair",
+            "short curly hair"
+          ],
+          "synonyms": [
+            "wavy (gợn sóng)"
+          ],
+          "word_family": [
+            "curl (n., v.)"
+          ],
+          "usage_note_vi": "Trái nghĩa là 'straight hair' (tóc thẳng). Lưu ý: 'hair' là danh từ không đếm được trong tiếng Anh ('long hair', KHÔNG nói 'long hairs')."
+        },
+        {
+          "id": "evu02_08",
+          "word": "straight",
+          "ipa_uk": "/streɪt/",
+          "ipa_us": "/streɪt/",
+          "pos": "adj. / adv.",
+          "cefr": "A1",
+          "meaning_vi": "thẳng (tóc, đường thẳng)",
+          "definition_en": "Continuing in one direction without bending or curving.",
+          "example_en": "Go straight ahead and turn left at the traffic lights.",
+          "example_vi": "Đi thẳng về phía trước và rẽ trái ở đèn giao thông.",
+          "collocations": [
+            "straight hair",
+            "go straight ahead",
+            "a straight line"
+          ],
+          "synonyms": [
+            "direct"
+          ],
+          "word_family": [
+            "straighten (v.)"
+          ],
+          "usage_note_vi": "Chữ 'gh' câm hoàn toàn, đọc là /streɪt/."
+        },
+        {
+          "id": "evu02_09",
+          "word": "beard",
+          "ipa_uk": "/bɪəd/",
+          "ipa_us": "/bɪrd/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "râu (quai nón, râu cằm)",
+          "definition_en": "The hair that grows on a man's chin and cheeks.",
+          "example_en": "My grandfather has a neat white beard.",
+          "example_vi": "Ông tôi có bộ râu trắng gọn gàng.",
+          "collocations": [
+            "grow a beard",
+            "shave off a beard",
+            "have a beard"
+          ],
+          "synonyms": [
+            "facial hair"
+          ],
+          "word_family": [
+            "bearded (adj.)"
+          ],
+          "usage_note_vi": "Phân biệt: 'beard' (râu cằm/má) vs 'moustache' (ria mép). Đọc /bɪəd/, khác với 'bird' /bɜːd/ (con chim) và 'bear' /beə/ (con gấu)."
+        },
+        {
+          "id": "evu02_10",
+          "word": "handsome",
+          "ipa_uk": "/ˈhæn.səm/",
+          "ipa_us": "/ˈhæn.səm/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "đẹp trai, khôi ngô",
+          "definition_en": "A handsome man is physically attractive.",
+          "example_en": "He looks very handsome in his dark blue suit.",
+          "example_vi": "Anh ấy trông rất bảnh bao trong bộ vest xanh đậm.",
+          "collocations": [
+            "tall and handsome",
+            "a handsome man"
+          ],
+          "synonyms": [
+            "good-looking",
+            "attractive"
+          ],
+          "word_family": [
+            "handsomely (adv.)"
+          ],
+          "usage_note_vi": "Chữ 'd' thường câm khi phát âm tự nhiên: /ˈhæn.səm/. Chủ yếu dùng khen nam giới."
+        },
+        {
+          "id": "evu02_11",
+          "word": "medium height",
+          "ipa_uk": "/ˌmiː.di.əm ˈhaɪt/",
+          "ipa_us": "/ˌmiː.di.əm ˈhaɪt/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "chiều cao trung bình",
+          "definition_en": "Neither very tall nor very short.",
+          "example_en": "My teacher is of medium height and wears glasses.",
+          "example_vi": "Thầy giáo tôi cao trung bình và đeo kính.",
+          "collocations": [
+            "be of medium height",
+            "medium build"
+          ],
+          "synonyms": [
+            "average height"
+          ],
+          "word_family": [
+            "high (adj.)",
+            "height (n.)"
+          ],
+          "usage_note_vi": "Nói 'He is medium height' hoặc 'He is of medium height'. Lưu ý 'height' đọc là /haɪt/, không đọc /hết/."
+        },
+        {
+          "id": "evu02_12",
+          "word": "glasses",
+          "ipa_uk": "/ˈɡlɑː.sɪz/",
+          "ipa_us": "/ˈɡlæs.ɪz/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "kính mắt",
+          "definition_en": "Two lenses in a frame that you wear over your eyes to help you see better.",
+          "example_en": "I need to wear glasses when I read small text.",
+          "example_vi": "Tôi cần đeo kính khi đọc chữ nhỏ.",
+          "collocations": [
+            "wear glasses",
+            "a pair of glasses",
+            "take off your glasses"
+          ],
+          "synonyms": [
+            "eyeglasses",
+            "spectacles"
+          ],
+          "word_family": [
+            "sunglasses (n. - kính râm)"
+          ],
+          "usage_note_vi": "Luôn dùng ở dạng số nhiều 'glasses'. Muốn đếm 1 chiếc kính dùng 'a pair of glasses'."
+        }
+      ]
+    },
+    {
+      "id": "evu_04_clothes",
+      "order": 4,
+      "title_en": "Unit 4 · Clothes",
+      "title_vi": "Quần áo & Trang phục",
+      "cefr": "A1",
+      "source": "Cambridge EVU Elementary • Unit 4",
+      "description_vi": "Tên các loại trang phục, phụ kiện và động từ mặc/cởi đồ thông dụng nhất trình độ A1.",
+      "context_title": "Dressing for Every Season",
+      "context_en": "In summer, I usually wear a light cotton T-shirt, shorts, and comfortable trainers. When it rains, I put on a waterproof raincoat and carry an umbrella. In winter in northern Vietnam, people wear warm sweaters, thick coats, and soft scarves around their necks. For formal meetings or interviews, a neat shirt, trousers, and a tie make a great first impression.",
+      "context_vi": "Vào mùa hè tôi thường mặc áo phông cotton nhẹ, quần đùi và giày thể thao êm ái. Khi trời mưa tôi mặc áo mưa chống nước và mang theo ô. Mùa đông ở miền Bắc Việt Nam, mọi người mặc áo len ấm, áo khoác dày và quàng khăn mềm quanh cổ. Với các cuộc họp hay phỏng vấn trang trọng, áo sơ mi gọn gàng, quần tây và cà vạt sẽ tạo ấn tượng đầu tiên tuyệt vời.",
+      "words": [
+        {
+          "id": "evu04c_01",
+          "word": "jacket",
+          "ipa_uk": "/ˈdʒæk.ɪt/",
+          "ipa_us": "/ˈdʒæk.ɪt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "áo khoác ngắn",
+          "definition_en": "A short coat with sleeves.",
+          "example_en": "Take a light jacket because it gets cool in the evening.",
+          "example_vi": "Hãy mang theo áo khoác mỏng vì buổi tối trời se lạnh.",
+          "collocations": [
+            "leather jacket",
+            "denim jacket",
+            "zip up a jacket"
+          ],
+          "synonyms": [
+            "coat (áo khoác dài)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "\"Jacket\" là áo khoác ngang hông; \"coat\" là áo khoác dáng dài qua hông."
+        },
+        {
+          "id": "evu04c_02",
+          "word": "sweater",
+          "ipa_uk": "/ˈswet.ər/",
+          "ipa_us": "/ˈswet̬.ɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "áo len dài tay",
+          "definition_en": "A warm knitted piece of clothing for the upper body.",
+          "example_en": "She wore a soft wool sweater on the chilly morning.",
+          "example_vi": "Cô ấy mặc một chiếc áo len mềm vào buổi sáng se lạnh.",
+          "collocations": [
+            "wool sweater",
+            "put on a sweater"
+          ],
+          "synonyms": [
+            "jumper (UK)",
+            "pullover"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Mỹ dùng \"sweater\", Anh-Anh rất hay dùng \"jumper\". Đọc /ˈswet.ər/, KHÔNG đọc /ˈswiː.tər/."
+        },
+        {
+          "id": "evu04c_03",
+          "word": "trousers",
+          "ipa_uk": "/ˈtraʊ.zəz/",
+          "ipa_us": "/ˈtraʊ.zɚz/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "quần dài, quần tây",
+          "definition_en": "A piece of clothing covering the lower body from the waist to the ankles.",
+          "example_en": "He wears dark trousers and a white shirt to work.",
+          "example_vi": "Anh ấy mặc quần tây tối màu và áo sơ mi trắng đi làm.",
+          "collocations": [
+            "a pair of trousers",
+            "smart trousers"
+          ],
+          "synonyms": [
+            "pants (US)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Luôn chia số nhiều (\"These trousers ARE new\"). Anh-Mỹ gọi quần dài là \"pants\"."
+        },
+        {
+          "id": "evu04c_04",
+          "word": "trainers",
+          "ipa_uk": "/ˈtreɪ.nəz/",
+          "ipa_us": "/ˈtreɪ.nɚz/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "giày thể thao",
+          "definition_en": "Soft sports shoes suitable for running or casual wear.",
+          "example_en": "Wear comfortable trainers when going sightseeing.",
+          "example_vi": "Hãy đi giày thể thao êm chân khi đi tham quan.",
+          "collocations": [
+            "a pair of trainers",
+            "running shoes"
+          ],
+          "synonyms": [
+            "sneakers (US)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Anh dùng \"trainers\", Anh-Mỹ dùng \"sneakers\"."
+        },
+        {
+          "id": "evu04c_05",
+          "word": "scarf",
+          "ipa_uk": "/skɑːf/",
+          "ipa_us": "/skɑːrf/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "khăn quàng cổ",
+          "definition_en": "A strip of cloth worn around the neck for warmth or style.",
+          "example_en": "Wrap a warm scarf around your neck in winter.",
+          "example_vi": "Hãy quàng một chiếc khăn ấm quanh cổ vào mùa đông.",
+          "collocations": [
+            "wool scarf",
+            "silk scarf"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "scarves (số nhiều)"
+          ],
+          "usage_note_vi": "Số nhiều: \"scarves\" (/skɑːrvz/)."
+        },
+        {
+          "id": "evu04c_06",
+          "word": "suit",
+          "ipa_uk": "/suːt/",
+          "ipa_us": "/suːt/",
+          "pos": "n. / v.",
+          "cefr": "A1",
+          "meaning_vi": "bộ com-lê / vest; hợp với",
+          "definition_en": "A jacket and trousers or skirt made from the same cloth.",
+          "example_en": "He bought a navy blue suit for his job interview.",
+          "example_vi": "Anh ấy mua một bộ vest xanh đậm để đi phỏng vấn xin việc.",
+          "collocations": [
+            "business suit",
+            "wear a suit",
+            "blue suits you"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "suitable (adj.)"
+          ],
+          "usage_note_vi": "Đọc /suːt/ (giống \"sút\"), KHÔNG đọc là \"suýt\"!"
+        },
+        {
+          "id": "evu04c_07",
+          "word": "put on",
+          "ipa_uk": "/pʊt ɒn/",
+          "ipa_us": "/pʊt ɑːn/",
+          "pos": "phrasal v.",
+          "cefr": "A1",
+          "meaning_vi": "mặc vào, đội vào, đi (giày)",
+          "definition_en": "To place clothing, shoes, or accessories onto your body.",
+          "example_en": "Put on your helmet before riding a motorbike.",
+          "example_vi": "Hãy đội mũ bảo hiểm trước khi đi xe máy.",
+          "collocations": [
+            "put on a coat",
+            "put on shoes"
+          ],
+          "synonyms": [
+            "get dressed"
+          ],
+          "word_family": [
+            "take off (cởi ra)"
+          ],
+          "usage_note_vi": "\"Put on\" chỉ hành động mặc vào; \"wear\" chỉ trạng thái đang mặc trên người."
+        },
+        {
+          "id": "evu04c_08",
+          "word": "take off",
+          "ipa_uk": "/teɪk ɒf/",
+          "ipa_us": "/teɪk ɑːf/",
+          "pos": "phrasal v.",
+          "cefr": "A1",
+          "meaning_vi": "cởi ra (đồ); cất cánh (máy bay)",
+          "definition_en": "To remove clothes or shoes; or when an aircraft leaves the ground.",
+          "example_en": "In Vietnam, people usually take off their shoes before entering a home.",
+          "example_vi": "Ở Việt Nam mọi người thường cởi giày trước khi vào nhà.",
+          "collocations": [
+            "take off your shoes",
+            "the plane took off"
+          ],
+          "synonyms": [
+            "remove"
+          ],
+          "word_family": [
+            "put on (mặc vào)"
+          ],
+          "usage_note_vi": "Có 2 nghĩa cực kỳ thông dụng: cởi quần áo/giày và máy bay cất cánh."
+        },
+        {
+          "id": "evu04c_09",
+          "word": "pocket",
+          "ipa_uk": "/ˈpɒk.ɪt/",
+          "ipa_us": "/ˈpɑː.kɪt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "túi quần, túi áo",
+          "definition_en": "A small bag sewn into clothing for carrying keys, coins, or a phone.",
+          "example_en": "I keep my house keys in my front pocket.",
+          "example_vi": "Tôi để chìa khóa nhà trong túi trước.",
+          "collocations": [
+            "coat pocket",
+            "pocket money (tiền tiêu vặt)"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Cụm hay gặp: \"pocket money\" (tiền tiêu vặt bố mẹ cho)."
+        },
+        {
+          "id": "evu04c_10",
+          "word": "belt",
+          "ipa_uk": "/belt/",
+          "ipa_us": "/belt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "thắt lưng, dây nịt",
+          "definition_en": "A strip of leather or cloth worn around the waist.",
+          "example_en": "He fastened his brown leather belt.",
+          "example_vi": "Anh ấy cài chiếc thắt lưng da màu nâu.",
+          "collocations": [
+            "leather belt",
+            "seatbelt (dây an toàn)"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Trên ô tô/máy bay dùng \"fasten your seatbelt\"."
+        },
+        {
+          "id": "evu04c_11",
+          "word": "uniform",
+          "ipa_uk": "/ˈjuː.nɪ.fɔːm/",
+          "ipa_us": "/ˈjuː.nə.fɔːrm/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "đồng phục",
+          "definition_en": "Special clothes worn by students or workers in the same organization.",
+          "example_en": "All students wear a neat white uniform on Monday mornings.",
+          "example_vi": "Tất cả học sinh mặc đồng phục trắng gọn gàng vào sáng thứ Hai.",
+          "collocations": [
+            "school uniform",
+            "wear a uniform"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Dùng mạo từ \"A uniform\" (vì phát âm bắt đầu bằng âm /j/, KHÔNG dùng \"an\")."
+        },
+        {
+          "id": "evu04c_12",
+          "word": "cotton",
+          "ipa_uk": "/ˈkɒt.ən/",
+          "ipa_us": "/ˈkɑː.tən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "vải bông, vải cotton",
+          "definition_en": "Soft white cloth made from the cotton plant.",
+          "example_en": "Cotton clothes feel cool in hot Vietnamese summers.",
+          "example_vi": "Quần áo vải cotton mặc rất mát vào mùa hè nóng ở Việt Nam.",
+          "collocations": [
+            "100% cotton",
+            "cotton shirt"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Các chất liệu hay đi cùng: silk (lụa), wool (len), leather (da)."
+        }
+      ]
+    },
+    {
+      "id": "evu_03",
+      "order": 5,
+      "title_en": "Unit 5 · Health, Illness & Feelings",
+      "title_vi": "Sức khỏe, Bệnh tật & Cảm xúc",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 6 & 7",
+      "description_vi": "Cách diễn đạt triệu chứng bệnh, chăm sóc sức khỏe và cảm xúc hằng ngày bằng tiếng Anh tự nhiên.",
+      "context_title": "Taking Care of Yourself",
+      "context_en": "Yesterday I felt terrible because I caught a cold after walking in the rain. I had a headache, a sore throat, and a slight fever. My mother was worried, so she gave me warm ginger tea and asked me to take some medicine. After resting all afternoon, I felt much more relaxed and cheerful this morning. Regular exercise and enough sleep really help keep us healthy.",
+      "context_vi": "Hôm qua tôi thấy rất tệ vì bị cảm lạnh sau khi đi bộ dưới mưa. Tôi bị đau đầu, đau họng và hơi sốt. Mẹ tôi lo lắng nên đã pha trà gừng ấm và bảo tôi uống thuốc. Sau khi nghỉ ngơi cả buổi chiều, sáng nay tôi thấy thư giãn và vui vẻ hơn hẳn. Tập thể dục đều đặn và ngủ đủ giấc thực sự giúp chúng ta khỏe mạnh.",
+      "words": [
+        {
+          "id": "evu03_01",
+          "word": "headache",
+          "ipa_uk": "/ˈhed.eɪk/",
+          "ipa_us": "/ˈhed.eɪk/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "đau đầu, nhức đầu",
+          "definition_en": "A pain you feel inside your head.",
+          "example_en": "I have a bad headache because I stared at the screen too long.",
+          "example_vi": "Tôi bị đau đầu dữ dội vì nhìn màn hình quá lâu.",
+          "collocations": [
+            "have a headache",
+            "a terrible headache",
+            "relieve a headache"
+          ],
+          "synonyms": [
+            "migraine (đau nửa đầu)"
+          ],
+          "word_family": [
+            "ache (n., v.)",
+            "toothache (n.)",
+            "backache (n.)"
+          ],
+          "usage_note_vi": "Luôn có mạo từ 'a': 'I have A headache' (KHÔNG nói 'I have headache'). '-ache' đọc là /eɪk/."
+        },
+        {
+          "id": "evu03_02",
+          "word": "sore throat",
+          "ipa_uk": "/ˌsɔː ˈθrəʊt/",
+          "ipa_us": "/ˌsɔːr ˈθroʊt/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "đau họng",
+          "definition_en": "A painful feeling in the inside of your throat, often when you have a cold.",
+          "example_en": "Drink warm water with honey if you have a sore throat.",
+          "example_vi": "Hãy uống nước ấm với mật ong nếu bạn bị đau họng.",
+          "collocations": [
+            "have a sore throat",
+            "soothe a sore throat"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "sore (adj. - đau rát)",
+            "throat (n.)"
+          ],
+          "usage_note_vi": "Không dùng 'throatache' — người bản xứ luôn nói 'a sore throat'."
+        },
+        {
+          "id": "evu03_03",
+          "word": "fever",
+          "ipa_uk": "/ˈfiː.vər/",
+          "ipa_us": "/ˈfiː.vɚ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "cơn sốt",
+          "definition_en": "A medical condition in which the body temperature is higher than usual.",
+          "example_en": "The little boy has a high fever and needs to see a doctor.",
+          "example_vi": "Cậu bé bị sốt cao và cần đi khám bác sĩ.",
+          "collocations": [
+            "have a fever",
+            "a high fever",
+            "a slight fever"
+          ],
+          "synonyms": [
+            "high temperature"
+          ],
+          "word_family": [
+            "feverish (adj.)"
+          ],
+          "usage_note_vi": "Anh-Anh hay dùng 'have a temperature', Anh-Mỹ hay dùng 'have a fever'. Cả hai đều chuẩn."
+        },
+        {
+          "id": "evu03_04",
+          "word": "medicine",
+          "ipa_uk": "/ˈmed.ɪ.sən/",
+          "ipa_us": "/ˈmed.ə.sən/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "thuốc (uống/chữa bệnh); ngành y",
+          "definition_en": "A substance used to treat an illness or injury.",
+          "example_en": "Remember to take your medicine after meals.",
+          "example_vi": "Hãy nhớ uống thuốc sau bữa ăn nhé.",
+          "collocations": [
+            "take medicine",
+            "cough medicine",
+            "study medicine"
+          ],
+          "synonyms": [
+            "medication",
+            "remedy"
+          ],
+          "word_family": [
+            "medical (adj.)",
+            "medication (n.)"
+          ],
+          "usage_note_vi": "Người Việt hay dịch 'uống thuốc' thành 'drink medicine' — SAI! Luôn dùng 'TAKE medicine'."
+        },
+        {
+          "id": "evu03_05",
+          "word": "catch a cold",
+          "ipa_uk": "/ˌkætʃ ə ˈkəʊld/",
+          "ipa_us": "/ˌkætʃ ə ˈkoʊld/",
+          "pos": "v. phrase",
+          "cefr": "A2",
+          "meaning_vi": "bị cảm lạnh",
+          "definition_en": "To become ill with a common cold.",
+          "example_en": "Put on your jacket or you will catch a cold.",
+          "example_vi": "Mặc áo khoác vào không thì cậu sẽ bị cảm lạnh đấy.",
+          "collocations": [
+            "catch a bad cold",
+            "have a cold"
+          ],
+          "synonyms": [
+            "get a cold"
+          ],
+          "word_family": [
+            "catch - caught - caught (v.)"
+          ],
+          "usage_note_vi": "Quá khứ của 'catch' là 'caught' (/kɔːt/). Luôn có 'a' trước 'cold'."
+        },
+        {
+          "id": "evu03_06",
+          "word": "exercise",
+          "ipa_uk": "/ˈek.sə.saɪz/",
+          "ipa_us": "/ˈek.sɚ.saɪz/",
+          "pos": "n. / v.",
+          "cefr": "A1",
+          "meaning_vi": "tập thể dục; bài tập",
+          "definition_en": "Physical activity that you do to make your body strong and healthy.",
+          "example_en": "Doing thirty minutes of exercise a day improves your mood.",
+          "example_vi": "Tập thể dục 30 phút mỗi ngày giúp cải thiện tâm trạng.",
+          "collocations": [
+            "do exercise",
+            "regular exercise",
+            "grammar exercise"
+          ],
+          "synonyms": [
+            "workout",
+            "training"
+          ],
+          "word_family": [
+            "exercising (n.)"
+          ],
+          "usage_note_vi": "Khi mang nghĩa 'tập thể dục' nói chung, 'exercise' không đếm được ('do exercise', KHÔNG dùng 'do exercises'). Khi mang nghĩa 'bài tập trong sách' mới đếm được ('two exercises')."
+        },
+        {
+          "id": "evu03_07",
+          "word": "healthy",
+          "ipa_uk": "/ˈhel.θi/",
+          "ipa_us": "/ˈhel.θi/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "khỏe mạnh, lành mạnh",
+          "definition_en": "Strong and well; good for your health.",
+          "example_en": "Eating fresh vegetables is part of a healthy diet.",
+          "example_vi": "Ăn rau tươi là một phần của chế độ ăn lành mạnh.",
+          "collocations": [
+            "healthy diet",
+            "healthy lifestyle",
+            "stay healthy"
+          ],
+          "synonyms": [
+            "fit",
+            "well",
+            "nutritious"
+          ],
+          "word_family": [
+            "health (n.)",
+            "unhealthy (adj.)",
+            "healthily (adv.)"
+          ],
+          "usage_note_vi": "Nhớ thè nhẹ đầu lưỡi khi đọc âm /θ/ trong 'health' và 'healthy'."
+        },
+        {
+          "id": "evu03_08",
+          "word": "worried",
+          "ipa_uk": "/ˈwʌr.id/",
+          "ipa_us": "/ˈwɝː.id/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "lo lắng",
+          "definition_en": "Unhappy because you are thinking about problems or unpleasant things.",
+          "example_en": "Don't be worried about the English test; you practiced well.",
+          "example_vi": "Đừng lo lắng về bài kiểm tra tiếng Anh; em đã luyện tập rất tốt rồi.",
+          "collocations": [
+            "be worried about",
+            "look worried"
+          ],
+          "synonyms": [
+            "anxious",
+            "concerned"
+          ],
+          "word_family": [
+            "worry (v., n.)",
+            "worrying (adj.)"
+          ],
+          "usage_note_vi": "Cấu trúc chuẩn: 'be worried ABOUT something/someone'."
+        },
+        {
+          "id": "evu03_09",
+          "word": "excited",
+          "ipa_uk": "/ɪkˈsaɪ.tɪd/",
+          "ipa_us": "/ɪkˈsaɪ.t̬ɪd/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "hào hứng, phấn khích",
+          "definition_en": "Feeling very happy and enthusiastic about something.",
+          "example_en": "The students are excited about the summer trip.",
+          "example_vi": "Các học sinh rất hào hứng với chuyến đi mùa hè.",
+          "collocations": [
+            "be excited about",
+            "get excited"
+          ],
+          "synonyms": [
+            "thrilled",
+            "enthusiastic"
+          ],
+          "word_family": [
+            "excite (v.)",
+            "exciting (adj.)",
+            "excitement (n.)"
+          ],
+          "usage_note_vi": "Phân biệt cực quan trọng: '-ed' (excited) chỉ cảm xúc CỦA NGƯỜI; '-ing' (exciting) chỉ tính chất CỦA SỰ VẬT ('The game is exciting, so I am excited')."
+        },
+        {
+          "id": "evu03_10",
+          "word": "relaxed",
+          "ipa_uk": "/rɪˈlækst/",
+          "ipa_us": "/rɪˈlækst/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "thư giãn, thoải mái",
+          "definition_en": "Feeling happy and comfortable because nothing is worrying you.",
+          "example_en": "Listening to soft music helps me feel relaxed.",
+          "example_vi": "Nghe nhạc nhẹ giúp tôi cảm thấy thư giãn.",
+          "collocations": [
+            "feel relaxed",
+            "a relaxed atmosphere"
+          ],
+          "synonyms": [
+            "calm",
+            "at ease"
+          ],
+          "word_family": [
+            "relax (v.)",
+            "relaxing (adj.)",
+            "relaxation (n.)"
+          ],
+          "usage_note_vi": "Đuôi '-ed' sau âm /s/ đọc là /t/: /rɪˈlækst/ (2 âm tiết, KHÔNG đọc là ri-lắc-xịt)."
+        },
+        {
+          "id": "evu03_11",
+          "word": "cheerful",
+          "ipa_uk": "/ˈtʃɪə.fəl/",
+          "ipa_us": "/ˈtʃɪr.fəl/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "vui vẻ, tươi tỉnh",
+          "definition_en": "Happy and positive in your manner or appearance.",
+          "example_en": "She is always cheerful in the morning.",
+          "example_vi": "Cô ấy lúc nào cũng tươi tỉnh vào buổi sáng.",
+          "collocations": [
+            "a cheerful smile",
+            "cheerful personality"
+          ],
+          "synonyms": [
+            "happy",
+            "joyful",
+            "upbeat"
+          ],
+          "word_family": [
+            "cheer (v., n.)",
+            "cheerfully (adv.)"
+          ],
+          "usage_note_vi": "Dùng hay hơn và tự nhiên hơn từ 'happy' khi miêu tả tính cách hay nụ cười."
+        },
+        {
+          "id": "evu03_12",
+          "word": "tired",
+          "ipa_uk": "/taɪəd/",
+          "ipa_us": "/taɪrd/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "mệt mỏi",
+          "definition_en": "In need of rest or sleep.",
+          "example_en": "I am tired after working all day.",
+          "example_vi": "Tôi thấy mệt sau khi làm việc cả ngày.",
+          "collocations": [
+            "feel tired",
+            "be tired of (chán ngấy)",
+            "extremely tired"
+          ],
+          "synonyms": [
+            "exhausted (kiệt sức)",
+            "sleepy"
+          ],
+          "word_family": [
+            "tire (v.)",
+            "tiring (adj. - gây mệt mỏi)"
+          ],
+          "usage_note_vi": "Phân biệt: 'tired' (người cảm thấy mệt) vs 'tiring' (công việc gây mệt: 'a tiring day')."
+        }
+      ]
+    },
+    {
+      "id": "evu_08_conv",
+      "order": 6,
+      "title_en": "Unit 6 · Conversations: Greetings & Wishes",
+      "title_vi": "Hội thoại: Chào hỏi & Giao tiếp",
+      "cefr": "A1",
+      "source": "Cambridge EVU Elementary • Units 8 & 9",
+      "description_vi": "Các mẫu câu chào hỏi, cảm ơn, xin lỗi, chúc mừng và phản hồi tự nhiên như người bản xứ.",
+      "context_title": "Polite Everyday English",
+      "context_en": "Good manners make communication much smoother. When you meet a colleague in the morning, say \"Good morning, how are you doing?\" If someone helps you carry heavy bags, smile and say \"Thank you so much\", and they may reply \"You are welcome\" or \"No problem.\" When you accidentally bump into someone, always say \"Excuse me\" or \"I am really sorry.\" Before a friend takes an exam, wish them \"Good luck!\"",
+      "context_vi": "Phép lịch sự giúp giao tiếp trôi chảy hơn nhiều. Khi gặp đồng nghiệp buổi sáng, hãy nói \"Good morning, how are you doing?\". Nếu ai đó giúp bạn mang túi nặng, hãy mỉm cười nói \"Thank you so much\", và họ có thể đáp \"You are welcome\" hay \"No problem\". Khi vô tình va vào ai, luôn nói \"Excuse me\" hoặc \"I am really sorry\". Trước khi bạn đi thi, hãy chúc họ \"Good luck!\".",
+      "words": [
+        {
+          "id": "evu08c_01",
+          "word": "congratulations",
+          "ipa_uk": "/kənˌɡrætʃ.əˈleɪ.ʃənz/",
+          "ipa_us": "/kənˌɡrætʃ.əˈleɪ.ʃənz/",
+          "pos": "n. (plural)",
+          "cefr": "A1",
+          "meaning_vi": "xin chúc mừng!",
+          "definition_en": "Words used to express praise and happiness for someone's success.",
+          "example_en": "Congratulations on passing your English exam!",
+          "example_vi": "Chúc mừng bạn đã vượt qua kỳ thi tiếng Anh nhé!",
+          "collocations": [
+            "congratulations on + N/V-ing"
+          ],
+          "synonyms": [
+            "well done!"
+          ],
+          "word_family": [
+            "congratulate (v.)"
+          ],
+          "usage_note_vi": "LUÔN có chữ \"s\" ở cuối: \"Congratulations!\" và đi với giới từ \"ON\"."
+        },
+        {
+          "id": "evu08c_02",
+          "word": "excuse me",
+          "ipa_uk": "/ɪkˈskjuːz miː/",
+          "ipa_us": "/ɪkˈskjuːz miː/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "xin lỗi (để hỏi đường / làm phiền)",
+          "definition_en": "A polite phrase used to get someone's attention or ask them to move.",
+          "example_en": "Excuse me, could you tell me the way to the station?",
+          "example_vi": "Xin lỗi, bạn có thể chỉ cho tôi đường ra nhà ga không?",
+          "collocations": [
+            "excuse me, please"
+          ],
+          "synonyms": [
+            "pardon me"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Dùng \"Excuse me\" TRƯỚC khi làm phiền ai; dùng \"Sorry\" SAU khi lỡ mắc lỗi."
+        },
+        {
+          "id": "evu08c_03",
+          "word": "you're welcome",
+          "ipa_uk": "/jʊə ˈwel.kəm/",
+          "ipa_us": "/jʊr ˈwel.kəm/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "không có gì (đáp lại lời cảm ơn)",
+          "definition_en": "A polite reply when someone thanks you.",
+          "example_en": "Thank you for helping me! — You're welcome!",
+          "example_vi": "Cảm ơn đã giúp tôi! — Không có gì đâu!",
+          "collocations": [
+            "you're very welcome"
+          ],
+          "synonyms": [
+            "no problem",
+            "my pleasure"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Cách đáp lại \"Thank you\" lịch sự và chuẩn mực nhất mọi tình huống."
+        },
+        {
+          "id": "evu08c_04",
+          "word": "good luck",
+          "ipa_uk": "/ɡʊd lʌk/",
+          "ipa_us": "/ɡʊd lʌk/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "chúc may mắn!",
+          "definition_en": "Said to wish someone success before an exam, interview, or challenge.",
+          "example_en": "Good luck with your job interview tomorrow!",
+          "example_vi": "Chúc bạn may mắn với buổi phỏng vấn ngày mai nhé!",
+          "collocations": [
+            "good luck with + N",
+            "wish someone good luck"
+          ],
+          "synonyms": [
+            "best of luck"
+          ],
+          "word_family": [
+            "lucky (adj.)"
+          ],
+          "usage_note_vi": "Chúc may mắn trong việc gì dùng giới từ \"WITH\": \"Good luck WITH your test\"."
+        },
+        {
+          "id": "evu08c_05",
+          "word": "apologize",
+          "ipa_uk": "/əˈpɒl.ə.dʒaɪz/",
+          "ipa_us": "/əˈpɑː.lə.dʒaɪz/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "xin lỗi (trang trọng)",
+          "definition_en": "To tell someone that you are sorry for doing something wrong.",
+          "example_en": "I apologize for being late to the meeting.",
+          "example_vi": "Tôi xin lỗi vì đã đến họp muộn.",
+          "collocations": [
+            "apologize to someone for something"
+          ],
+          "synonyms": [
+            "say sorry"
+          ],
+          "word_family": [
+            "apology (n.)"
+          ],
+          "usage_note_vi": "Cấu trúc chuẩn: \"apologize TO + người + FOR + lý do\"."
+        },
+        {
+          "id": "evu08c_06",
+          "word": "bless you",
+          "ipa_uk": "/bles juː/",
+          "ipa_us": "/bles juː/",
+          "pos": "phrase",
+          "cefr": "A2",
+          "meaning_vi": "chúc sức khỏe (nói khi ai đó hắt hơi)",
+          "definition_en": "Said politely to someone who has just sneezed.",
+          "example_en": "Achoo! — Bless you! — Thank you.",
+          "example_vi": "Hắt xì! — Chúc sức khỏe nhé! — Cảm ơn bạn.",
+          "collocations": [
+            "God bless you"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Một nét văn hóa giao tiếp cực kỳ phổ biến ở các nước nói tiếng Anh."
+        },
+        {
+          "id": "evu08c_07",
+          "word": "never mind",
+          "ipa_uk": "/ˈnev.ər maɪnd/",
+          "ipa_us": "/ˈnev.ɚ maɪnd/",
+          "pos": "phrase",
+          "cefr": "A2",
+          "meaning_vi": "đừng bận tâm, không sao đâu",
+          "definition_en": "Used to tell someone not to worry about a small mistake or problem.",
+          "example_en": "Sorry, I forgot your pen. — Never mind, I have another one.",
+          "example_vi": "Xin lỗi, tôi quên bút của bạn rồi. — Không sao đâu, tôi có cây khác.",
+          "collocations": [
+            "never mind about that"
+          ],
+          "synonyms": [
+            "don't worry",
+            "it doesn't matter"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Rất tự nhiên khi an ủi ai đó vừa lỡ làm hỏng hoặc quên việc nhỏ."
+        },
+        {
+          "id": "evu08c_08",
+          "word": "how about",
+          "ipa_uk": "/haʊ əˈbaʊt/",
+          "ipa_us": "/haʊ əˈbaʊt/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "thế còn... thì sao? (gợi ý)",
+          "definition_en": "Used to make a friendly suggestion.",
+          "example_en": "How about practicing English together this evening?",
+          "example_vi": "Tối nay cùng nhau luyện tiếng Anh thì sao nhỉ?",
+          "collocations": [
+            "how about + V-ing / N"
+          ],
+          "synonyms": [
+            "what about..."
+          ],
+          "word_family": [],
+          "usage_note_vi": "Sau \"How about\" động từ PHẢI thêm \"-ing\": \"How about going...?\"."
+        },
+        {
+          "id": "evu08c_09",
+          "word": "of course",
+          "ipa_uk": "/əv kɔːs/",
+          "ipa_us": "/əv kɔːrs/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "tất nhiên rồi, dĩ nhiên",
+          "definition_en": "Used to say yes strongly and politely.",
+          "example_en": "Can I borrow your dictionary? — Of course, here you are.",
+          "example_vi": "Tôi mượn từ điển của bạn được không? — Tất nhiên rồi, của bạn đây.",
+          "collocations": [
+            "of course not (tất nhiên là không)"
+          ],
+          "synonyms": [
+            "certainly",
+            "sure"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Chữ \"f\" trong \"of\" đọc là /v/ (/əv kɔːrs/), KHÔNG đọc là \"ọp coóc\"."
+        },
+        {
+          "id": "evu08c_10",
+          "word": "take care",
+          "ipa_uk": "/teɪk keər/",
+          "ipa_us": "/teɪk ker/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "bảo trọng, giữ gìn sức khỏe nhé",
+          "definition_en": "Said warmly when saying goodbye to someone.",
+          "example_en": "Have a safe flight and take care!",
+          "example_vi": "Chúc bạn bay an toàn và giữ gìn sức khỏe nhé!",
+          "collocations": [
+            "take care of yourself"
+          ],
+          "synonyms": [
+            "look after yourself"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Lời chào tạm biệt rất ấm áp dành cho bạn bè, người thân."
+        },
+        {
+          "id": "evu08c_11",
+          "word": "pardon",
+          "ipa_uk": "/ˈpɑː.dən/",
+          "ipa_us": "/ˈpɑːr.dən/",
+          "pos": "excl.",
+          "cefr": "A1",
+          "meaning_vi": "xin lỗi, bạn nói lại được không?",
+          "definition_en": "Used politely to ask someone to repeat what they just said.",
+          "example_en": "Pardon? Could you speak a little more slowly, please?",
+          "example_vi": "Xin lỗi? Bạn có thể nói chậm lại một chút được không?",
+          "collocations": [
+            "I beg your pardon"
+          ],
+          "synonyms": [
+            "sorry?",
+            "could you repeat that?"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Lịch sự hơn rất nhiều so với nói cộc lốc \"What?\"."
+        },
+        {
+          "id": "evu08c_12",
+          "word": "nice to meet you",
+          "ipa_uk": "/naɪs tuː miːt juː/",
+          "ipa_us": "/naɪs tuː miːt juː/",
+          "pos": "phrase",
+          "cefr": "A1",
+          "meaning_vi": "rất vui được gặp bạn (lần đầu)",
+          "definition_en": "A friendly greeting when meeting someone for the very first time.",
+          "example_en": "Hello, I am Nam. Nice to meet you!",
+          "example_vi": "Xin chào, tôi là Nam. Rất vui được làm quen với bạn!",
+          "collocations": [
+            "nice to meet you too",
+            "nice to see you again"
+          ],
+          "synonyms": [
+            "pleased to meet you"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Gặp lần đầu nói \"Nice to MEET you\"; gặp lại người đã quen nói \"Nice to SEE you again\"."
+        }
+      ]
+    },
+    {
+      "id": "evu_05",
+      "order": 7,
+      "title_en": "Unit 7 · Food, Drink & Dining",
+      "title_vi": "Đồ ăn, Thức uống & Ẩm thực",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 9 & 10",
+      "description_vi": "Từ vựng về thực phẩm, hương vị, cách gọi món và nấu ăn chuẩn giao tiếp quốc tế.",
+      "context_title": "Cooking Dinner Together",
+      "context_en": "On Sundays, my family enjoys preparing a delicious homemade meal. We buy fresh vegetables, seafood, and fragrant herbs at the local market. My mother boils chicken soup while I chop garlic and onions. I love spicy food, but my little sister prefers mild and slightly sweet dishes. When everything is ready, we sit around the table and share stories about our week. For dessert, we always have fresh mango or watermelon.",
+      "context_vi": "Vào ngày Chủ nhật, gia đình tôi thích cùng nhau chuẩn bị một bữa ăn nhà nấu ngon lành. Chúng tôi mua rau tươi, hải sản và rau thơm ở chợ địa phương. Mẹ tôi nấu súp gà trong khi tôi băm tỏi và hành. Tôi thích đồ ăn cay nhưng em gái lại thích món nhạt và hơi ngọt. Khi mọi thứ sẵn sàng, cả nhà quây quần quanh bàn và kể chuyện trong tuần. Món tráng miệng lúc nào cũng là xoài tươi hoặc dưa hấu.",
+      "words": [
+        {
+          "id": "evu05_01",
+          "word": "delicious",
+          "ipa_uk": "/dɪˈlɪʃ.əs/",
+          "ipa_us": "/dɪˈlɪʃ.əs/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "ngon miệng, thơm ngon",
+          "definition_en": "Having a very pleasant taste or smell.",
+          "example_en": "This bowl of beef noodle soup is absolutely delicious.",
+          "example_vi": "Tô phở bò này thực sự rất ngon.",
+          "collocations": [
+            "delicious meal",
+            "smell delicious",
+            "taste delicious"
+          ],
+          "synonyms": [
+            "tasty",
+            "yummy (thân mật)"
+          ],
+          "word_family": [
+            "deliciously (adv.)"
+          ],
+          "usage_note_vi": "Trọng âm ở âm tiết thứ 2: /dɪˈlɪʃ.əs/. Không dùng 'very delicious' mà dùng 'really/absolutely delicious'."
+        },
+        {
+          "id": "evu05_02",
+          "word": "ingredient",
+          "ipa_uk": "/ɪnˈɡriː.di.ənt/",
+          "ipa_us": "/ɪnˈɡriː.di.ənt/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "nguyên liệu, thành phần món ăn",
+          "definition_en": "One of the foods used to make a particular dish.",
+          "example_en": "Good Vietnamese food depends on fresh ingredients.",
+          "example_vi": "Món ăn Việt Nam ngon phụ thuộc vào nguyên liệu tươi.",
+          "collocations": [
+            "fresh ingredients",
+            "natural ingredients",
+            "key ingredient"
+          ],
+          "synonyms": [
+            "component"
+          ],
+          "word_family": [
+            "ingredients (pl.)"
+          ],
+          "usage_note_vi": "Thường dùng ở số nhiều 'ingredients' khi liệt kê nguyên liệu nấu ăn."
+        },
+        {
+          "id": "evu05_03",
+          "word": "vegetable",
+          "ipa_uk": "/ˈvedʒ.tə.bəl/",
+          "ipa_us": "/ˈvedʒ.tə.bəl/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "rau củ",
+          "definition_en": "A plant or part of a plant that is eaten as food.",
+          "example_en": "Children should eat plenty of green vegetables.",
+          "example_vi": "Trẻ em nên ăn nhiều rau xanh.",
+          "collocations": [
+            "fresh vegetables",
+            "boiled vegetables",
+            "grow vegetables"
+          ],
+          "synonyms": [
+            "veggies (thân mật)"
+          ],
+          "word_family": [
+            "vegetarian (n., adj. - người ăn chay)"
+          ],
+          "usage_note_vi": "LỖI PHÁT ÂM PHỔ BIẾN: Chỉ đọc 3 âm tiết /ˈvedʒ.tə.bəl/ ('vét-chờ-bồ'), KHÔNG đọc 4 âm tiết 've-gi-tây-bồ'!"
+        },
+        {
+          "id": "evu05_04",
+          "word": "spicy",
+          "ipa_uk": "/ˈspaɪ.si/",
+          "ipa_us": "/ˈspaɪ.si/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "cay, đậm gia vị",
+          "definition_en": "Containing strong flavours from spices, especially chilli.",
+          "example_en": "Bun Bo Hue is famous for its rich and spicy broth.",
+          "example_vi": "Bún bò Huế nổi tiếng với nước dùng đậm đà và cay.",
+          "collocations": [
+            "spicy food",
+            "mild or spicy"
+          ],
+          "synonyms": [
+            "hot (cay)"
+          ],
+          "word_family": [
+            "spice (n. - gia vị)"
+          ],
+          "usage_note_vi": "Đồ ăn không cay gọi là 'mild' (/maɪld/)."
+        },
+        {
+          "id": "evu05_05",
+          "word": "dessert",
+          "ipa_uk": "/dɪˈzɜːt/",
+          "ipa_us": "/dɪˈzɝːt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "món tráng miệng",
+          "definition_en": "Sweet food eaten at the end of a meal.",
+          "example_en": "Would you like some fruit or ice cream for dessert?",
+          "example_vi": "Bạn có muốn ăn trái cây hay kem tráng miệng không?",
+          "collocations": [
+            "for dessert",
+            "have dessert",
+            "dessert menu"
+          ],
+          "synonyms": [
+            "pudding (UK)",
+            "sweet"
+          ],
+          "word_family": [],
+          "usage_note_vi": "CỰC DỄ NHẦM: 'dessert' (2 chữ s, trọng âm 2: /dɪˈzɜːt/) = tráng miệng; 'desert' (1 chữ s, trọng âm 1: /ˈdez.ət/) = sa mạc. Mẹo nhớ: 2 chữ s = Sweet Stuff!"
+        },
+        {
+          "id": "evu05_06",
+          "word": "recipe",
+          "ipa_uk": "/ˈres.ɪ.pi/",
+          "ipa_us": "/ˈres.ə.pi/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "công thức nấu ăn",
+          "definition_en": "A set of instructions for cooking a particular dish.",
+          "example_en": "My grandmother shared her secret spring roll recipe with me.",
+          "example_vi": "Bà tôi đã chia sẻ công thức làm nem rán bí truyền với tôi.",
+          "collocations": [
+            "follow a recipe",
+            "recipe book",
+            "a simple recipe"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Đọc 3 âm tiết /ˈres.ə.pi/ ('re-sơ-pi'), KHÔNG đọc là 'ri-sai-pơ' và đừng nhầm với 'receipt' /rɪˈsiːt/ (hóa đơn)."
+        },
+        {
+          "id": "evu05_07",
+          "word": "boil",
+          "ipa_uk": "/bɔɪl/",
+          "ipa_us": "/bɔɪl/",
+          "pos": "v.",
+          "cefr": "A1",
+          "meaning_vi": "luộc, đun sôi",
+          "definition_en": "To heat water until it reaches 100°C and bubbles rise, or to cook food in boiling water.",
+          "example_en": "Boil the water for five minutes before making tea.",
+          "example_vi": "Đun sôi nước khoảng năm phút trước khi pha trà.",
+          "collocations": [
+            "boiled egg",
+            "boil water",
+            "boiling hot"
+          ],
+          "synonyms": [
+            "simmer (đun liu riu)"
+          ],
+          "word_family": [
+            "boiled (adj.)",
+            "boiling (adj.)"
+          ],
+          "usage_note_vi": "Các động từ nấu ăn cơ bản đi cùng: 'fry' (chiên), 'grill' (nướng vỉ), 'steam' (hấp), 'roast' (quay/nướng lò)."
+        },
+        {
+          "id": "evu05_08",
+          "word": "seafood",
+          "ipa_uk": "/ˈsiː.fuːd/",
+          "ipa_us": "/ˈsiː.fuːd/",
+          "pos": "n. (uncountable)",
+          "cefr": "A1",
+          "meaning_vi": "hải sản",
+          "definition_en": "Animals from the sea that can be eaten, especially fish, shrimp, and crab.",
+          "example_en": "Nha Trang is well known for its fresh seafood.",
+          "example_vi": "Nha Trang nổi tiếng với hải sản tươi ngon.",
+          "collocations": [
+            "fresh seafood",
+            "seafood restaurant",
+            "allergic to seafood"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "sea (n.)",
+            "food (n.)"
+          ],
+          "usage_note_vi": "Danh từ không đếm được, không thêm 's'."
+        },
+        {
+          "id": "evu05_09",
+          "word": "hungry",
+          "ipa_uk": "/ˈhʌŋ.ɡri/",
+          "ipa_us": "/ˈhʌŋ.ɡri/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "đói bụng",
+          "definition_en": "Wanting or needing food.",
+          "example_en": "I skipped breakfast, so I am really hungry now.",
+          "example_vi": "Tôi bỏ bữa sáng nên giờ đói bụng lắm rồi.",
+          "collocations": [
+            "feel hungry",
+            "get hungry",
+            "starving hungry"
+          ],
+          "synonyms": [
+            "starving (rất đói)"
+          ],
+          "word_family": [
+            "hunger (n.)"
+          ],
+          "usage_note_vi": "Phân biệt với 'angry' (/ˈæŋ.ɡri/ - tức giận). 'Hungry' bắt đầu bằng âm /h/."
+        },
+        {
+          "id": "evu05_10",
+          "word": "thirsty",
+          "ipa_uk": "/ˈθɜː.sti/",
+          "ipa_us": "/ˈθɝː.sti/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "khát nước",
+          "definition_en": "Needing to drink.",
+          "example_en": "After running in the sun, we were very thirsty.",
+          "example_vi": "Sau khi chạy dưới nắng, chúng tôi rất khát nước.",
+          "collocations": [
+            "feel thirsty",
+            "make someone thirsty"
+          ],
+          "synonyms": [
+            "parched"
+          ],
+          "word_family": [
+            "thirst (n.)"
+          ],
+          "usage_note_vi": "Đừng nhầm với 'thirty' (/ˈθɜː.ti/ - số 30). 'Thirsty' có âm /s/ ở giữa."
+        },
+        {
+          "id": "evu05_11",
+          "word": "order",
+          "ipa_uk": "/ˈɔː.dər/",
+          "ipa_us": "/ˈɔːr.dɚ/",
+          "pos": "v. / n.",
+          "cefr": "A1",
+          "meaning_vi": "gọi món, đặt hàng",
+          "definition_en": "To ask for food or drinks in a restaurant, or to request a product.",
+          "example_en": "Are you ready to order your food?",
+          "example_vi": "Quý khách đã sẵn sàng gọi món chưa ạ?",
+          "collocations": [
+            "order food",
+            "take someone's order",
+            "in alphabetical order"
+          ],
+          "synonyms": [
+            "request"
+          ],
+          "word_family": [
+            "orderly (adj.)"
+          ],
+          "usage_note_vi": "Trong nhà hàng, câu mẫu lịch sự: 'I'd like to order...' hoặc 'Could I have...?'."
+        },
+        {
+          "id": "evu05_12",
+          "word": "bill",
+          "ipa_uk": "/bɪl/",
+          "ipa_us": "/bɪl/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "hóa đơn thanh toán",
+          "definition_en": "A piece of paper showing how much money you must pay for a meal or service.",
+          "example_en": "Excuse me, could we have the bill, please?",
+          "example_vi": "Xin lỗi, cho chúng tôi thanh toán hóa đơn với ạ.",
+          "collocations": [
+            "pay the bill",
+            "split the bill (chia tiền)",
+            "electricity bill"
+          ],
+          "synonyms": [
+            "check (US)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Anh dùng 'the bill', Anh-Mỹ trong nhà hàng hay dùng 'the check'."
+        }
+      ]
+    },
+    {
+      "id": "evu_04",
+      "order": 8,
+      "title_en": "Unit 8 · At Home & Daily Routines",
+      "title_vi": "Ở nhà & Sinh hoạt hằng ngày",
+      "cefr": "A1",
+      "source": "Cambridge EVU Elementary • Units 11 & 12",
+      "description_vi": "Cụm động từ sinh hoạt buổi sáng, tối và đồ đạc trong nhà cực phổ biến.",
+      "context_title": "A Typical Weekday",
+      "context_en": "On weekdays, I usually wake up at six thirty and make my bed right away. After I brush my teeth and take a shower, I have a quick breakfast in the kitchen. My bedroom is small but comfortable, with a wooden desk and a bright lamp. In the evening, I do the laundry or wash the dishes to help my parents. Before I go to sleep at ten, I review twenty English words.",
+      "context_vi": "Vào các ngày trong tuần, tôi thường thức dậy lúc 6 rưỡi và dọn giường ngay lập tức. Sau khi đánh răng và tắm vòi sen, tôi ăn sáng nhanh trong bếp. Phòng ngủ của tôi nhỏ nhưng thoải mái, có một chiếc bàn gỗ và đèn sáng. Buổi tối tôi giặt quần áo hoặc rửa bát phụ bố mẹ. Trước khi đi ngủ lúc 10 giờ, tôi ôn lại 20 từ tiếng Anh.",
+      "words": [
+        {
+          "id": "evu04_01",
+          "word": "wake up",
+          "ipa_uk": "/weɪk ʌp/",
+          "ipa_us": "/weɪk ʌp/",
+          "pos": "phrasal v.",
+          "cefr": "A1",
+          "meaning_vi": "tỉnh giấc, thức dậy",
+          "definition_en": "To stop sleeping.",
+          "example_en": "I wake up at 6:30 every morning.",
+          "example_vi": "Tôi tỉnh giấc lúc 6 giờ 30 mỗi sáng.",
+          "collocations": [
+            "wake up early",
+            "wake someone up"
+          ],
+          "synonyms": [
+            "get up (ra khỏi giường)"
+          ],
+          "word_family": [
+            "wake - woke - woken (v.)",
+            "awake (adj.)"
+          ],
+          "usage_note_vi": "'Wake up' là mở mắt hết ngủ, còn 'get up' là bước chân ra khỏi giường."
+        },
+        {
+          "id": "evu04_02",
+          "word": "make the bed",
+          "ipa_uk": "/meɪk ðə bed/",
+          "ipa_us": "/meɪk ðə bed/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "dọn giường, gấp chăn màn",
+          "definition_en": "To make a bed neat after sleeping in it.",
+          "example_en": "I always make my bed before leaving the room.",
+          "example_vi": "Tôi luôn dọn giường gọn gàng trước khi ra khỏi phòng.",
+          "collocations": [
+            "make your bed",
+            "make breakfast",
+            "make a mess"
+          ],
+          "synonyms": [
+            "tidy the bed"
+          ],
+          "word_family": [
+            "make - made - made (v.)"
+          ],
+          "usage_note_vi": "Dùng động từ 'MAKE the bed', KHÔNG dùng 'do the bed'."
+        },
+        {
+          "id": "evu04_03",
+          "word": "take a shower",
+          "ipa_uk": "/teɪk ə ˈʃaʊ.ər/",
+          "ipa_us": "/teɪk ə ˈʃaʊ.ɚ/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "tắm vòi sen",
+          "definition_en": "To wash your body by standing under water from a shower.",
+          "example_en": "He takes a cool shower after playing badminton.",
+          "example_vi": "Cậu ấy tắm nước mát sau khi chơi cầu lông.",
+          "collocations": [
+            "have a shower (UK)",
+            "take a shower (US)",
+            "a hot shower"
+          ],
+          "synonyms": [
+            "have a shower"
+          ],
+          "word_family": [
+            "shower (n., v.)"
+          ],
+          "usage_note_vi": "Anh-Anh thích dùng 'have a shower', Anh-Mỹ thích dùng 'take a shower'. Cả hai đều tự nhiên."
+        },
+        {
+          "id": "evu04_04",
+          "word": "do the laundry",
+          "ipa_uk": "/duː ðə ˈlɔːn.dri/",
+          "ipa_us": "/duː ðə ˈlɑːn.dri/",
+          "pos": "v. phrase",
+          "cefr": "A2",
+          "meaning_vi": "giặt quần áo",
+          "definition_en": "To wash dirty clothes, sheets, and towels.",
+          "example_en": "We usually do the laundry on Saturday morning.",
+          "example_vi": "Chúng tôi thường giặt đồ vào sáng thứ Bảy.",
+          "collocations": [
+            "do the washing (UK)",
+            "hang out the laundry",
+            "fold the laundry"
+          ],
+          "synonyms": [
+            "do the washing"
+          ],
+          "word_family": [
+            "laundry (n.)"
+          ],
+          "usage_note_vi": "Dùng động từ 'DO the laundry' (hoạt động việc nhà thường đi với 'do': do the dishes, do the housework)."
+        },
+        {
+          "id": "evu04_05",
+          "word": "wash the dishes",
+          "ipa_uk": "/wɒʃ ðə ˈdɪʃ.ɪz/",
+          "ipa_us": "/wɑːʃ ðə ˈdɪʃ.ɪz/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "rửa bát đĩa",
+          "definition_en": "To clean plates, bowls, cups, and cutlery after a meal.",
+          "example_en": "My brother cooks dinner and I wash the dishes.",
+          "example_vi": "Anh trai tôi nấu bữa tối còn tôi rửa bát.",
+          "collocations": [
+            "do the dishes",
+            "do the washing-up (UK)"
+          ],
+          "synonyms": [
+            "do the dishes",
+            "do the washing-up"
+          ],
+          "word_family": [
+            "dish (n.)",
+            "dishwasher (n.)"
+          ],
+          "usage_note_vi": "Cụm 'do the dishes' và 'wash the dishes' dùng thay thế nhau thoải mái."
+        },
+        {
+          "id": "evu04_06",
+          "word": "furniture",
+          "ipa_uk": "/ˈfɜː.nɪ.tʃər/",
+          "ipa_us": "/ˈfɝː.nɪ.tʃɚ/",
+          "pos": "n. (uncountable)",
+          "cefr": "A2",
+          "meaning_vi": "đồ nội thất (bàn, ghế, tủ...)",
+          "definition_en": "Objects such as tables, chairs, and beds used in a room.",
+          "example_en": "They bought new wooden furniture for the living room.",
+          "example_vi": "Họ đã mua đồ nội thất gỗ mới cho phòng khách.",
+          "collocations": [
+            "a piece of furniture",
+            "modern furniture",
+            "wooden furniture"
+          ],
+          "synonyms": [
+            "furnishings"
+          ],
+          "word_family": [
+            "furnish (v.)",
+            "furnished (adj.)"
+          ],
+          "usage_note_vi": "LỖI KINH ĐIỂN: 'furniture' là danh từ KHÔNG ĐẾM ĐƯỢC -> KHÔNG BAO GIỜ thêm 's' ('furnitures' là SAI). Muốn đếm dùng 'a piece of furniture'."
+        },
+        {
+          "id": "evu04_07",
+          "word": "comfortable",
+          "ipa_uk": "/ˈkʌm.fə.tə.bəl/",
+          "ipa_us": "/ˈkʌm.fɚ.t̬ə.bəl/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "thoải mái, dễ chịu",
+          "definition_en": "Making you feel physically relaxed and pleasant.",
+          "example_en": "This sofa is really soft and comfortable.",
+          "example_vi": "Chiếc ghế sofa này thật sự êm và thoải mái.",
+          "collocations": [
+            "feel comfortable",
+            "comfortable shoes",
+            "comfortable chair"
+          ],
+          "synonyms": [
+            "cosy",
+            "pleasant"
+          ],
+          "word_family": [
+            "comfort (n., v.)",
+            "uncomfortable (adj.)",
+            "comfortably (adv.)"
+          ],
+          "usage_note_vi": "Phát âm tự nhiên chỉ có 3 âm tiết: /ˈkʌmf.tə.bəl/ (KHÔNG đọc 'cơm-pho-tây-bồ')."
+        },
+        {
+          "id": "evu04_08",
+          "word": "neighbourhood",
+          "ipa_uk": "/ˈneɪ.bə.hʊd/",
+          "ipa_us": "/ˈneɪ.bɚ.hʊd/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "khu phố, khu vực lân cận",
+          "definition_en": "An area of a town or city where people live.",
+          "example_en": "We live in a safe and friendly neighbourhood.",
+          "example_vi": "Chúng tôi sống trong một khu phố an toàn và thân thiện.",
+          "collocations": [
+            "quiet neighbourhood",
+            "in the neighbourhood"
+          ],
+          "synonyms": [
+            "area",
+            "district",
+            "community"
+          ],
+          "word_family": [
+            "neighbour (n. - hàng xóm)"
+          ],
+          "usage_note_vi": "Anh-Anh viết 'neighbourhood', Anh-Mỹ viết 'neighborhood'."
+        },
+        {
+          "id": "evu04_09",
+          "word": "curtain",
+          "ipa_uk": "/ˈkɜː.tən/",
+          "ipa_us": "/ˈkɝː.tən/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "rèm cửa",
+          "definition_en": "A piece of cloth that hangs across a window to keep out light.",
+          "example_en": "Please open the curtains to let the sunlight in.",
+          "example_vi": "Làm ơn kéo rèm cửa ra để ánh nắng vào phòng nhé.",
+          "collocations": [
+            "draw the curtains",
+            "open the curtains",
+            "close the curtains"
+          ],
+          "synonyms": [
+            "drapes (US)"
+          ],
+          "word_family": [
+            "curtains (pl.)"
+          ],
+          "usage_note_vi": "Động từ hay đi kèm: 'draw the curtains' (kéo rèm đóng/mở)."
+        },
+        {
+          "id": "evu04_10",
+          "word": "wardrobe",
+          "ipa_uk": "/ˈwɔː.drəʊb/",
+          "ipa_us": "/ˈwɔːr.droʊb/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "tủ quần áo",
+          "definition_en": "A tall cupboard in which you hang your clothes.",
+          "example_en": "Hang your clean shirts in the wardrobe.",
+          "example_vi": "Hãy treo áo sơ mi sạch của con vào tủ quần áo.",
+          "collocations": [
+            "built-in wardrobe",
+            "hang clothes in the wardrobe"
+          ],
+          "synonyms": [
+            "closet (US)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Anh thường dùng 'wardrobe', Anh-Mỹ hay dùng 'closet'."
+        },
+        {
+          "id": "evu04_11",
+          "word": "tidy",
+          "ipa_uk": "/ˈtaɪ.di/",
+          "ipa_us": "/ˈtaɪ.di/",
+          "pos": "adj. / v.",
+          "cefr": "A2",
+          "meaning_vi": "gọn gàng, ngăn nắp; dọn dẹp",
+          "definition_en": "Having everything ordered and arranged in the right place.",
+          "example_en": "Keep your study desk tidy so you can focus better.",
+          "example_vi": "Hãy giữ bàn học gọn gàng để bạn có thể tập trung tốt hơn.",
+          "collocations": [
+            "tidy up a room",
+            "neat and tidy"
+          ],
+          "synonyms": [
+            "neat",
+            "organized"
+          ],
+          "word_family": [
+            "untidy (adj. - bừa bộn)",
+            "tidily (adv.)"
+          ],
+          "usage_note_vi": "Cụm động từ rất hay gặp: 'tidy up' (dọn dẹp gọn gàng)."
+        },
+        {
+          "id": "evu04_12",
+          "word": "alarm clock",
+          "ipa_uk": "/əˈlɑːm klɒk/",
+          "ipa_us": "/əˈlɑːrm klɑːk/",
+          "pos": "n. phrase",
+          "cefr": "A1",
+          "meaning_vi": "đồng hồ báo thức",
+          "definition_en": "A clock that makes a sound at a set time to wake you up.",
+          "example_en": "I set my alarm clock for six o'clock every night.",
+          "example_vi": "Tối nào tôi cũng đặt đồng hồ báo thức lúc 6 giờ.",
+          "collocations": [
+            "set an alarm",
+            "the alarm goes off (chuông reo)"
+          ],
+          "synonyms": [
+            "alarm"
+          ],
+          "word_family": [
+            "alarm (n., v.)"
+          ],
+          "usage_note_vi": "Chuông báo thức reo dùng cụm 'The alarm goes off'."
+        }
+      ]
+    },
+    {
+      "id": "evu_07",
+      "order": 9,
+      "title_en": "Unit 9 · Jobs & Workplace",
+      "title_vi": "Nghề nghiệp & Công việc",
+      "cefr": "A2",
+      "source": "Cambridge EVU Elementary • Unit 16",
+      "description_vi": "Từ vựng về nghề nghiệp, đồng nghiệp, phỏng vấn và môi trường làm việc hiện đại.",
+      "context_title": "A Busy Day at the Office",
+      "context_en": "My older brother works as a software engineer for a technology company in Hanoi. He has a full-time job with a good salary and supportive colleagues. Every morning, his team holds a short meeting to plan their daily tasks. Last year, he worked hard to gain experience and earned a promotion. Although his schedule is sometimes busy, he enjoys his career because he learns something new every day.",
+      "context_vi": "Anh trai tôi làm kỹ sư phần mềm cho một công ty công nghệ ở Hà Nội. Anh ấy có công việc toàn thời gian với mức lương tốt và những đồng nghiệp luôn hỗ trợ. Mỗi sáng nhóm anh ấy họp ngắn để lên kế hoạch công việc trong ngày. Năm ngoái anh ấy làm việc chăm chỉ để tích lũy kinh nghiệm và được thăng chức. Dù lịch trình đôi khi bận rộn, anh ấy vẫn yêu thích sự nghiệp của mình vì mỗi ngày đều học được điều mới.",
+      "words": [
+        {
+          "id": "evu07_01",
+          "word": "engineer",
+          "ipa_uk": "/ˌen.dʒɪˈnɪər/",
+          "ipa_us": "/ˌen.dʒɪˈnɪr/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "kỹ sư",
+          "definition_en": "A person whose job is to design or build machines, engines, software, or structures.",
+          "example_en": "He is an electrical engineer at a modern factory.",
+          "example_vi": "Anh ấy là một kỹ sư điện tại một nhà máy hiện đại.",
+          "collocations": [
+            "software engineer",
+            "mechanical engineer",
+            "civil engineer"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "engineering (n. - ngành kỹ thuật)"
+          ],
+          "usage_note_vi": "Luôn dùng mạo từ 'an' khi nói nghề nghiệp: 'She is AN engineer'."
+        },
+        {
+          "id": "evu07_02",
+          "word": "colleague",
+          "ipa_uk": "/ˈkɒl.iːɡ/",
+          "ipa_us": "/ˈkɑː.liːɡ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "đồng nghiệp",
+          "definition_en": "One of a group of people who work together.",
+          "example_en": "I often have lunch with my colleagues at noon.",
+          "example_vi": "Tôi thường ăn trưa cùng các đồng nghiệp vào buổi trưa.",
+          "collocations": [
+            "close colleague",
+            "work with colleagues"
+          ],
+          "synonyms": [
+            "co-worker"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Đừng nhầm với 'college' (/ˈkɒl.ɪdʒ/ - trường cao đẳng/đại học)! 'Colleague' kết thúc bằng âm /iːɡ/."
+        },
+        {
+          "id": "evu07_03",
+          "word": "salary",
+          "ipa_uk": "/ˈsæl.ər.i/",
+          "ipa_us": "/ˈsæl.ɚ.i/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "tiền lương (trả theo tháng/năm)",
+          "definition_en": "A fixed amount of money agreed every year as pay for an employee, usually paid monthly.",
+          "example_en": "The company offers a competitive starting salary.",
+          "example_vi": "Công ty đưa ra mức lương khởi điểm cạnh tranh.",
+          "collocations": [
+            "monthly salary",
+            "high salary",
+            "earn a salary"
+          ],
+          "synonyms": [
+            "pay",
+            "income",
+            "wages (lương theo giờ/tuần)"
+          ],
+          "word_family": [
+            "salaried (adj.)"
+          ],
+          "usage_note_vi": "'Salary' là lương cố định theo tháng/năm; 'wages' thường là tiền công trả theo giờ hoặc theo tuần."
+        },
+        {
+          "id": "evu07_04",
+          "word": "meeting",
+          "ipa_uk": "/ˈmiː.tɪŋ/",
+          "ipa_us": "/ˈmiː.t̬ɪŋ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "cuộc họp, buổi gặp mặt",
+          "definition_en": "An occasion when people come together to discuss or decide something.",
+          "example_en": "We have a team meeting at nine o'clock tomorrow.",
+          "example_vi": "Chúng tôi có cuộc họp nhóm lúc 9 giờ sáng mai.",
+          "collocations": [
+            "hold a meeting",
+            "attend a meeting",
+            "cancel a meeting"
+          ],
+          "synonyms": [
+            "conference",
+            "discussion"
+          ],
+          "word_family": [
+            "meet - met - met (v.)"
+          ],
+          "usage_note_vi": "Động từ chuẩn đi cùng: 'have/hold/attend a meeting'."
+        },
+        {
+          "id": "evu07_05",
+          "word": "experience",
+          "ipa_uk": "/ɪkˈspɪə.ri.əns/",
+          "ipa_us": "/ɪkˈspɪr.i.əns/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "kinh nghiệm (không đếm được); trải nghiệm (đếm được)",
+          "definition_en": "Knowledge or skill from doing, seeing, or feeling things.",
+          "example_en": "She has five years of teaching experience.",
+          "example_vi": "Cô ấy có năm năm kinh nghiệm giảng dạy.",
+          "collocations": [
+            "work experience",
+            "gain experience",
+            "an unforgettable experience"
+          ],
+          "synonyms": [
+            "expertise",
+            "background"
+          ],
+          "word_family": [
+            "experienced (adj. - có kinh nghiệm)"
+          ],
+          "usage_note_vi": "Khi mang nghĩa 'kinh nghiệm làm việc', KHÔNG đếm được ('a lot of experience', KHÔNG thêm s). Khi mang nghĩa 'một kỷ niệm/trải nghiệm' thì đếm được ('a great experience')."
+        },
+        {
+          "id": "evu07_06",
+          "word": "career",
+          "ipa_uk": "/kəˈrɪər/",
+          "ipa_us": "/kəˈrɪr/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "sự nghiệp",
+          "definition_en": "The job or series of jobs that you do during your working life.",
+          "example_en": "He wants to build a successful career in design.",
+          "example_vi": "Anh ấy muốn xây dựng một sự nghiệp thành công trong ngành thiết kế.",
+          "collocations": [
+            "career path",
+            "change career",
+            "career goal"
+          ],
+          "synonyms": [
+            "profession",
+            "vocation"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Phân biệt: 'job' (một công việc cụ thể) vs 'work' (công việc nói chung, không đếm được) vs 'career' (cả con đường sự nghiệp dài hạn)."
+        },
+        {
+          "id": "evu07_07",
+          "word": "full-time",
+          "ipa_uk": "/ˌfʊlˈtaɪm/",
+          "ipa_us": "/ˌfʊlˈtaɪm/",
+          "pos": "adj. / adv.",
+          "cefr": "A2",
+          "meaning_vi": "toàn thời gian",
+          "definition_en": "Done for the whole of a working week.",
+          "example_en": "After graduating, she found a full-time job.",
+          "example_vi": "Sau khi tốt nghiệp, cô ấy tìm được một công việc toàn thời gian.",
+          "collocations": [
+            "full-time job",
+            "work full-time",
+            "full-time student"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "part-time (bán thời gian)"
+          ],
+          "usage_note_vi": "Trái nghĩa là 'part-time' (bán thời gian)."
+        },
+        {
+          "id": "evu07_08",
+          "word": "interview",
+          "ipa_uk": "/ˈɪn.tə.vjuː/",
+          "ipa_us": "/ˈɪn.t̬ɚ.vjuː/",
+          "pos": "n. / v.",
+          "cefr": "A2",
+          "meaning_vi": "buổi phỏng vấn; phỏng vấn",
+          "definition_en": "A meeting in which someone asks you questions to see if you are suitable for a job.",
+          "example_en": "I have a job interview on Monday morning.",
+          "example_vi": "Tôi có một buổi phỏng vấn xin việc vào sáng thứ Hai.",
+          "collocations": [
+            "job interview",
+            "prepare for an interview",
+            "pass an interview"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "interviewer (người hỏi)",
+            "interviewee (ứng viên)"
+          ],
+          "usage_note_vi": "Trọng âm ở âm 1: /ˈɪn.tə.vjuː/."
+        },
+        {
+          "id": "evu07_09",
+          "word": "schedule",
+          "ipa_uk": "/ˈʃed.juːl/",
+          "ipa_us": "/ˈskedʒ.uːl/",
+          "pos": "n. / v.",
+          "cefr": "A2",
+          "meaning_vi": "lịch trình, thời khóa biểu",
+          "definition_en": "A list of planned activities or things to be done showing the times or dates.",
+          "example_en": "My study schedule includes 20 minutes of English every evening.",
+          "example_vi": "Lịch học của tôi gồm 20 phút tiếng Anh mỗi buổi tối.",
+          "collocations": [
+            "busy schedule",
+            "on schedule (đúng lịch)",
+            "behind schedule (trễ tiến độ)"
+          ],
+          "synonyms": [
+            "timetable",
+            "plan"
+          ],
+          "word_family": [
+            "scheduled (adj.)"
+          ],
+          "usage_note_vi": "Anh-Anh đọc /ˈʃed.juːl/, Anh-Mỹ đọc /ˈskedʒ.uːl/. Cả hai đều chuẩn quốc tế."
+        },
+        {
+          "id": "evu07_10",
+          "word": "apply",
+          "ipa_uk": "/əˈplaɪ/",
+          "ipa_us": "/əˈplaɪ/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "nộp đơn xin (việc/học bổng); áp dụng",
+          "definition_en": "To request something, usually officially, especially in writing.",
+          "example_en": "She decided to apply for a scholarship in Australia.",
+          "example_vi": "Cô ấy quyết định nộp đơn xin học bổng ở Úc.",
+          "collocations": [
+            "apply for a job",
+            "apply online",
+            "apply a rule"
+          ],
+          "synonyms": [
+            "submit an application"
+          ],
+          "word_family": [
+            "application (n.)",
+            "applicant (n. - ứng viên)"
+          ],
+          "usage_note_vi": "Xin việc/học bổng luôn đi với giới từ 'FOR': 'apply FOR a job'."
+        },
+        {
+          "id": "evu07_11",
+          "word": "promotion",
+          "ipa_uk": "/prəˈməʊ.ʃən/",
+          "ipa_us": "/prəˈmoʊ.ʃən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "sự thăng chức; chương trình khuyến mãi",
+          "definition_en": "The act of raising someone to a higher or more important position or rank.",
+          "example_en": "Congratulations on your promotion to team leader!",
+          "example_vi": "Chúc mừng bạn được thăng chức lên trưởng nhóm nhé!",
+          "collocations": [
+            "get a promotion",
+            "earn a promotion",
+            "sales promotion"
+          ],
+          "synonyms": [
+            "advancement"
+          ],
+          "word_family": [
+            "promote (v.)"
+          ],
+          "usage_note_vi": "Trong công việc nghĩa là 'thăng chức', trong mua sắm nghĩa là 'khuyến mãi'."
+        },
+        {
+          "id": "evu07_12",
+          "word": "responsible",
+          "ipa_uk": "/rɪˈspɒn.sə.bəl/",
+          "ipa_us": "/rɪˈspɑːn.sə.bəl/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "có trách nhiệm, chịu trách nhiệm",
+          "definition_en": "Having the job or duty of doing something or taking care of someone.",
+          "example_en": "She is responsible for organizing the school event.",
+          "example_vi": "Cô ấy chịu trách nhiệm tổ chức sự kiện của trường.",
+          "collocations": [
+            "be responsible for",
+            "a responsible person"
+          ],
+          "synonyms": [
+            "in charge of",
+            "reliable"
+          ],
+          "word_family": [
+            "responsibility (n.)",
+            "irresponsible (adj.)"
+          ],
+          "usage_note_vi": "Cấu trúc chuẩn: 'be responsible FOR + N / V-ing'."
+        }
+      ]
+    },
+    {
+      "id": "evu_06",
+      "order": 10,
+      "title_en": "Unit 10 · At School & University",
+      "title_vi": "Ở trường học & Đại học",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Unit 15",
+      "description_vi": "Từ vựng trường lớp, môn học, kỳ thi và kỹ năng tự học tiếng Anh hiệu quả.",
+      "context_title": "Preparing for the Final Exam",
+      "context_en": "This semester, my favourite subject is English because I want to study abroad in the future. Every evening, I finish my homework and revise my notes in the library. Next Friday we have an important exam, so I am practicing vocabulary every day to pass with a high grade. Whenever I make a mistake, I write it down in my notebook so I can improve quickly.",
+      "context_vi": "Học kỳ này môn yêu thích của tôi là tiếng Anh vì tôi muốn đi du học trong tương lai. Mỗi tối tôi làm xong bài tập về nhà và ôn lại ghi chép ở thư viện. Thứ Sáu tuần sau chúng tôi có kỳ thi quan trọng nên tôi luyện từ vựng mỗi ngày để đỗ với điểm cao. Mỗi khi mắc lỗi, tôi ghi lại vào sổ tay để tiến bộ thật nhanh.",
+      "words": [
+        {
+          "id": "evu06_01",
+          "word": "subject",
+          "ipa_uk": "/ˈsʌb.dʒekt/",
+          "ipa_us": "/ˈsʌb.dʒekt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "môn học; chủ đề",
+          "definition_en": "An area of knowledge that you study at school or university.",
+          "example_en": "Mathematics and English are my two best subjects.",
+          "example_vi": "Toán và tiếng Anh là hai môn học tốt nhất của tôi.",
+          "collocations": [
+            "school subject",
+            "favourite subject",
+            "change the subject"
+          ],
+          "synonyms": [
+            "topic",
+            "course"
+          ],
+          "word_family": [
+            "subjective (adj.)"
+          ],
+          "usage_note_vi": "Khi là danh từ (môn học/chủ ngữ), trọng âm rơi vào âm 1: /ˈsʌb.dʒekt/."
+        },
+        {
+          "id": "evu06_02",
+          "word": "homework",
+          "ipa_uk": "/ˈhəʊm.wɜːk/",
+          "ipa_us": "/ˈhoʊm.wɝːk/",
+          "pos": "n. (uncountable)",
+          "cefr": "A1",
+          "meaning_vi": "bài tập về nhà",
+          "definition_en": "Work that teachers give students to do at home.",
+          "example_en": "Have you finished your English homework yet?",
+          "example_vi": "Em đã làm xong bài tập tiếng Anh về nhà chưa?",
+          "collocations": [
+            "do homework",
+            "hand in homework",
+            "a lot of homework"
+          ],
+          "synonyms": [
+            "assignment"
+          ],
+          "word_family": [],
+          "usage_note_vi": "LỖI HAY GẶP: 'homework' KHÔNG ĐẾM ĐƯỢC -> KHÔNG nói 'many homeworks' hay 'a homework', mà nói 'a lot of homework' / 'a piece of homework'."
+        },
+        {
+          "id": "evu06_03",
+          "word": "revise",
+          "ipa_uk": "/rɪˈvaɪz/",
+          "ipa_us": "/rɪˈvaɪz/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "ôn tập (cho kỳ thi)",
+          "definition_en": "To study again something you have already learned, especially for an exam.",
+          "example_en": "You should revise your vocabulary after 3 days, 7 days, and 30 days.",
+          "example_vi": "Bạn nên ôn tập lại từ vựng sau 3 ngày, 7 ngày và 30 ngày.",
+          "collocations": [
+            "revise for an exam",
+            "revise notes"
+          ],
+          "synonyms": [
+            "review (US)",
+            "go over"
+          ],
+          "word_family": [
+            "revision (n. - sự ôn tập)"
+          ],
+          "usage_note_vi": "Anh-Anh dùng 'revise for an exam', Anh-Mỹ dùng 'review for an exam'."
+        },
+        {
+          "id": "evu06_04",
+          "word": "library",
+          "ipa_uk": "/ˈlaɪ.brər.i/",
+          "ipa_us": "/ˈlaɪ.brer.i/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "thư viện",
+          "definition_en": "A building or room containing books that you can read or borrow.",
+          "example_en": "I like studying in the school library because it is quiet.",
+          "example_vi": "Tôi thích học ở thư viện trường vì ở đó rất yên tĩnh.",
+          "collocations": [
+            "public library",
+            "borrow a book from the library",
+            "library card"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "librarian (n. - thủ thư)"
+          ],
+          "usage_note_vi": "Phân biệt với 'bookshop / bookstore' (hiệu sách để mua). Thư viện là nơi mượn sách ('borrow')."
+        },
+        {
+          "id": "evu06_05",
+          "word": "exam",
+          "ipa_uk": "/ɪɡˈzæm/",
+          "ipa_us": "/ɪɡˈzæm/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "kỳ thi, bài thi",
+          "definition_en": "A formal test of your knowledge or ability in a subject.",
+          "example_en": "She studied hard and passed the entrance exam.",
+          "example_vi": "Cô ấy học chăm chỉ và đã đỗ kỳ thi tuyển sinh.",
+          "collocations": [
+            "take an exam (đi thi)",
+            "pass an exam (đỗ)",
+            "fail an exam (trượt)"
+          ],
+          "synonyms": [
+            "examination",
+            "test"
+          ],
+          "word_family": [
+            "examine (v.)",
+            "examiner (n.)"
+          ],
+          "usage_note_vi": "Nói 'đi thi' dùng 'take an exam' hoặc 'sit an exam' (KHÔNG nói 'do an exam')."
+        },
+        {
+          "id": "evu06_06",
+          "word": "grade",
+          "ipa_uk": "/ɡreɪd/",
+          "ipa_us": "/ɡreɪd/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "điểm số; khối lớp",
+          "definition_en": "A number or letter that shows how good someone's work or performance is.",
+          "example_en": "He got a high grade in his speaking test.",
+          "example_vi": "Cậu ấy đạt điểm cao trong bài thi nói.",
+          "collocations": [
+            "get good grades",
+            "high grade",
+            "eighth grade"
+          ],
+          "synonyms": [
+            "mark (UK)",
+            "score"
+          ],
+          "word_family": [
+            "grade (v. - chấm điểm)"
+          ],
+          "usage_note_vi": "Anh-Anh thường nói 'get good marks', Anh-Mỹ nói 'get good grades'."
+        },
+        {
+          "id": "evu06_07",
+          "word": "mistake",
+          "ipa_uk": "/mɪˈsteɪk/",
+          "ipa_us": "/mɪˈsteɪk/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "lỗi sai, sự nhầm lẫn",
+          "definition_en": "An action, decision, or answer that is wrong.",
+          "example_en": "Do not be afraid to make mistakes when speaking English.",
+          "example_vi": "Đừng ngại mắc lỗi khi nói tiếng Anh.",
+          "collocations": [
+            "make a mistake",
+            "by mistake (vô tình)",
+            "learn from your mistakes"
+          ],
+          "synonyms": [
+            "error"
+          ],
+          "word_family": [
+            "mistaken (adj.)"
+          ],
+          "usage_note_vi": "Luôn dùng 'MAKE a mistake' (KHÔNG dùng 'do a mistake')."
+        },
+        {
+          "id": "evu06_08",
+          "word": "improve",
+          "ipa_uk": "/ɪmˈpruːv/",
+          "ipa_us": "/ɪmˈpruːv/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "cải thiện, tiến bộ",
+          "definition_en": "To become better, or to make something better.",
+          "example_en": "Reading short stories every day will improve your English.",
+          "example_vi": "Đọc truyện ngắn mỗi ngày sẽ cải thiện tiếng Anh của bạn.",
+          "collocations": [
+            "improve your skills",
+            "greatly improve",
+            "room for improvement"
+          ],
+          "synonyms": [
+            "get better",
+            "enhance"
+          ],
+          "word_family": [
+            "improvement (n.)"
+          ],
+          "usage_note_vi": "Đọc âm cuối /uːv/: /ɪmˈpruːv/."
+        },
+        {
+          "id": "evu06_09",
+          "word": "dictionary",
+          "ipa_uk": "/ˈdɪk.ʃən.ər.i/",
+          "ipa_us": "/ˈdɪk.ʃən.er.i/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "từ điển",
+          "definition_en": "A book or website that explains the meanings and pronunciation of words.",
+          "example_en": "Look up new words in a good English-English dictionary.",
+          "example_vi": "Hãy tra từ mới trong một cuốn từ điển Anh-Anh tốt.",
+          "collocations": [
+            "look up a word in a dictionary",
+            "online dictionary",
+            "bilingual dictionary"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Tra từ trong từ điển dùng cụm 'look up a word' (hoặc 'look it up')."
+        },
+        {
+          "id": "evu06_10",
+          "word": "semester",
+          "ipa_uk": "/sɪˈmes.tər/",
+          "ipa_us": "/səˈmes.tɚ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "học kỳ",
+          "definition_en": "One of the two periods into which a school or university year is divided.",
+          "example_en": "The new semester starts in early September.",
+          "example_vi": "Học kỳ mới bắt đầu vào đầu tháng Chín.",
+          "collocations": [
+            "first semester",
+            "this semester",
+            "end of the semester"
+          ],
+          "synonyms": [
+            "term (UK)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Mỹ dùng 'semester' (2 kỳ/năm), Anh-Anh thường dùng 'term' (3 kỳ/năm)."
+        },
+        {
+          "id": "evu06_11",
+          "word": "abroad",
+          "ipa_uk": "/əˈbrɔːd/",
+          "ipa_us": "/əˈbrɑːd/",
+          "pos": "adv.",
+          "cefr": "A2",
+          "meaning_vi": "ở nước ngoài, ra nước ngoài",
+          "definition_en": "In or to a foreign country.",
+          "example_en": "She hopes to study abroad after high school.",
+          "example_vi": "Cô ấy hy vọng sẽ đi du học sau khi tốt nghiệp cấp ba.",
+          "collocations": [
+            "study abroad",
+            "travel abroad",
+            "live abroad"
+          ],
+          "synonyms": [
+            "overseas"
+          ],
+          "word_family": [],
+          "usage_note_vi": "LỖI HAY GẶP: 'abroad' đã là trạng từ -> KHÔNG thêm giới từ 'to' hay 'in' trước nó ('go abroad', KHÔNG nói 'go to abroad')."
+        },
+        {
+          "id": "evu06_12",
+          "word": "pronunciation",
+          "ipa_uk": "/prəˌnʌn.siˈeɪ.ʃən/",
+          "ipa_us": "/prəˌnʌn.siˈeɪ.ʃən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "cách phát âm",
+          "definition_en": "The way in which a word or language is pronounced.",
+          "example_en": "Listening to audio every day helps your pronunciation.",
+          "example_vi": "Nghe âm thanh mỗi ngày giúp cải thiện phát âm của bạn.",
+          "collocations": [
+            "correct pronunciation",
+            "practice pronunciation"
+          ],
+          "synonyms": [
+            "accent (giọng vùng miền)"
+          ],
+          "word_family": [
+            "pronounce (v. - /prəˈnaʊns/)"
+          ],
+          "usage_note_vi": "Chú ý chính tả: động từ là 'proNOUNce' (có chữ o), nhưng danh từ là 'proNUNciation' (KHÔNG có chữ o, đọc /nʌn/)."
+        }
+      ]
+    },
+    {
+      "id": "evu_08",
+      "order": 11,
+      "title_en": "Unit 11 · Holidays, Travel & Transport",
+      "title_vi": "Kỳ nghỉ, Du lịch & Giao thông",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 30 & 31",
+      "description_vi": "Từ vựng đi máy bay, đặt khách sạn, hỏi đường và trải nghiệm du lịch quốc tế.",
+      "context_title": "Our Trip to Phu Quoc",
+      "context_en": "Last summer, our family booked a flight to Phu Quoc Island for a four-day holiday. We arrived at the airport two hours early to check in our luggage and get our boarding passes. Luckily, our flight was not delayed. When we landed, a taxi took us directly to our hotel near the beach. Every day we went sightseeing, took photos of the sunset, and bought local souvenirs for our friends.",
+      "context_vi": "Mùa hè năm ngoái gia đình tôi đặt vé máy bay đi đảo Phú Quốc cho kỳ nghỉ bốn ngày. Chúng tôi đến sân bay sớm hai tiếng để làm thủ tục ký gửi hành lý và lấy thẻ lên máy bay. May mắn là chuyến bay không bị hoãn. Khi hạ cánh, taxi chở thẳng chúng tôi về khách sạn gần biển. Mỗi ngày chúng tôi đi tham quan, chụp ảnh hoàng hôn và mua quà lưu niệm địa phương cho bạn bè.",
+      "words": [
+        {
+          "id": "evu08_01",
+          "word": "luggage",
+          "ipa_uk": "/ˈlʌɡ.ɪdʒ/",
+          "ipa_us": "/ˈlʌɡ.ɪdʒ/",
+          "pos": "n. (uncountable)",
+          "cefr": "A2",
+          "meaning_vi": "hành lý",
+          "definition_en": "The bags and suitcases that you take with you when you travel.",
+          "example_en": "Do not leave your luggage unattended at the airport.",
+          "example_vi": "Đừng để hành lý không có người trông coi ở sân bay.",
+          "collocations": [
+            "hand luggage (hành lý xách tay)",
+            "a piece of luggage",
+            "check in luggage"
+          ],
+          "synonyms": [
+            "baggage"
+          ],
+          "word_family": [],
+          "usage_note_vi": "LỖI KINH ĐIỂN: 'luggage' và 'baggage' KHÔNG ĐẾM ĐƯỢC -> KHÔNG có 'luggages'. Đếm bằng 'a piece of luggage' hoặc 'two suitcases'."
+        },
+        {
+          "id": "evu08_02",
+          "word": "passenger",
+          "ipa_uk": "/ˈpæs.ən.dʒər/",
+          "ipa_us": "/ˈpæs.ən.dʒɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "hành khách",
+          "definition_en": "A person who is travelling in a vehicle, train, boat, or plane, but is not driving it.",
+          "example_en": "All passengers must fasten their seatbelts before take-off.",
+          "example_vi": "Tất cả hành khách phải thắt dây an toàn trước khi cất cánh.",
+          "collocations": [
+            "airline passenger",
+            "passenger seat"
+          ],
+          "synonyms": [
+            "traveller"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Phân biệt với 'customer' (khách mua hàng) và 'guest' (khách sạn/khách mời)."
+        },
+        {
+          "id": "evu08_03",
+          "word": "flight",
+          "ipa_uk": "/flaɪt/",
+          "ipa_us": "/flaɪt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "chuyến bay",
+          "definition_en": "A journey in an aircraft.",
+          "example_en": "Our flight to Da Nang takes about one hour and twenty minutes.",
+          "example_vi": "Chuyến bay của chúng tôi đến Đà Nẵng mất khoảng 1 tiếng 20 phút.",
+          "collocations": [
+            "book a flight",
+            "direct flight",
+            "miss a flight",
+            "flight attendant"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "fly - flew - flown (v.)"
+          ],
+          "usage_note_vi": "Chữ 'gh' câm: /flaɪt/."
+        },
+        {
+          "id": "evu08_04",
+          "word": "boarding pass",
+          "ipa_uk": "/ˈbɔː.dɪŋ pɑːs/",
+          "ipa_us": "/ˈbɔːr.dɪŋ pæs/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "thẻ lên máy bay",
+          "definition_en": "A card or digital code that a passenger must have to get on an aircraft.",
+          "example_en": "Please show your passport and boarding pass at the gate.",
+          "example_vi": "Vui lòng xuất trình hộ chiếu và thẻ lên máy bay tại cửa ra máy bay.",
+          "collocations": [
+            "print a boarding pass",
+            "boarding gate",
+            "boarding time"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "board (v. - lên tàu/máy bay)"
+          ],
+          "usage_note_vi": "Cụm từ bắt buộc biết khi đi sân bay quốc tế."
+        },
+        {
+          "id": "evu08_05",
+          "word": "delay",
+          "ipa_uk": "/dɪˈleɪ/",
+          "ipa_us": "/dɪˈleɪ/",
+          "pos": "v. / n.",
+          "cefr": "A2",
+          "meaning_vi": "trì hoãn, chậm trễ",
+          "definition_en": "To make something happen at a later time than originally planned.",
+          "example_en": "The train was delayed by thirty minutes due to heavy rain.",
+          "example_vi": "Chuyến tàu bị hoãn 30 phút do mưa lớn.",
+          "collocations": [
+            "be delayed",
+            "without delay",
+            "traffic delay"
+          ],
+          "synonyms": [
+            "postpone",
+            "hold up"
+          ],
+          "word_family": [
+            "delayed (adj.)"
+          ],
+          "usage_note_vi": "Khi nói chuyến bay bị hoãn, dùng bị động: 'The flight is/was delayed'."
+        },
+        {
+          "id": "evu08_06",
+          "word": "book",
+          "ipa_uk": "/bʊk/",
+          "ipa_us": "/bʊk/",
+          "pos": "v.",
+          "cefr": "A1",
+          "meaning_vi": "đặt trước (vé, phòng, bàn)",
+          "definition_en": "To arrange to have a seat, room, or table at a particular time in the future.",
+          "example_en": "We booked a hotel room online two weeks in advance.",
+          "example_vi": "Chúng tôi đã đặt phòng khách sạn trực tuyến trước hai tuần.",
+          "collocations": [
+            "book a ticket",
+            "book a room",
+            "book a table",
+            "fully booked"
+          ],
+          "synonyms": [
+            "reserve"
+          ],
+          "word_family": [
+            "booking (n. - việc đặt chỗ)"
+          ],
+          "usage_note_vi": "Ngoài nghĩa danh từ là 'quyển sách', động từ 'book' cực kỳ phổ biến trong du lịch."
+        },
+        {
+          "id": "evu08_07",
+          "word": "sightseeing",
+          "ipa_uk": "/ˈsaɪtˌsiː.ɪŋ/",
+          "ipa_us": "/ˈsaɪtˌsiː.ɪŋ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "việc đi tham quan ngắm cảnh",
+          "definition_en": "The activity of visiting interesting places, especially by people on holiday.",
+          "example_en": "We spent the whole afternoon going sightseeing in Hoi An.",
+          "example_vi": "Chúng tôi dành cả buổi chiều đi tham quan ở Hội An.",
+          "collocations": [
+            "go sightseeing",
+            "sightseeing tour"
+          ],
+          "synonyms": [
+            "touring"
+          ],
+          "word_family": [
+            "sight (n.)",
+            "see (v.)"
+          ],
+          "usage_note_vi": "Luôn dùng 'GO sightseeing', KHÔNG dùng 'do sightseeing' hay 'make sightseeing'."
+        },
+        {
+          "id": "evu08_08",
+          "word": "souvenir",
+          "ipa_uk": "/ˌsuː.vənˈɪər/",
+          "ipa_us": "/ˌsuː.vəˈnɪr/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "quà lưu niệm",
+          "definition_en": "Something you buy or keep to help you remember a holiday or special event.",
+          "example_en": "I bought a wooden keychain as a souvenir from Da Lat.",
+          "example_vi": "Tôi mua một móc khóa gỗ làm quà lưu niệm từ Đà Lạt.",
+          "collocations": [
+            "buy a souvenir",
+            "souvenir shop"
+          ],
+          "synonyms": [
+            "keepsake",
+            "memento"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Từ gốc tiếng Pháp nên đọc là /ˌsuː.vəˈnɪr/ ('su-vơ-nia'), không đọc 'sau-ve-nia'."
+        },
+        {
+          "id": "evu08_09",
+          "word": "passport",
+          "ipa_uk": "/ˈpɑːs.pɔːt/",
+          "ipa_us": "/ˈpæs.pɔːrt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "hộ chiếu",
+          "definition_en": "An official document that you need to travel to other countries.",
+          "example_en": "Check that your passport is valid before flying abroad.",
+          "example_vi": "Hãy kiểm tra xem hộ chiếu của bạn còn hạn không trước khi bay ra nước ngoài.",
+          "collocations": [
+            "valid passport",
+            "passport control",
+            "renew a passport"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Đừng nhầm với 'password' (/ˈpɑːs.wɜːd/ - mật khẩu)."
+        },
+        {
+          "id": "evu08_10",
+          "word": "destination",
+          "ipa_uk": "/ˌdes.tɪˈneɪ.ʃən/",
+          "ipa_us": "/ˌdes.təˈneɪ.ʃən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "điểm đến",
+          "definition_en": "The place where someone is going or where something is being sent.",
+          "example_en": "Ha Long Bay is a popular tourist destination in Vietnam.",
+          "example_vi": "Vịnh Hạ Long là một điểm đến du lịch nổi tiếng ở Việt Nam.",
+          "collocations": [
+            "tourist destination",
+            "reach your destination",
+            "final destination"
+          ],
+          "synonyms": [
+            "stop",
+            "goal"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Rất hay dùng trong chủ đề du lịch của IELTS/TOEIC."
+        },
+        {
+          "id": "evu08_11",
+          "word": "traffic jam",
+          "ipa_uk": "/ˈtræf.ɪk dʒæm/",
+          "ipa_us": "/ˈtræf.ɪk dʒæm/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "tắc đường, kẹt xe",
+          "definition_en": "A large number of vehicles close together and unable to move or moving very slowly.",
+          "example_en": "I was late for class because I got stuck in a traffic jam.",
+          "example_vi": "Tôi bị trễ học vì mắc kẹt trong vụ tắc đường.",
+          "collocations": [
+            "stuck in a traffic jam",
+            "heavy traffic",
+            "rush hour"
+          ],
+          "synonyms": [
+            "congestion"
+          ],
+          "word_family": [
+            "traffic (n. - không đếm được)"
+          ],
+          "usage_note_vi": "'Traffic' không đếm được ('heavy traffic'), nhưng 'a traffic jam' đếm được."
+        },
+        {
+          "id": "evu08_12",
+          "word": "comfortable journey",
+          "ipa_uk": "/ˈdʒɜː.ni/",
+          "ipa_us": "/ˈdʒɝː.ni/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "hành trình, chuyến đi",
+          "definition_en": "The act of travelling from one place to another, especially in a vehicle.",
+          "example_en": "Have a safe and comfortable journey home!",
+          "example_vi": "Chúc bạn có một hành trình về nhà an toàn và thoải mái nhé!",
+          "collocations": [
+            "long journey",
+            "safe journey",
+            "go on a journey"
+          ],
+          "synonyms": [
+            "trip",
+            "voyage (đường biển)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Phân biệt: 'travel' (việc đi lại nói chung, không đếm được), 'trip' (chuyến đi ngắn có mục đích), 'journey' (quá trình di chuyển từ A đến B)."
+        }
+      ]
+    },
+    {
+      "id": "evu_09",
+      "order": 12,
+      "title_en": "Unit 12 · Shops, Shopping & Money",
+      "title_vi": "Cửa hàng, Mua sắm & Tiền bạc",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 4 & 19",
+      "description_vi": "Từ vựng thử đồ, hỏi giá, giảm giá, thanh toán và quản lý chi tiêu.",
+      "context_title": "Shopping for a Winter Jacket",
+      "context_en": "Last weekend, I went to the shopping mall to buy a warm jacket for winter. First, I tried on a medium size in the changing room, and it fit me perfectly. The original price was quite expensive, but luckily there was a thirty percent discount. I paid by card at the counter and kept the receipt in case I needed to exchange it. It was a great bargain!",
+      "context_vi": "Cuối tuần trước tôi đến trung tâm thương mại để mua một chiếc áo khoác ấm cho mùa đông. Đầu tiên tôi thử cỡ M trong phòng thử đồ và nó vừa in. Giá gốc khá đắt nhưng may mắn là đang được giảm giá 30%. Tôi thanh toán bằng thẻ ở quầy và giữ lại hóa đơn phòng khi cần đổi. Đúng là một món hời tuyệt vời!",
+      "words": [
+        {
+          "id": "evu09_01",
+          "word": "try on",
+          "ipa_uk": "/traɪ ɒn/",
+          "ipa_us": "/traɪ ɑːn/",
+          "pos": "phrasal v.",
+          "cefr": "A1",
+          "meaning_vi": "thử đồ (quần áo, giày dép)",
+          "definition_en": "To put on a piece of clothing to see if it fits and looks good.",
+          "example_en": "Excuse me, can I try on this blue shirt?",
+          "example_vi": "Xin lỗi, tôi có thể thử chiếc áo sơ mi xanh này không?",
+          "collocations": [
+            "try on shoes",
+            "try it on"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "try (v.)"
+          ],
+          "usage_note_vi": "Khi dùng đại từ 'it/them', PHẢI đặt ở giữa: 'Can I try IT on?' (KHÔNG nói 'try on it')."
+        },
+        {
+          "id": "evu09_02",
+          "word": "discount",
+          "ipa_uk": "/ˈdɪs.kaʊnt/",
+          "ipa_us": "/ˈdɪs.kaʊnt/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "giảm giá, chiết khấu",
+          "definition_en": "A reduction in the usual price of something.",
+          "example_en": "Students get a 20% discount at this bookstore.",
+          "example_vi": "Học sinh sinh viên được giảm giá 20% ở hiệu sách này.",
+          "collocations": [
+            "get a discount",
+            "at a discount",
+            "student discount"
+          ],
+          "synonyms": [
+            "price cut",
+            "reduction"
+          ],
+          "word_family": [
+            "discounted (adj.)"
+          ],
+          "usage_note_vi": "Dùng kèm 'on sale' (đang giảm giá) hoặc '20% off'."
+        },
+        {
+          "id": "evu09_03",
+          "word": "receipt",
+          "ipa_uk": "/rɪˈsiːt/",
+          "ipa_us": "/rɪˈsiːt/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "biên lai, hóa đơn mua hàng",
+          "definition_en": "A piece of paper that proves you have paid for something.",
+          "example_en": "Please keep your receipt if you want to return the item.",
+          "example_vi": "Vui lòng giữ biên lai nếu bạn muốn trả lại món hàng.",
+          "collocations": [
+            "keep the receipt",
+            "ask for a receipt"
+          ],
+          "synonyms": [
+            "proof of purchase"
+          ],
+          "word_family": [
+            "receive (v. - nhận)"
+          ],
+          "usage_note_vi": "CHÚ Ý ÂM CÂM: Chữ 'p' hoàn toàn CÂM -> đọc là /rɪˈsiːt/ ('ri-xít'), KHÔNG đọc 'ri-xíp'."
+        },
+        {
+          "id": "evu09_04",
+          "word": "bargain",
+          "ipa_uk": "/ˈbɑː.ɡɪn/",
+          "ipa_us": "/ˈbɑːr.ɡɪn/",
+          "pos": "n. / v.",
+          "cefr": "A2",
+          "meaning_vi": "món hời (mua rẻ); mặc cả",
+          "definition_en": "Something on sale at a lower price than its true value.",
+          "example_en": "These running shoes cost only half price—what a bargain!",
+          "example_vi": "Đôi giày chạy này chỉ tốn nửa giá—thật là một món hời!",
+          "collocations": [
+            "a real bargain",
+            "bargain price",
+            "bargain with a seller"
+          ],
+          "synonyms": [
+            "good deal"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Đọc /ˈbɑːr.ɡɪn/ ('ba-gìn'), không đọc 'ba-gên'."
+        },
+        {
+          "id": "evu09_05",
+          "word": "afford",
+          "ipa_uk": "/əˈfɔːd/",
+          "ipa_us": "/əˈfɔːrd/",
+          "pos": "v.",
+          "cefr": "A2",
+          "meaning_vi": "đủ khả năng chi trả",
+          "definition_en": "To have enough money to buy or pay for something.",
+          "example_en": "I cannot afford to buy a new laptop right now.",
+          "example_vi": "Hiện tại tôi chưa đủ tiền để mua máy tính xách tay mới.",
+          "collocations": [
+            "can afford to do something",
+            "cannot afford"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "affordable (adj. - giá phải chăng)"
+          ],
+          "usage_note_vi": "Hầu như luôn đi với 'can / could / be able to': 'can afford + N / to V'."
+        },
+        {
+          "id": "evu09_06",
+          "word": "expensive",
+          "ipa_uk": "/ɪkˈspen.sɪv/",
+          "ipa_us": "/ɪkˈspen.sɪv/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "đắt tiền",
+          "definition_en": "Costing a lot of money.",
+          "example_en": "Living in the city centre is very expensive.",
+          "example_vi": "Sống ở trung tâm thành phố rất đắt đỏ.",
+          "collocations": [
+            "too expensive",
+            "expensive taste"
+          ],
+          "synonyms": [
+            "costly",
+            "pricey"
+          ],
+          "word_family": [
+            "inexpensive (adj. - không đắt)",
+            "expense (n. - chi phí)"
+          ],
+          "usage_note_vi": "Trái nghĩa phổ biến: 'cheap' (rẻ) hoặc 'affordable' (phải chăng)."
+        },
+        {
+          "id": "evu09_07",
+          "word": "customer",
+          "ipa_uk": "/ˈkʌs.tə.mər/",
+          "ipa_us": "/ˈkʌs.tə.mɚ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "khách hàng",
+          "definition_en": "A person who buys goods or a service.",
+          "example_en": "The shop assistant greeted every customer warmly.",
+          "example_vi": "Nhân viên bán hàng chào đón mọi khách hàng rất niềm nở.",
+          "collocations": [
+            "regular customer",
+            "customer service",
+            "satisfied customer"
+          ],
+          "synonyms": [
+            "shopper",
+            "client"
+          ],
+          "word_family": [],
+          "usage_note_vi": "'Customer' mua hàng hóa/dịch vụ bán lẻ; 'client' dùng cho dịch vụ chuyên môn (luật sư, kiến trúc sư)."
+        },
+        {
+          "id": "evu09_08",
+          "word": "fit",
+          "ipa_uk": "/fɪt/",
+          "ipa_us": "/fɪt/",
+          "pos": "v. / adj.",
+          "cefr": "A2",
+          "meaning_vi": "vừa vặn (kích cỡ); khỏe khoắn cân đối",
+          "definition_en": "To be the right size or shape for someone or something.",
+          "example_en": "These jeans fit me really well.",
+          "example_vi": "Chiếc quần jean này mặc rất vừa với tôi.",
+          "collocations": [
+            "fit perfectly",
+            "keep fit (giữ dáng/khỏe mạnh)"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "fitness (n.)"
+          ],
+          "usage_note_vi": "Phân biệt: 'fit' = vừa kích cỡ; 'suit' = hợp màu sắc/phong cách ('Blue suits you'); 'match' = hai món hợp nhau ('Your shoes match your bag')."
+        },
+        {
+          "id": "evu09_09",
+          "word": "exchange",
+          "ipa_uk": "/ɪksˈtʃeɪndʒ/",
+          "ipa_us": "/ɪksˈtʃeɪndʒ/",
+          "pos": "v. / n.",
+          "cefr": "A2",
+          "meaning_vi": "đổi hàng; trao đổi",
+          "definition_en": "To give something to someone and receive something else from them.",
+          "example_en": "Can I exchange this shirt for a larger size?",
+          "example_vi": "Tôi có thể đổi chiếc áo này sang cỡ lớn hơn không?",
+          "collocations": [
+            "exchange A for B",
+            "exchange rate (tỷ giá)",
+            "language exchange"
+          ],
+          "synonyms": [
+            "swap",
+            "trade"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Cấu trúc: 'exchange something FOR something else'."
+        },
+        {
+          "id": "evu09_10",
+          "word": "cash",
+          "ipa_uk": "/kæʃ/",
+          "ipa_us": "/kæʃ/",
+          "pos": "n. (uncountable)",
+          "cefr": "A1",
+          "meaning_vi": "tiền mặt",
+          "definition_en": "Money in the form of notes and coins.",
+          "example_en": "Do you prefer to pay in cash or by card?",
+          "example_vi": "Bạn thích thanh toán bằng tiền mặt hay bằng thẻ?",
+          "collocations": [
+            "pay in cash",
+            "cash machine / ATM",
+            "short of cash"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "cashier (n. - thu ngân)"
+          ],
+          "usage_note_vi": "Chú ý giới từ chuẩn: 'pay IN cash', nhưng 'pay BY card / bank transfer'."
+        },
+        {
+          "id": "evu09_11",
+          "word": "changing room",
+          "ipa_uk": "/ˈtʃeɪn.dʒɪŋ ruːm/",
+          "ipa_us": "/ˈtʃeɪn.dʒɪŋ ruːm/",
+          "pos": "n. phrase",
+          "cefr": "A2",
+          "meaning_vi": "phòng thử đồ / phòng thay đồ",
+          "definition_en": "A room in a shop where you can try on clothes before buying them.",
+          "example_en": "The changing rooms are at the back of the store.",
+          "example_vi": "Phòng thử đồ nằm ở phía sau cửa hàng.",
+          "collocations": [
+            "fitting room (US)",
+            "changing room"
+          ],
+          "synonyms": [
+            "fitting room"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Anh-Anh dùng 'changing room', Anh-Mỹ hay dùng 'fitting room'."
+        },
+        {
+          "id": "evu09_12",
+          "word": "save money",
+          "ipa_uk": "/seɪv ˈmʌn.i/",
+          "ipa_us": "/seɪv ˈmʌn.i/",
+          "pos": "v. phrase",
+          "cefr": "A1",
+          "meaning_vi": "tiết kiệm tiền",
+          "definition_en": "To keep money instead of spending it, especially to buy something later.",
+          "example_en": "I am saving money to buy a good English course.",
+          "example_vi": "Tôi đang tiết kiệm tiền để mua một khóa học tiếng Anh chất lượng.",
+          "collocations": [
+            "save up for",
+            "spend money on",
+            "waste money"
+          ],
+          "synonyms": [
+            "put money aside"
+          ],
+          "word_family": [
+            "savings (n. pl. - tiền tiết kiệm)"
+          ],
+          "usage_note_vi": "Tiêu tiền vào việc gì dùng 'spend money ON something'."
+        }
+      ]
+    },
+    {
+      "id": "evu_10",
+      "order": 13,
+      "title_en": "Unit 13 · Weather, Nature & Technology",
+      "title_vi": "Thời tiết, Thiên nhiên & Công nghệ",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 32 & 53",
+      "description_vi": "Từ vựng miêu tả khí hậu, môi trường tự nhiên và thiết bị công nghệ quen thuộc.",
+      "context_title": "Checking the Forecast Online",
+      "context_en": "Before going hiking in the mountains, we checked the weather forecast on a smartphone app. The sky looked cloudy in the morning, and the wind was quite cool, so we packed raincoats just in case of a sudden storm. Luckily, the weather stayed pleasant and sunny all afternoon. We took photos of the green valley and uploaded them online as soon as we got Wi-Fi connection at the hotel.",
+      "context_vi": "Trước khi đi leo núi, chúng tôi kiểm tra dự báo thời tiết trên ứng dụng điện thoại. Trời có vẻ nhiều mây vào buổi sáng và gió khá mát nên chúng tôi mang theo áo mưa phòng cơn bão bất chợt. May mắn là thời tiết dễ chịu và có nắng cả buổi chiều. Chúng tôi chụp ảnh thung lũng xanh và tải lên mạng ngay khi có kết nối Wi-Fi ở khách sạn.",
+      "words": [
+        {
+          "id": "evu10_01",
+          "word": "forecast",
+          "ipa_uk": "/ˈfɔː.kɑːst/",
+          "ipa_us": "/ˈfɔːr.kæst/",
+          "pos": "n. / v.",
+          "cefr": "A2",
+          "meaning_vi": "dự báo (thời tiết, kinh tế)",
+          "definition_en": "A statement of what is judged likely to happen in the future, especially regarding weather.",
+          "example_en": "The weather forecast says it will rain tomorrow afternoon.",
+          "example_vi": "Dự báo thời tiết nói chiều mai trời sẽ mưa.",
+          "collocations": [
+            "weather forecast",
+            "check the forecast"
+          ],
+          "synonyms": [
+            "prediction"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Trọng âm ở âm 1: /ˈfɔːr.kæst/."
+        },
+        {
+          "id": "evu10_02",
+          "word": "temperature",
+          "ipa_uk": "/ˈtem.prə.tʃər/",
+          "ipa_us": "/ˈtem.prə.tʃɚ/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "nhiệt độ",
+          "definition_en": "The measured amount of heat in a place or in the body.",
+          "example_en": "The temperature in Hanoi drops to 15 degrees in winter.",
+          "example_vi": "Nhiệt độ ở Hà Nội giảm xuống 15 độ vào mùa đông.",
+          "collocations": [
+            "high temperature",
+            "room temperature",
+            "degrees Celsius"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Phát âm tự nhiên rút gọn thành 3 âm tiết: /ˈtem.prə.tʃɚ/."
+        },
+        {
+          "id": "evu10_03",
+          "word": "humid",
+          "ipa_uk": "/ˈhjuː.mɪd/",
+          "ipa_us": "/ˈhjuː.mɪd/",
+          "pos": "adj.",
+          "cefr": "A2",
+          "meaning_vi": "ẩm ướt, nồm ẩm (thời tiết)",
+          "definition_en": "Containing extremely small drops of water in the air.",
+          "example_en": "Vietnam can be very hot and humid in July.",
+          "example_vi": "Việt Nam có thể rất nóng và ẩm vào tháng Bảy.",
+          "collocations": [
+            "hot and humid",
+            "humid climate"
+          ],
+          "synonyms": [
+            "damp",
+            "muggy"
+          ],
+          "word_family": [
+            "humidity (n. - độ ẩm)"
+          ],
+          "usage_note_vi": "Từ cực kỳ thiết thực để người Việt miêu tả thời tiết quê hương mình."
+        },
+        {
+          "id": "evu10_04",
+          "word": "storm",
+          "ipa_uk": "/stɔːm/",
+          "ipa_us": "/stɔːrm/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "cơn bão, giông bão",
+          "definition_en": "An extreme weather condition with very strong wind and heavy rain.",
+          "example_en": "Stay indoors when a heavy storm arrives.",
+          "example_vi": "Hãy ở trong nhà khi cơn bão lớn ập đến.",
+          "collocations": [
+            "heavy storm",
+            "thunderstorm (giông sấm)",
+            "stormy weather"
+          ],
+          "synonyms": [
+            "typhoon (bão nhiệt đới lớn)"
+          ],
+          "word_family": [
+            "stormy (adj.)"
+          ],
+          "usage_note_vi": "Bão nhiệt đới mạnh ở châu Á gọi là 'typhoon' (/taɪˈfuːn/)."
+        },
+        {
+          "id": "evu10_05",
+          "word": "environment",
+          "ipa_uk": "/ɪnˈvaɪ.rən.mənt/",
+          "ipa_us": "/ɪnˈvaɪ.rən.mənt/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "môi trường",
+          "definition_en": "The air, water, and land in or on which people, animals, and plants live.",
+          "example_en": "We should recycle plastic bottles to protect the environment.",
+          "example_vi": "Chúng ta nên tái chế chai nhựa để bảo vệ môi trường.",
+          "collocations": [
+            "protect the environment",
+            "natural environment",
+            "working environment"
+          ],
+          "synonyms": [
+            "surroundings"
+          ],
+          "word_family": [
+            "environmental (adj.)"
+          ],
+          "usage_note_vi": "Luôn có mạo từ 'THE' khi nói môi trường tự nhiên: 'the environment'. Chú ý chính tả có chữ 'n' trước 'm': enviroNment."
+        },
+        {
+          "id": "evu10_06",
+          "word": "mountain",
+          "ipa_uk": "/ˈmaʊn.tɪn/",
+          "ipa_us": "/ˈmaʊn.tən/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "ngọn núi",
+          "definition_en": "A raised part of the earth's surface, much larger than a hill.",
+          "example_en": "Fansipan is the highest mountain in Vietnam.",
+          "example_vi": "Fansipan là ngọn núi cao nhất Việt Nam.",
+          "collocations": [
+            "climb a mountain",
+            "mountain range",
+            "mountain view"
+          ],
+          "synonyms": [
+            "peak"
+          ],
+          "word_family": [
+            "mountainous (adj.)"
+          ],
+          "usage_note_vi": "Đuôi '-tain' đọc nhẹ /tɪn/ hoặc /tən/, KHÔNG đọc là 'tên'."
+        },
+        {
+          "id": "evu10_07",
+          "word": "download",
+          "ipa_uk": "/ˌdaʊnˈləʊd/",
+          "ipa_us": "/ˈdaʊn.loʊd/",
+          "pos": "v. / n.",
+          "cefr": "A1",
+          "meaning_vi": "tải xuống",
+          "definition_en": "To copy or move programs or information into a computer's memory from the internet.",
+          "example_en": "You can download the audio files to study offline.",
+          "example_vi": "Bạn có thể tải các tệp âm thanh xuống để học ngoại tuyến.",
+          "collocations": [
+            "download an app",
+            "download a file",
+            "free download"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "upload (v. - tải lên)"
+          ],
+          "usage_note_vi": "Trái nghĩa là 'upload' (tải lên mạng)."
+        },
+        {
+          "id": "evu10_08",
+          "word": "password",
+          "ipa_uk": "/ˈpɑːs.wɜːd/",
+          "ipa_us": "/ˈpæs.wɝːd/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "mật khẩu",
+          "definition_en": "A secret word or combination of letters and numbers used to log into a computer or account.",
+          "example_en": "Never share your bank password with anyone.",
+          "example_vi": "Không bao giờ chia sẻ mật khẩu ngân hàng với bất kỳ ai.",
+          "collocations": [
+            "strong password",
+            "enter a password",
+            "reset your password"
+          ],
+          "synonyms": [
+            "passcode"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Đọc /ˈpæs.wɝːd/ (giống 'word' = /wɝːd/)."
+        },
+        {
+          "id": "evu10_09",
+          "word": "connection",
+          "ipa_uk": "/kəˈnek.ʃən/",
+          "ipa_us": "/kəˈnek.ʃən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "kết nối (mạng); mối liên hệ",
+          "definition_en": "A link between electronic devices or a relationship between people or ideas.",
+          "example_en": "The internet connection is very fast in this café.",
+          "example_vi": "Kết nối internet ở quán cà phê này rất nhanh.",
+          "collocations": [
+            "internet connection",
+            "lose connection",
+            "make a connection"
+          ],
+          "synonyms": [
+            "link"
+          ],
+          "word_family": [
+            "connect (v.)",
+            "connected (adj.)",
+            "disconnect (v.)"
+          ],
+          "usage_note_vi": "Động từ 'connect' đi với giới từ 'TO': 'connect to Wi-Fi'."
+        },
+        {
+          "id": "evu10_10",
+          "word": "battery",
+          "ipa_uk": "/ˈbæt.ər.i/",
+          "ipa_us": "/ˈbæt̬.ɚ.i/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "pin (điện thoại, máy tính)",
+          "definition_en": "A device that produces electricity to power electronic items.",
+          "example_en": "My phone battery is low; I need to charge it.",
+          "example_vi": "Pin điện thoại của tôi sắp hết rồi; tôi cần sạc pin.",
+          "collocations": [
+            "low battery",
+            "charge the battery",
+            "battery life",
+            "run out of battery"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "batteries (pl.)"
+          ],
+          "usage_note_vi": "Hết pin nói là: 'My phone is out of battery' hoặc 'My battery is dead'."
+        },
+        {
+          "id": "evu10_11",
+          "word": "keyboard",
+          "ipa_uk": "/ˈkiː.bɔːd/",
+          "ipa_us": "/ˈkiː.bɔːrd/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "bàn phím",
+          "definition_en": "The set of keys on a computer or musical instrument that you press to operate it.",
+          "example_en": "Practice typing English words on your keyboard to remember spelling.",
+          "example_vi": "Hãy luyện gõ từ tiếng Anh trên bàn phím để nhớ chính tả.",
+          "collocations": [
+            "wireless keyboard",
+            "keyboard shortcut"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "key (n.)"
+          ],
+          "usage_note_vi": "Cụm hay gặp: 'keyboard shortcut' (phím tắt)."
+        },
+        {
+          "id": "evu10_12",
+          "word": "useful",
+          "ipa_uk": "/ˈjuːs.fəl/",
+          "ipa_us": "/ˈjuːs.fəl/",
+          "pos": "adj.",
+          "cefr": "A1",
+          "meaning_vi": "hữu ích, có ích",
+          "definition_en": "Effective; helping you to do or achieve something.",
+          "example_en": "Spaced repetition is a very useful method for learning vocabulary.",
+          "example_vi": "Lặp lại ngắt quãng là một phương pháp rất hữu ích để học từ vựng.",
+          "collocations": [
+            "useful tip",
+            "useful information",
+            "come in useful"
+          ],
+          "synonyms": [
+            "helpful",
+            "practical"
+          ],
+          "word_family": [
+            "use (v., n.)",
+            "useless (adj. - vô ích)",
+            "usefulness (n.)"
+          ],
+          "usage_note_vi": "LỖI MẠO TỪ: Dù viết bằng chữ 'u', âm đầu là /j/ (phụ âm) -> dùng 'A useful app' (KHÔNG dùng 'an useful app')."
+        }
+      ]
+    },
+    {
+      "id": "evu_14_sports",
+      "order": 14,
+      "title_en": "Unit 14 · Sports, Cinema & Free time",
+      "title_vi": "Thể thao, Điện ảnh & Giải trí",
+      "cefr": "A1-A2",
+      "source": "Cambridge EVU Elementary • Units 23–25",
+      "description_vi": "Cách phân biệt PLAY / GO / DO với các môn thể thao và từ vựng sở thích giải trí cuối tuần.",
+      "context_title": "My Active Weekend",
+      "context_en": "I love staying active in my free time. On Saturday mornings, I play badminton with my neighbours and sometimes go swimming at the local pool. My sister prefers to do yoga at home because it helps her stay calm and flexible. In the evening, we often go to the cinema to watch an exciting comedy or action film, or simply stay home to listen to podcasts and read novels.",
+      "context_vi": "Tôi thích vận động vào thời gian rảnh. Sáng thứ Bảy tôi chơi cầu lông với hàng xóm và thỉnh thoảng đi bơi ở bể bơi gần nhà. Chị gái tôi thích tập yoga ở nhà hơn vì giúp giữ bình tĩnh và dẻo dai. Buổi tối chúng tôi hay ra rạp xem một bộ phim hài hoặc hành động thú vị, hoặc đơn giản là ở nhà nghe podcast và đọc tiểu thuyết.",
+      "words": [
+        {
+          "id": "evu14s_01",
+          "word": "badminton",
+          "ipa_uk": "/ˈbæd.mɪn.tən/",
+          "ipa_us": "/ˈbæd.mɪn.tən/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "môn cầu lông",
+          "definition_en": "A sport in which two or four players hit a shuttlecock across a net with rackets.",
+          "example_en": "Badminton is one of the most popular sports in Vietnam.",
+          "example_vi": "Cầu lông là một trong những môn thể thao phổ biến nhất ở Việt Nam.",
+          "collocations": [
+            "play badminton",
+            "badminton court",
+            "badminton racket"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Môn có bóng/cầu và chơi đối kháng luôn dùng động từ \"PLAY\": play badminton/football/tennis."
+        },
+        {
+          "id": "evu14s_02",
+          "word": "swimming",
+          "ipa_uk": "/ˈswɪm.ɪŋ/",
+          "ipa_us": "/ˈswɪm.ɪŋ/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "bơi lội",
+          "definition_en": "The sport or activity of moving through water.",
+          "example_en": "We go swimming twice a week to stay fit.",
+          "example_vi": "Chúng tôi đi bơi hai lần một tuần để giữ sức khỏe.",
+          "collocations": [
+            "go swimming",
+            "swimming pool"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "swim - swam - swum"
+          ],
+          "usage_note_vi": "Các môn tận cùng bằng \"-ing\" dùng động từ \"GO\": go swimming, go jogging, go cycling."
+        },
+        {
+          "id": "evu14s_03",
+          "word": "yoga",
+          "ipa_uk": "/ˈjəʊ.ɡə/",
+          "ipa_us": "/ˈjoʊ.ɡə/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "bộ môn yoga",
+          "definition_en": "A set of physical and breathing exercises for health and relaxation.",
+          "example_en": "She does yoga for twenty minutes every morning.",
+          "example_vi": "Cô ấy tập yoga 20 phút mỗi sáng.",
+          "collocations": [
+            "do yoga",
+            "yoga mat",
+            "yoga class"
+          ],
+          "synonyms": [],
+          "word_family": [],
+          "usage_note_vi": "Các môn tập cá nhân không dùng bóng dùng \"DO\": do yoga, do karate, do gymnastics."
+        },
+        {
+          "id": "evu14s_04",
+          "word": "hobby",
+          "ipa_uk": "/ˈhɒb.i/",
+          "ipa_us": "/ˈhɑː.bi/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "sở thích (lúc rảnh)",
+          "definition_en": "An activity that you do regularly for enjoyment in your free time.",
+          "example_en": "Photography and cooking are my favourite hobbies.",
+          "example_vi": "Nhiếp ảnh và nấu ăn là những sở thích yêu thích của tôi.",
+          "collocations": [
+            "take up a hobby (bắt đầu sở thích mới)",
+            "favourite hobby"
+          ],
+          "synonyms": [
+            "pastime",
+            "interest"
+          ],
+          "word_family": [
+            "hobbies (pl.)"
+          ],
+          "usage_note_vi": "Số nhiều đổi \"y\" thành \"ies\": \"hobbies\"."
+        },
+        {
+          "id": "evu14s_05",
+          "word": "comedy",
+          "ipa_uk": "/ˈkɒm.ə.di/",
+          "ipa_us": "/ˈkɑː.mə.di/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "phim hài, hài kịch",
+          "definition_en": "A film, play, or TV show that is intended to make people laugh.",
+          "example_en": "Let's watch a light comedy tonight to relax.",
+          "example_vi": "Tối nay xem một bộ phim hài nhẹ nhàng để thư giãn nhé.",
+          "collocations": [
+            "romantic comedy",
+            "comedy film"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "comedian (diễn viên hài)"
+          ],
+          "usage_note_vi": "Các thể loại phim hay gặp: action (hành động), documentary (tài liệu), animation (hoạt hình)."
+        },
+        {
+          "id": "evu14s_06",
+          "word": "audience",
+          "ipa_uk": "/ˈɔː.di.əns/",
+          "ipa_us": "/ˈɑː.di.əns/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "khán giả (xem phim, hòa nhạc)",
+          "definition_en": "The group of people watching or listening to a film, concert, or speech.",
+          "example_en": "The audience clapped loudly at the end of the show.",
+          "example_vi": "Khán giả vỗ tay nồng nhiệt vào cuối buổi diễn.",
+          "collocations": [
+            "large audience",
+            "target audience"
+          ],
+          "synonyms": [
+            "spectators (khán giả thể thao)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Khán giả xem phim/diễn thuyết là \"audience\"; khán giả ở sân vận động là \"spectators\"."
+        },
+        {
+          "id": "evu14s_07",
+          "word": "champion",
+          "ipa_uk": "/ˈtʃæm.pi.ən/",
+          "ipa_us": "/ˈtʃæm.pi.ən/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "nhà vô địch",
+          "definition_en": "A person or team that has won a competition.",
+          "example_en": "Vietnam became the regional football champion.",
+          "example_vi": "Việt Nam đã trở thành nhà vô địch bóng đá khu vực.",
+          "collocations": [
+            "world champion",
+            "defending champion"
+          ],
+          "synonyms": [
+            "winner"
+          ],
+          "word_family": [
+            "championship (giải vô địch)"
+          ],
+          "usage_note_vi": "Trọng âm âm 1: /ˈtʃæm.pi.ən/."
+        },
+        {
+          "id": "evu14s_08",
+          "word": "stadium",
+          "ipa_uk": "/ˈsteɪ.di.əm/",
+          "ipa_us": "/ˈsteɪ.di.əm/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "sân vận động",
+          "definition_en": "A large sports ground with rows of seats around it.",
+          "example_en": "Thousands of fans cheered inside the stadium.",
+          "example_vi": "Hàng nghìn người hâm mộ reo hò trong sân vận động.",
+          "collocations": [
+            "football stadium",
+            "packed stadium"
+          ],
+          "synonyms": [
+            "arena"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Phát âm âm đầu /steɪ/: /ˈsteɪ.di.əm/."
+        },
+        {
+          "id": "evu14s_09",
+          "word": "novel",
+          "ipa_uk": "/ˈnɒv.əl/",
+          "ipa_us": "/ˈnɑː.vəl/",
+          "pos": "n.",
+          "cefr": "A2",
+          "meaning_vi": "tiểu thuyết",
+          "definition_en": "A long printed story about imaginary characters and events.",
+          "example_en": "I am reading a detective novel in simple English.",
+          "example_vi": "Tôi đang đọc một cuốn tiểu thuyết trinh thám bằng tiếng Anh đơn giản.",
+          "collocations": [
+            "read a novel",
+            "detective novel",
+            "bestselling novel"
+          ],
+          "synonyms": [
+            "fiction book"
+          ],
+          "word_family": [
+            "novelist (nhà văn)"
+          ],
+          "usage_note_vi": "Đừng nhầm danh từ \"novel\" (tiểu thuyết) với tính từ \"novel\" (mới lạ)."
+        },
+        {
+          "id": "evu14s_10",
+          "word": "concert",
+          "ipa_uk": "/ˈkɒn.sət/",
+          "ipa_us": "/ˈkɑːn.sɚt/",
+          "pos": "n.",
+          "cefr": "A1",
+          "meaning_vi": "buổi hòa nhạc, đêm nhạc",
+          "definition_en": "A public performance of music by singers or musicians.",
+          "example_en": "We bought tickets for a live music concert next Saturday.",
+          "example_vi": "Chúng tôi đã mua vé xem buổi hòa nhạc trực tiếp thứ Bảy tới.",
+          "collocations": [
+            "live concert",
+            "go to a concert",
+            "concert hall"
+          ],
+          "synonyms": [
+            "gig (thân mật)"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Trọng âm ở âm 1: /ˈkɑːn.sɚt/."
+        },
+        {
+          "id": "evu14s_11",
+          "word": "subtitles",
+          "ipa_uk": "/ˈsʌbˌtaɪ.təlz/",
+          "ipa_us": "/ˈsʌbˌtaɪ.t̬əlz/",
+          "pos": "n. (plural)",
+          "cefr": "A2",
+          "meaning_vi": "phụ đề (phim, video)",
+          "definition_en": "Words shown at the bottom of a screen to translate or transcribe speech.",
+          "example_en": "Watching films with English subtitles improves your listening.",
+          "example_vi": "Xem phim có phụ đề tiếng Anh giúp cải thiện kỹ năng nghe của bạn.",
+          "collocations": [
+            "turn on subtitles",
+            "English subtitles"
+          ],
+          "synonyms": [
+            "captions"
+          ],
+          "word_family": [],
+          "usage_note_vi": "Mẹo học cực hay: luyện xem video tiếng Anh bật phụ đề tiếng Anh (English subtitles)."
+        },
+        {
+          "id": "evu14s_12",
+          "word": "volunteer",
+          "ipa_uk": "/ˌvɒl.ənˈtɪər/",
+          "ipa_us": "/ˌvɑː.lənˈtɪr/",
+          "pos": "n. / v.",
+          "cefr": "A2",
+          "meaning_vi": "tình nguyện viên; làm tình nguyện",
+          "definition_en": "A person who works willingly without being paid to help others.",
+          "example_en": "She works as a volunteer at a community library on weekends.",
+          "example_vi": "Cô ấy làm tình nguyện viên ở thư viện cộng đồng vào cuối tuần.",
+          "collocations": [
+            "volunteer work",
+            "volunteer to help"
+          ],
+          "synonyms": [],
+          "word_family": [
+            "voluntary (adj.)"
+          ],
+          "usage_note_vi": "Trọng âm rơi vào âm cuối: /ˌvɑː.lənˈtɪr/."
+        }
+      ]
+    }
+  ]
+}

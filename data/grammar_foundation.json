@@ -1,0 +1,2348 @@
+{
+  "curriculum": "Foundation Grammar Roadmap (CEFR A1–B1) — Synthesized from Cambridge Grammar in Use, British Council & Oxford",
+  "version": "2.0",
+  "topics": [
+    {
+      "id": "gt_1",
+      "order": 1,
+      "cefr": "A1",
+      "title_vi": "Động từ 'To Be' (am / is / are) & Đại từ nhân xưng",
+      "title_en": "Verb 'To Be' & Subject Pronouns",
+      "source": "NavsEnglish Foundation #1 • Cambridge Essential Grammar in Use Unit 1–2",
+      "summary_vi": "Động từ 'to be' (thì, là, ở) là viên gạch nền tảng đầu tiên của tiếng Anh. Dùng để giới thiệu bản thân, nghề nghiệp, tuổi tác, cảm xúc, đặc điểm và vị trí khi trong câu KHÔNG có động từ hành động thường.",
+      "key_points_vi": [
+        "I đi với 'am' (I'm). Không có dạng viết tắt 'amn't' — phủ định viết là 'I'm not'.",
+        "He / She / It / Danh từ số ít / Danh từ không đếm được đi với 'is' (isn't).",
+        "You / We / They / Danh từ số nhiều đi với 'are' (aren't).",
+        "Trong câu hỏi Yes/No, đảo trực tiếp am/is/are lên trước chủ ngữ (không mượn do/does!).",
+        "Ở thì Quá khứ đơn: am/is -> was; are -> were."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Câu Khẳng định (+)",
+          "formula": "S + am / is / are + Danh từ / Tính từ / Cụm nơi chốn",
+          "note_vi": "Viết tắt tự nhiên trong giao tiếp: I'm, You're, He's, She's, It's, We're, They're.",
+          "example_en": "She is an English teacher. / They are in the library.",
+          "example_vi": "Cô ấy là một giáo viên tiếng Anh. / Họ đang ở trong thư viện."
+        },
+        {
+          "label_vi": "Câu Phủ định (-)",
+          "formula": "S + am / is / are + not + Danh từ / Tính từ / Cụm nơi chốn",
+          "note_vi": "is not = isn't; are not = aren't; I am not = I'm not.",
+          "example_en": "I'm not tired today. / He isn't at home right now.",
+          "example_vi": "Hôm nay tôi không mệt. / Hiện giờ anh ấy không có ở nhà."
+        },
+        {
+          "label_vi": "Câu Nghi vấn Yes/No (?)",
+          "formula": "Am / Is / Are + S + Danh từ / Tính từ / Cụm nơi chốn?",
+          "note_vi": "Trả lời ngắn: Yes, S + am/is/are (KHÔNG viết tắt ở câu Yes!) | No, S + 'm not / isn't / aren't.",
+          "example_en": "Are you ready? — Yes, I am. (Không nói 'Yes, I'm')",
+          "example_vi": "Bạn sẵn sàng chưa? — Rồi, tôi sẵn sàng."
+        },
+        {
+          "label_vi": "Câu hỏi Wh-Questions",
+          "formula": "Wh-word (What/Where/Who/How/Why) + am / is / are + S ...?",
+          "note_vi": "Dùng để hỏi thông tin cụ thể về tên, tuổi, quê quán, cảm xúc, địa điểm.",
+          "example_en": "Where are your parents from? / How old is your sister?",
+          "example_vi": "Bố mẹ bạn quê ở đâu? / Em gái bạn bao nhiêu tuổi?"
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Bảng chia động từ 'To Be' theo Đại từ nhân xưng (Hiện tại đơn)",
+          "headers": [
+            "Chủ ngữ (S)",
+            "Khẳng định (+)",
+            "Viết tắt",
+            "Phủ định (-)",
+            "Quá khứ đơn"
+          ],
+          "rows": [
+            [
+              "I (tôi)",
+              "I am",
+              "I'm",
+              "I am not / I'm not",
+              "I was"
+            ],
+            [
+              "You (bạn/các bạn)",
+              "You are",
+              "You're",
+              "You are not / You aren't",
+              "You were"
+            ],
+            [
+              "He (anh ấy)",
+              "He is",
+              "He's",
+              "He is not / He isn't",
+              "He was"
+            ],
+            [
+              "She (cô ấy)",
+              "She is",
+              "She's",
+              "She is not / She isn't",
+              "She was"
+            ],
+            [
+              "It (nó)",
+              "It is",
+              "It's",
+              "It is not / It isn't",
+              "It was"
+            ],
+            [
+              "We (chúng tôi)",
+              "We are",
+              "We're",
+              "We are not / We aren't",
+              "We were"
+            ],
+            [
+              "They (họ/chúng)",
+              "They are",
+              "They're",
+              "They are not / They aren't",
+              "They were"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am twenty years old and I am a university student.",
+          "vi": "Tôi 20 tuổi và tôi là sinh viên đại học.",
+          "tag": "Tuổi & Nghề nghiệp"
+        },
+        {
+          "en": "My brother and I are very close.",
+          "vi": "Anh trai tôi và tôi rất thân thiết.",
+          "tag": "Chủ ngữ số nhiều"
+        },
+        {
+          "en": "The weather is sunny and warm today.",
+          "vi": "Thời tiết hôm nay có nắng và ấm áp.",
+          "tag": "Thời tiết / Tính từ"
+        },
+        {
+          "en": "Is your phone on the desk?",
+          "vi": "Điện thoại của bạn có ở trên bàn không?",
+          "tag": "Câu hỏi vị trí"
+        },
+        {
+          "en": "They aren't afraid of making mistakes.",
+          "vi": "Họ không sợ mắc lỗi.",
+          "tag": "Phủ định với tính từ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I very hungry. / She very beautiful.",
+          "right_en": "I am very hungry. / She is very beautiful.",
+          "explanation_vi": "Tiếng Việt nói 'Tôi đói' không cần từ 'thì/là', nhưng tiếng Anh BẮT BUỘC phải có động từ 'to be' trước tính từ!"
+        },
+        {
+          "wrong_en": "I am go to school every day.",
+          "right_en": "I go to school every day.",
+          "explanation_vi": "KHÔNG đặt 'am/is/are' trước động từ nguyên mẫu (go, eat, work). Chỉ dùng to be + V-ing (đang làm) hoặc to be + V3 (bị động)."
+        },
+        {
+          "wrong_en": "Are you a student? — Yes, I'm.",
+          "right_en": "Are you a student? — Yes, I am.",
+          "explanation_vi": "Trong câu trả lời ngắn khẳng định (Yes, I am / Yes, she is), KHÔNG ĐƯỢC viết tắt."
+        },
+        {
+          "wrong_en": "Do you happy today?",
+          "right_en": "Are you happy today?",
+          "explanation_vi": "'Happy' là tính từ nên phải hỏi bằng 'Are you...', KHÔNG mượn trợ động từ 'Do'."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt1_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "My sister ___ a friendly nurse at a city hospital.",
+          "prompt_vi": "Chọn dạng đúng của động từ 'to be':",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "correct_answer": "is",
+          "explanation_vi": "'My sister' là chủ ngữ ngôi thứ ba số ít (= She) nên dùng 'is'."
+        },
+        {
+          "id": "gt1_q2",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Minh and Hoa ___ my best friends at school.",
+          "prompt_vi": "Chọn dạng đúng của động từ 'to be':",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "was"
+          ],
+          "correct_answer": "are",
+          "explanation_vi": "'Minh and Hoa' gồm 2 người (số nhiều = They) nên dùng 'are'."
+        },
+        {
+          "id": "gt1_q3",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "I ___ (be) excited about learning English every day.",
+          "prompt_vi": "Điền dạng hiện tại đơn đúng của động từ 'be':",
+          "correct_answer": "am",
+          "accepted_answers": [
+            "am",
+            "'m"
+          ],
+          "explanation_vi": "Chủ ngữ 'I' luôn đi với 'am' (I am / I'm)."
+        },
+        {
+          "id": "gt1_q4",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "___ your parents at home right now?",
+          "prompt_vi": "Hoàn thành câu hỏi Yes/No:",
+          "options": [
+            "Do",
+            "Is",
+            "Are",
+            "Does"
+          ],
+          "correct_answer": "Are",
+          "explanation_vi": "Hỏi vị trí ('at home') dùng 'to be', không dùng 'Do/Does'. 'Your parents' là số nhiều nên dùng 'Are'."
+        },
+        {
+          "id": "gt1_q5",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "Is Nam from Da Nang? — Yes, ___.",
+          "prompt_vi": "Chọn câu trả lời ngắn ĐÚNG ngữ pháp:",
+          "options": [
+            "he's",
+            "he is",
+            "he does",
+            "is he"
+          ],
+          "correct_answer": "he is",
+          "explanation_vi": "Câu trả lời ngắn khẳng định KHÔNG được viết tắt ('Yes, he is', sai nếu viết 'Yes, he's')."
+        },
+        {
+          "id": "gt1_q6",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "The weather ___ (not / be) cold today; it is warm and sunny.",
+          "prompt_vi": "Điền dạng phủ định của 'to be' (viết đầy đủ hoặc viết tắt):",
+          "correct_answer": "isn't",
+          "accepted_answers": [
+            "isn't",
+            "is not"
+          ],
+          "explanation_vi": "'The weather' là danh từ không đếm được (tương đương 'It') -> phủ định là 'is not' hoặc 'isn't'."
+        },
+        {
+          "id": "gt1_q7",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Which sentence is grammatically CORRECT?",
+          "prompt_vi": "Chọn câu ĐÚNG ngữ pháp tiếng Anh:",
+          "options": [
+            "I am usually wake up at 6 a.m.",
+            "Do you tired after the trip?",
+            "Her luggage is very heavy.",
+            "There is three apples on the table."
+          ],
+          "correct_answer": "Her luggage is very heavy.",
+          "explanation_vi": "'Luggage' là danh từ không đếm được nên chia 'is'. Các câu khác sai vì thừa 'am' trước 'wake up', dùng 'Do' với tính từ 'tired', và dùng 'is' cho số nhiều 'three apples'."
+        },
+        {
+          "id": "gt1_q8",
+          "difficulty": "advanced",
+          "type": "fill",
+          "prompt_en": "Where ___ (be) your keys? I cannot find them.",
+          "prompt_vi": "Điền động từ 'to be' đúng:",
+          "correct_answer": "are",
+          "accepted_answers": [
+            "are"
+          ],
+          "explanation_vi": "'Your keys' là danh từ số nhiều -> dùng 'are'."
+        }
+      ]
+    },
+    {
+      "id": "gt_pronouns",
+      "order": 2,
+      "cefr": "A1",
+      "title_vi": "Đại từ nhân xưng, Tính từ sở hữu & Sở hữu cách ('s)",
+      "title_en": "Pronouns, Possessive Adjectives & Possessive 's",
+      "source": "Foundation Roadmap A1 #2 • Cambridge Essential Grammar in Use Units 59–64",
+      "summary_vi": "Phân biệt chính xác 4 cột cốt lõi: Đại từ chủ ngữ (I, he, she), Đại từ tân ngữ (me, him, her), Tính từ sở hữu (my, his, her + Danh từ) và Đại từ sở hữu (mine, his, hers), cùng cách dùng sở hữu cách 's.",
+      "key_points_vi": [
+        "Đại từ chủ ngữ (I, you, he, she, it, we, they) đứng TRƯỚC động từ làm chủ ngữ.",
+        "Đại từ tân ngữ (me, you, him, her, it, us, them) đứng SAU động từ hoặc giới từ (with me, for her).",
+        "Tính từ sở hữu (my, your, his, her, its, our, their) LUÔN phải có danh từ theo sau (my book).",
+        "Sở hữu cách 's dùng cho người/động vật: Lan's bag (túi của Lan). Danh từ số nhiều tận cùng -s chỉ thêm dấu nháy: my parents' house."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Tính từ sở hữu + Danh từ",
+          "formula": "my / your / his / her / its / our / their + Noun",
+          "note_vi": "Không bao giờ thêm mạo từ a/the trước tính từ sở hữu (SAI: the my book).",
+          "example_en": "Her brother lives with his wife in Da Nang.",
+          "example_vi": "Anh trai của cô ấy sống cùng vợ anh ấy ở Đà Nẵng."
+        },
+        {
+          "label_vi": "Đại từ sở hữu (thay thế cả cụm danh từ)",
+          "formula": "mine / yours / his / hers / ours / theirs (KHÔNG có danh từ sau)",
+          "note_vi": "Dùng để tránh lặp lại danh từ đã nhắc trước đó.",
+          "example_en": "This dictionary is mine, and that blue one is yours.",
+          "example_vi": "Cuốn từ điển này là của tôi, còn cuốn xanh kia là của bạn."
+        },
+        {
+          "label_vi": "Sở hữu cách với 's",
+          "formula": "Chủ sở hữu + 's + Vật sở hữu  (Số nhiều có -s: s')",
+          "note_vi": "Phân biệt: \"it's\" = it is; \"its\" = của nó (không có dấu nháy!).",
+          "example_en": "That is Nam's backpack. / My grandparents' garden is huge.",
+          "example_vi": "Đó là ba lô của Nam. / Khu vườn của ông bà tôi rất rộng."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Bảng 4 dạng Đại từ & Sở hữu bắt buộc thuộc lòng",
+          "headers": [
+            "Chủ ngữ (S)",
+            "Tân ngữ (O)",
+            "Tính từ sở hữu (+ N)",
+            "Đại từ sở hữu"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "my",
+              "mine"
+            ],
+            [
+              "you",
+              "you",
+              "your",
+              "yours"
+            ],
+            [
+              "he",
+              "him",
+              "his",
+              "his"
+            ],
+            [
+              "she",
+              "her",
+              "her",
+              "hers"
+            ],
+            [
+              "it",
+              "it",
+              "its (không dấu nháy)",
+              "—"
+            ],
+            [
+              "we",
+              "us",
+              "our",
+              "ours"
+            ],
+            [
+              "they",
+              "them",
+              "their",
+              "theirs"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you help me with my English homework?",
+          "vi": "Bạn giúp tôi làm bài tập tiếng Anh được không?",
+          "tag": "Tân ngữ & Sở hữu"
+        },
+        {
+          "en": "The cat is licking its paws.",
+          "vi": "Con mèo đang liếm chân của nó.",
+          "tag": "its vs it's"
+        },
+        {
+          "en": "My sister's phone is newer than mine.",
+          "vi": "Điện thoại của chị tôi mới hơn của tôi.",
+          "tag": "Sở hữu cách & mine"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "The dog wagged it's tail.",
+          "right_en": "The dog wagged its tail.",
+          "explanation_vi": "\"it's\" luôn là viết tắt của \"it is / it has\". Sở hữu của \"it\" là \"its\" (không dấu phẩy trên)."
+        },
+        {
+          "wrong_en": "Please send the file to I.",
+          "right_en": "Please send the file to me.",
+          "explanation_vi": "Sau giới từ \"to / for / with\" phải dùng đại từ tân ngữ (me, him, her, us, them)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gtp_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "This is Lan. ___ mother is a kind nurse.",
+          "prompt_vi": "Chọn tính từ sở hữu đúng:",
+          "options": [
+            "She",
+            "Her",
+            "Hers",
+            "Him"
+          ],
+          "correct_answer": "Her",
+          "explanation_vi": "Trước danh từ \"mother\" cần tính từ sở hữu của \"Lan\" -> \"Her\"."
+        },
+        {
+          "id": "gtp_q2",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Could you give ___ a glass of water, please?",
+          "prompt_vi": "Chọn đại từ tân ngữ đúng:",
+          "options": [
+            "I",
+            "my",
+            "me",
+            "mine"
+          ],
+          "correct_answer": "me",
+          "explanation_vi": "Sau động từ \"give\" cần đại từ tân ngữ -> \"me\"."
+        },
+        {
+          "id": "gtp_q3",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "My coat is black, and ___ (she) is dark blue.",
+          "prompt_vi": "Điền đại từ sở hữu thay cho \"her coat\":",
+          "correct_answer": "hers",
+          "accepted_answers": [
+            "hers"
+          ],
+          "explanation_vi": "Không có danh từ theo sau -> dùng đại từ sở hữu \"hers\" (= her coat)."
+        },
+        {
+          "id": "gtp_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "We visited my ___ house in Hue last summer.",
+          "prompt_vi": "Chọn dạng sở hữu cách đúng cho số nhiều \"grandparents\":",
+          "options": [
+            "grandparent's",
+            "grandparents'",
+            "grandparents's",
+            "grandparents"
+          ],
+          "correct_answer": "grandparents'",
+          "explanation_vi": "\"grandparents\" là danh từ số nhiều đã tận cùng bằng -s -> chỉ thêm dấu nháy đơn ở cuối: \"grandparents'\"."
+        }
+      ]
+    },
+    {
+      "id": "gt_4",
+      "order": 3,
+      "cefr": "A1",
+      "title_vi": "Mạo từ (a / an / the) & Danh từ đếm được / không đếm được",
+      "title_en": "Articles (a/an/the) & Countable / Uncountable Nouns",
+      "source": "NavsEnglish Foundation #4 • Cambridge Essential Grammar in Use Units 65–72",
+      "summary_vi": "Tiếng Việt không có mạo từ a/an/the nên đây là phần người học Việt hay sai nhất. Nắm chắc quy tắc âm nguyên âm (a/an), xác định (the), và danh từ không đếm được sẽ giúp câu chuẩn tự nhiên ngay lập tức.",
+      "key_points_vi": [
+        "Dùng 'an' trước ÂM nguyên âm (/a, e, i, o, u/), KHÔNG chỉ nhìn mặt chữ cái! VD: an hour (h câm), an umbrella — nhưng A university (/juː/), A useful app.",
+        "Dùng 'the' khi cả người nói và người nghe đều biết rõ đang nói về vật/người nào, hoặc vật duy nhất (the sun, the internet).",
+        "Không dùng a/an với danh từ không đếm được: information, advice, furniture, luggage, homework, music, water."
+      ],
+      "formulas": [
+        {
+          "label_vi": "A / An (Không xác định — số ít)",
+          "formula": "a + âm phụ âm | an + âm nguyên âm (a, e, i, o, u)",
+          "note_vi": "Dùng khi nhắc lần đầu, nói nghề nghiệp (an engineer), hoặc chỉ 'một cái bất kỳ'.",
+          "example_en": "I saw a dog in the park. It was an honest mistake.",
+          "example_vi": "Tôi thấy một chú chó trong công viên. Đó là một lỗi lầm vô tình."
+        },
+        {
+          "label_vi": "The (Xác định — số ít, số nhiều & không đếm được)",
+          "formula": "the + danh từ đã nhắc lại / duy nhất / có bổ ngữ xác định",
+          "note_vi": "Dùng với so sánh nhất (the best), nhạc cụ (play the guitar), và vật duy nhất (the moon).",
+          "example_en": "The dog I saw in the park was very friendly.",
+          "example_vi": "Chú chó mà tôi thấy ở công viên rất thân thiện."
+        },
+        {
+          "label_vi": "Zero Article (Không dùng mạo từ)",
+          "formula": "Danh từ số nhiều / Không đếm được mang nghĩa nói chung",
+          "note_vi": "Không dùng 'the' trước bữa ăn (have breakfast), môn học (study English), thể thao (play football).",
+          "example_en": "Cats love fish. / I have breakfast at seven.",
+          "example_vi": "Mèo thích cá. / Tôi ăn sáng lúc 7 giờ."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Các danh từ KHÔNG ĐẾM ĐƯỢC người Việt cực hay thêm 's' nhầm",
+          "headers": [
+            "Danh từ không đếm được",
+            "Nghĩa",
+            "Cách đếm đúng"
+          ],
+          "rows": [
+            [
+              "homework",
+              "bài tập về nhà",
+              "a piece of homework / a lot of homework"
+            ],
+            [
+              "advice",
+              "lời khuyên",
+              "a piece of advice / some advice"
+            ],
+            [
+              "information",
+              "thông tin",
+              "a piece of information / some information"
+            ],
+            [
+              "furniture",
+              "đồ nội thất",
+              "a piece of furniture"
+            ],
+            [
+              "luggage / baggage",
+              "hành lý",
+              "a piece of luggage / two bags"
+            ],
+            [
+              "equipment",
+              "thiết bị",
+              "a piece of equipment"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "It takes an hour to drive to the airport.",
+          "vi": "Mất một tiếng để lái xe ra sân bay.",
+          "tag": "Âm 'h' câm -> an"
+        },
+        {
+          "en": "This is a useful dictionary for beginners.",
+          "vi": "Đây là cuốn từ điển hữu ích cho người mới bắt đầu.",
+          "tag": "Âm /juː/ -> a"
+        },
+        {
+          "en": "Can you give me some advice on learning grammar?",
+          "vi": "Bạn có thể cho tôi vài lời khuyên về học ngữ pháp không?",
+          "tag": "Không đếm được"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He is an university student.",
+          "right_en": "He is a university student.",
+          "explanation_vi": "'University' phát âm bắt đầu bằng phụ âm /j/ (/ˌjuː.nɪˈvɜː.sə.ti/) -> phải dùng 'a', không dùng 'an'."
+        },
+        {
+          "wrong_en": "I have many homeworks and informations.",
+          "right_en": "I have a lot of homework and information.",
+          "explanation_vi": "Cả 'homework' và 'information' đều không đếm được nên không dùng 'many' và không thêm 's'."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt4_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "My uncle is ___ architect and my aunt is ___ teacher.",
+          "prompt_vi": "Chọn cặp mạo từ đúng:",
+          "options": [
+            "a / a",
+            "an / a",
+            "an / an",
+            "the / a"
+          ],
+          "correct_answer": "an / a",
+          "explanation_vi": "'architect' bắt đầu bằng âm nguyên âm /ɑː/ -> 'an'; 'teacher' bắt đầu bằng phụ âm /t/ -> 'a'."
+        },
+        {
+          "id": "gt4_q2",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "We waited for ___ hour before ___ train arrived.",
+          "prompt_vi": "Chọn cặp mạo từ phù hợp:",
+          "options": [
+            "a / the",
+            "an / the",
+            "the / a",
+            "an / a"
+          ],
+          "correct_answer": "an / the",
+          "explanation_vi": "'hour' có âm 'h' câm (/aʊər/) -> dùng 'an'. 'the train' là chuyến tàu xác định mà chúng ta đang đợi."
+        },
+        {
+          "id": "gt4_q3",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "Spaced repetition is ___ useful method to remember words.",
+          "prompt_vi": "Điền 'a' hoặc 'an':",
+          "correct_answer": "a",
+          "accepted_answers": [
+            "a"
+          ],
+          "explanation_vi": "'useful' đọc là /ˈjuːs.fəl/ bắt đầu bằng âm /j/ nên dùng 'a'."
+        },
+        {
+          "id": "gt4_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Which sentence is CORRECT?",
+          "prompt_vi": "Chọn câu không mắc lỗi danh từ không đếm được:",
+          "options": [
+            "Thank you for your helpful advices.",
+            "She gave me some very useful advice.",
+            "I bought two new furnitures yesterday.",
+            "He plays the football every Sunday."
+          ],
+          "correct_answer": "She gave me some very useful advice.",
+          "explanation_vi": "'advice' không đếm được (dùng với 'some', không có 's'). Thể thao không dùng 'the' ('play football')."
+        }
+      ]
+    },
+    {
+      "id": "gt_there_is",
+      "order": 4,
+      "cefr": "A1",
+      "title_vi": "Chỉ định (This/That/These/Those) & Cấu trúc There is / There are",
+      "title_en": "Demonstratives & There is / There are",
+      "source": "Foundation Roadmap A1 #4 • Cambridge Essential Grammar in Use Units 37, 74",
+      "summary_vi": "Cách chỉ đồ vật ở gần/xa theo số ít/nhiều (this/that/these/those) và cách giới thiệu sự tồn tại \"Có...\" trong tiếng Anh bằng \"There is / There are\" thay vì dịch sai thành \"Have\".",
+      "key_points_vi": [
+        "Ở GẦN: This (số ít — cái này), These (số nhiều — những cái này).",
+        "Ở XA: That (số ít — cái kia), Those (số nhiều — những cái kia).",
+        "There is + danh từ đếm được số ít / không đếm được; There are + danh từ số nhiều.",
+        "LỖI NGƯỜI VIỆT: KHÔNG dùng \"Have\" để mở đầu câu diễn tả \"Có một cái gì đó ở đâu\" (SAI: \"In my room have a desk\" -> ĐÚNG: \"There is a desk in my room\")."
+      ],
+      "formulas": [
+        {
+          "label_vi": "There is (Số ít / Không đếm được)",
+          "formula": "There is (There's) + a/an + N(số ít)  |  There is + some + N(không đếm được)",
+          "note_vi": "Phủ định: There isn't... | Câu hỏi: Is there...?",
+          "example_en": "There is a quiet library near my house. / There is some milk in the fridge.",
+          "example_vi": "Có một thư viện yên tĩnh gần nhà tôi. / Có ít sữa trong tủ lạnh."
+        },
+        {
+          "label_vi": "There are (Số nhiều)",
+          "formula": "There are + số đếm / some / many + N(số nhiều)",
+          "note_vi": "Phủ định: There aren't any... | Câu hỏi: Are there any...?",
+          "example_en": "There are twenty students in our English class.",
+          "example_vi": "Có 20 học viên trong lớp tiếng Anh của chúng tôi."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Bảng phân biệt This / That / These / Those",
+          "headers": [
+            "Khoảng cách",
+            "Số ít (+ is)",
+            "Số nhiều (+ are)"
+          ],
+          "rows": [
+            [
+              "Ở gần (Here)",
+              "This (cái này)",
+              "These (những cái này)"
+            ],
+            [
+              "Ở xa (There)",
+              "That (cái kia)",
+              "Those (những cái kia)"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "These trainers are much more comfortable than those ones.",
+          "vi": "Đôi giày thể thao này êm hơn nhiều so với đôi kia.",
+          "tag": "These vs Those"
+        },
+        {
+          "en": "Are there any good seafood restaurants nearby?",
+          "vi": "Gần đây có nhà hàng hải sản nào ngon không?",
+          "tag": "Are there any...?"
+        },
+        {
+          "en": "There isn't much traffic on Sunday mornings.",
+          "vi": "Sáng Chủ nhật không có nhiều xe cộ lắm.",
+          "tag": "Không đếm được"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "In Hanoi have many beautiful lakes.",
+          "right_en": "There are many beautiful lakes in Hanoi.",
+          "explanation_vi": "Diễn tả \"ở đâu có cái gì\" luôn dùng \"There is / There are\", không dùng \"have\" đứng không có chủ ngữ."
+        },
+        {
+          "wrong_en": "This shoes are too small.",
+          "right_en": "These shoes are too small.",
+          "explanation_vi": "\"shoes\" là số nhiều nên dùng \"These\" (không dùng \"This\")."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gtti_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "___ a large wardrobe in my bedroom.",
+          "prompt_vi": "Chọn cấu trúc đúng:",
+          "options": [
+            "Have",
+            "There is",
+            "There are",
+            "It has"
+          ],
+          "correct_answer": "There is",
+          "explanation_vi": "\"a large wardrobe\" là số ít -> dùng \"There is\"."
+        },
+        {
+          "id": "gtti_q2",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Look at ___ dark clouds over there in the sky!",
+          "prompt_vi": "Chọn đại từ chỉ định cho vật số nhiều ở xa:",
+          "options": [
+            "this",
+            "that",
+            "these",
+            "those"
+          ],
+          "correct_answer": "those",
+          "explanation_vi": "\"dark clouds\" là số nhiều và \"over there\" (ở đằng kia/xa) -> dùng \"those\"."
+        },
+        {
+          "id": "gtti_q3",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "___ (be) there any milk left in the bottle?",
+          "prompt_vi": "Điền \"Is\" hoặc \"Are\":",
+          "correct_answer": "Is",
+          "accepted_answers": [
+            "Is",
+            "is"
+          ],
+          "explanation_vi": "\"milk\" là danh từ không đếm được -> luôn chia số ít \"Is there...\"."
+        },
+        {
+          "id": "gtti_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Which sentence is CORRECT?",
+          "prompt_vi": "Chọn câu đúng ngữ pháp:",
+          "options": [
+            "There is three books on my desk.",
+            "In my bag have a notebook and two pens.",
+            "There is a notebook and two pens in my bag.",
+            "These information is very useful."
+          ],
+          "correct_answer": "There is a notebook and two pens in my bag.",
+          "explanation_vi": "Khi liệt kê nhiều vật sau \"There is/are\", động từ chia theo danh từ ĐỨNG NGAY SAU NÓ (\"a notebook\" -> số ít -> \"There is\")."
+        }
+      ]
+    },
+    {
+      "id": "gt_2",
+      "order": 5,
+      "cefr": "A1",
+      "title_vi": "Thì Hiện tại đơn (Present Simple)",
+      "title_en": "Present Simple Tense",
+      "source": "NavsEnglish Foundation #2 • Cambridge Essential Grammar in Use Units 5–7",
+      "summary_vi": "Diễn tả thói quen lặp đi lặp lại, lịch trình cố định, sự thật hiển nhiên và sở thích. Điểm then chốt nhất là chia đuôi -s/-es cho ngôi He/She/It và mượn trợ động từ Do/Does ở câu phủ định và nghi vấn.",
+      "key_points_vi": [
+        "Với I / You / We / They: giữ nguyên động từ nguyên mẫu (V0).",
+        "Với He / She / It / Danh từ số ít: thêm -s hoặc -es (sau o, s, ch, sh, x, z; phụ âm + y đổi thành -ies).",
+        "Phủ định & Câu hỏi mượn trợ động từ don't / doesn't và đưa động từ chính về NGUYÊN MẪU (bỏ s/es!).",
+        "Dấu hiệu nhận biết: every day, always, usually, often, sometimes, rarely, never, once a week."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Khẳng định (+)",
+          "formula": "S + V(s/es)",
+          "note_vi": "He/She/It thêm -s/-es (goes, watches, studies, has).",
+          "example_en": "He practices English for twenty minutes every evening.",
+          "example_vi": "Cậu ấy luyện tiếng Anh 20 phút mỗi buổi tối."
+        },
+        {
+          "label_vi": "Phủ định (-)",
+          "formula": "S + do not (don't) / does not (doesn't) + V0",
+          "note_vi": "Sau don't/doesn't, động từ chính LUÔN ở dạng nguyên mẫu.",
+          "example_en": "She doesn't drink coffee at night.",
+          "example_vi": "Cô ấy không uống cà phê vào ban đêm."
+        },
+        {
+          "label_vi": "Câu hỏi (?)",
+          "formula": "(Wh-) + Do / Does + S + V0?",
+          "note_vi": "Trả lời ngắn: Yes, S + do/does. | No, S + don't/doesn't.",
+          "example_en": "Does your brother work in Hanoi? — Yes, he does.",
+          "example_vi": "Anh trai bạn làm việc ở Hà Nội phải không? — Đúng vậy."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Quy tắc thêm -s / -es cho ngôi He / She / It",
+          "headers": [
+            "Quy tắc",
+            "Ví dụ động từ gốc",
+            "Dạng chia He/She/It"
+          ],
+          "rows": [
+            [
+              "Thông thường thêm -s",
+              "work, read, play",
+              "works, reads, plays"
+            ],
+            [
+              "Tận cùng -o, -s, -sh, -ch, -x, -z thêm -es",
+              "go, watch, wash, fix",
+              "goes, watches, washes, fixes"
+            ],
+            [
+              "Phụ âm + y -> đổi y thành -ies",
+              "study, try, cry",
+              "studies, tries, cries"
+            ],
+            [
+              "Nguyên âm + y -> chỉ thêm -s",
+              "play, enjoy, stay",
+              "plays, enjoys, stays"
+            ],
+            [
+              "Bất quy tắc đặc biệt",
+              "have",
+              "has"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Water boils at 100 degrees Celsius.",
+          "vi": "Nước sôi ở 100 độ C.",
+          "tag": "Sự thật hiển nhiên"
+        },
+        {
+          "en": "I usually wake up at 6:30 on weekdays.",
+          "vi": "Tôi thường thức dậy lúc 6h30 các ngày trong tuần.",
+          "tag": "Thói quen"
+        },
+        {
+          "en": "The train to Hue leaves at 7:15 a.m.",
+          "vi": "Chuyến tàu đi Huế khởi hành lúc 7h15 sáng.",
+          "tag": "Lịch trình cố định"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She doesn't likes spicy food.",
+          "right_en": "She doesn't like spicy food.",
+          "explanation_vi": "Đã mượn 'doesn't' thì động từ chính 'like' PHẢI bỏ 's' về nguyên mẫu!"
+        },
+        {
+          "wrong_en": "He study English every night.",
+          "right_en": "He studies English every night.",
+          "explanation_vi": "Người Việt hay quên chia động từ cho He/She/It vì tiếng Việt không chia động từ theo ngôi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt2_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "My father ___ coffee every morning before work.",
+          "prompt_vi": "Chọn động từ chia đúng thì Hiện tại đơn:",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking",
+            "is drink"
+          ],
+          "correct_answer": "drinks",
+          "explanation_vi": "'My father' là ngôi thứ 3 số ít + thói quen 'every morning' -> thêm 's': 'drinks'."
+        },
+        {
+          "id": "gt2_q2",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Lan ___ watch TV late at night.",
+          "prompt_vi": "Chọn trợ động từ phủ định đúng:",
+          "options": [
+            "don't",
+            "isn't",
+            "doesn't",
+            "aren't"
+          ],
+          "correct_answer": "doesn't",
+          "explanation_vi": "'watch' là động từ thường, chủ ngữ 'Lan' (She) -> mượn 'doesn't'."
+        },
+        {
+          "id": "gt2_q3",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "She ___ (study) vocabulary with flashcards every evening.",
+          "prompt_vi": "Chia động từ trong ngoặc ở thì Hiện tại đơn:",
+          "correct_answer": "studies",
+          "accepted_answers": [
+            "studies"
+          ],
+          "explanation_vi": "'study' tận cùng là phụ âm 'd' + 'y' -> đổi 'y' thành 'ies': 'studies'."
+        },
+        {
+          "id": "gt2_q4",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "What time ___ your English class start?",
+          "prompt_vi": "Hoàn thành câu hỏi:",
+          "options": [
+            "is",
+            "do",
+            "does",
+            "are"
+          ],
+          "correct_answer": "does",
+          "explanation_vi": "'your English class' là danh từ số ít + động từ thường 'start' -> dùng 'does'."
+        },
+        {
+          "id": "gt2_q5",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "Does he ___ (have) any siblings?",
+          "prompt_vi": "Điền dạng đúng của động từ 'have':",
+          "correct_answer": "have",
+          "accepted_answers": [
+            "have"
+          ],
+          "explanation_vi": "Sau trợ động từ 'Does', động từ quay về nguyên mẫu 'have' (KHÔNG dùng 'has')."
+        },
+        {
+          "id": "gt2_q6",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Which sentence has the adverb of frequency in the CORRECT position?",
+          "prompt_vi": "Chọn câu đặt trạng từ tần suất đúng vị trí:",
+          "options": [
+            "She is late never for class.",
+            "I review always my notes before bed.",
+            "He is always cheerful in the morning.",
+            "We go often sightseeing on holidays."
+          ],
+          "correct_answer": "He is always cheerful in the morning.",
+          "explanation_vi": "Trạng từ tần suất đứng SAU 'to be' (is always) và đứng TRƯỚC động từ thường (always review / often go)."
+        }
+      ]
+    },
+    {
+      "id": "gt_3",
+      "order": 6,
+      "cefr": "A1",
+      "title_vi": "Thì Hiện tại tiếp diễn (Present Continuous)",
+      "title_en": "Present Continuous Tense",
+      "source": "NavsEnglish Foundation #3 • Cambridge Essential Grammar in Use Units 3–4, 8",
+      "summary_vi": "Diễn tả hành động ĐANG xảy ra ngay tại thời điểm nói, hành động tạm thời xung quanh hiện tại, hoặc kế hoạch chắc chắn trong tương lai gần.",
+      "key_points_vi": [
+        "Công thức cốt lõi: S + am / is / are + V-ing (KHÔNG BAO GIỜ quên to be!).",
+        "Dấu hiệu: now, right now, at the moment, Look!, Listen!, today, this week.",
+        "Động từ trạng thái (know, love, like, want, need, believe, understand) thường KHÔNG chia ở thì tiếp diễn."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Khẳng định (+)",
+          "formula": "S + am / is / are + V-ing",
+          "note_vi": "Nhớ kiểm tra 3 phần: Chủ ngữ + To Be + V-ing.",
+          "example_en": "Listen! Someone is playing the piano.",
+          "example_vi": "Nghe kìa! Có ai đó đang chơi đàn piano."
+        },
+        {
+          "label_vi": "Phủ định (-)",
+          "formula": "S + am / is / are + not + V-ing",
+          "note_vi": "Thêm 'not' ngay sau am/is/are.",
+          "example_en": "I am not working today because it is Sunday.",
+          "example_vi": "Hôm nay tôi không làm việc vì là Chủ nhật."
+        },
+        {
+          "label_vi": "Câu hỏi (?)",
+          "formula": "(Wh-) + Am / Is / Are + S + V-ing?",
+          "note_vi": "Đảo am/is/are lên trước chủ ngữ.",
+          "example_en": "What are you cooking for dinner?",
+          "example_vi": "Bạn đang nấu món gì cho bữa tối thế?"
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Quy tắc thêm -ing",
+          "headers": [
+            "Trường hợp",
+            "Động từ gốc",
+            "Dạng V-ing"
+          ],
+          "rows": [
+            [
+              "Thông thường",
+              "read, listen, play",
+              "reading, listening, playing"
+            ],
+            [
+              "Tận cùng 1 chữ -e -> bỏ e thêm -ing",
+              "write, make, come",
+              "writing, making, coming"
+            ],
+            [
+              "1 âm tiết: Phụ âm-Nguyên âm-Phụ âm -> gấp đôi phụ âm cuối",
+              "run, sit, swim, shop",
+              "running, sitting, swimming, shopping"
+            ],
+            [
+              "Tận cùng -ie -> đổi thành -ying",
+              "lie, die",
+              "lying, dying"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am reviewing my vocabulary cards right now.",
+          "vi": "Ngay lúc này tôi đang ôn thẻ từ vựng.",
+          "tag": "Đang xảy ra"
+        },
+        {
+          "en": "She is staying with her aunt this week.",
+          "vi": "Tuần này cô ấy đang ở nhờ nhà cô của mình.",
+          "tag": "Tạm thời"
+        },
+        {
+          "en": "We are flying to Phu Quoc tomorrow morning.",
+          "vi": "Sáng mai chúng tôi sẽ bay đi Phú Quốc.",
+          "tag": "Kế hoạch đã đặt"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I learning English now.",
+          "right_en": "I am learning English now.",
+          "explanation_vi": "Thiếu động từ 'am'. Thì hiện tại tiếp diễn BẮT BUỘC có am/is/are trước V-ing."
+        },
+        {
+          "wrong_en": "I am knowing the answer.",
+          "right_en": "I know the answer.",
+          "explanation_vi": "'Know' là động từ chỉ trạng thái nhận thức, không dùng ở dạng tiếp diễn."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt3_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Look! It ___ heavily outside. Take an umbrella.",
+          "prompt_vi": "Chọn đáp án đúng:",
+          "options": [
+            "rains",
+            "is raining",
+            "raining",
+            "rain"
+          ],
+          "correct_answer": "is raining",
+          "explanation_vi": "Có từ cảm thán 'Look!' chỉ sự việc đang diễn ra ngay trước mắt -> dùng 'is raining'."
+        },
+        {
+          "id": "gt3_q2",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "They ___ (sit) in the library at the moment.",
+          "prompt_vi": "Chia động từ ở thì Hiện tại tiếp diễn:",
+          "correct_answer": "are sitting",
+          "accepted_answers": [
+            "are sitting",
+            "'re sitting"
+          ],
+          "explanation_vi": "'sit' là 1 âm tiết kết thúc bằng phụ âm-nguyên âm-phụ âm -> gấp đôi 't': 'are sitting'."
+        },
+        {
+          "id": "gt3_q3",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "Usually I ___ to school by bus, but today my dad ___ me.",
+          "prompt_vi": "Phân biệt Hiện tại đơn và Hiện tại tiếp diễn:",
+          "options": [
+            "go / drives",
+            "am going / drives",
+            "go / is driving",
+            "am going / is driving"
+          ],
+          "correct_answer": "go / is driving",
+          "explanation_vi": "'Usually' = thói quen (Hiện tại đơn: go); 'today' = tình huống tạm thời khác thường lệ (Hiện tại tiếp diễn: is driving)."
+        },
+        {
+          "id": "gt3_q4",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "She ___ (write) an email to her teacher right now.",
+          "prompt_vi": "Điền dạng Hiện tại tiếp diễn:",
+          "correct_answer": "is writing",
+          "accepted_answers": [
+            "is writing",
+            "'s writing"
+          ],
+          "explanation_vi": "'write' tận cùng bằng 'e' -> bỏ 'e' trước khi thêm '-ing': 'is writing'."
+        },
+        {
+          "id": "gt3_q5",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Excuse me, I ___ what this word means. Can you explain it?",
+          "prompt_vi": "Chọn dạng đúng cho động từ trạng thái:",
+          "options": [
+            "am not understanding",
+            "don't understand",
+            "not understand",
+            "isn't understanding"
+          ],
+          "correct_answer": "don't understand",
+          "explanation_vi": "'understand' là động từ trạng thái (stative verb) nên chia Hiện tại đơn: 'don't understand'."
+        }
+      ]
+    },
+    {
+      "id": "gt_5",
+      "order": 7,
+      "cefr": "A1",
+      "title_vi": "Giới từ chỉ Thời gian & Nơi chốn (in / on / at)",
+      "title_en": "Prepositions of Time & Place (in / on / at)",
+      "source": "NavsEnglish Foundation #5 • British Council LearnEnglish A1",
+      "summary_vi": "Quy tắc 'Tam giác ngược' (lớn -> vừa -> cụ thể) giúp bạn không bao giờ nhầm lẫn giữa IN, ON và AT khi nói về thời gian hay địa điểm.",
+      "key_points_vi": [
+        "IN (Rộng nhất): Năm (in 2026), Tháng (in May), Mùa (in summer), Buổi trong ngày (in the morning), Thành phố/Quốc gia/Bên trong không gian kín (in Hanoi, in a box).",
+        "ON (Vừa — Ngày & Bề mặt): Thứ trong tuần (on Monday), Ngày cụ thể (on May 10th), Ngày lễ có chữ Day (on Christmas Day), Trên bề mặt (on the table, on the wall).",
+        "AT (Nhỏ nhất — Điểm chính xác): Giờ chính xác (at 7:30), at night, at noon, at the weekend (UK), Địa điểm/tọa độ cụ thể (at home, at school, at the bus stop)."
+      ],
+      "formulas": [
+        {
+          "label_vi": "IN — Không gian kín & Khoảng thời gian dài",
+          "formula": "in + năm / tháng / mùa / buổi | thành phố / quốc gia / phòng",
+          "note_vi": "Ngoại lệ quan trọng: dùng 'at night' (KHÔNG dùng 'in the night' cho thói quen chung).",
+          "example_en": "My birthday is in October. I live in Ho Chi Minh City.",
+          "example_vi": "Sinh nhật tôi vào tháng Mười. Tôi sống ở TP. Hồ Chí Minh."
+        },
+        {
+          "label_vi": "ON — Ngày cụ thể & Bề mặt",
+          "formula": "on + thứ / ngày tháng | trên bề mặt / phương tiện lớn (bus, train, plane)",
+          "note_vi": "Có chữ 'Monday morning' -> vẫn dùng ON vì có thứ: 'on Monday morning'.",
+          "example_en": "We have an English test on Friday morning.",
+          "example_vi": "Chúng tôi có bài kiểm tra tiếng Anh vào sáng thứ Sáu."
+        },
+        {
+          "label_vi": "AT — Mốc giờ & Địa điểm cụ thể",
+          "formula": "at + giờ / night / noon / midnight | at home / at work / at the airport",
+          "note_vi": "Dùng 'at' cho địa chỉ có số nhà cụ thể: 'at 24 Nguyen Hue Street'.",
+          "example_en": "Let's meet at the library at 3:30 p.m.",
+          "example_vi": "Hãy gặp nhau ở thư viện lúc 3 giờ 30 chiều nhé."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "So sánh nhanh IN / ON / AT",
+          "headers": [
+            "Giới từ",
+            "Thời gian (Time)",
+            "Nơi chốn (Place)"
+          ],
+          "rows": [
+            [
+              "IN",
+              "in 2026, in July, in summer, in the morning",
+              "in Vietnam, in Hanoi, in the kitchen, in a car"
+            ],
+            [
+              "ON",
+              "on Monday, on 2nd September, on my birthday",
+              "on the desk, on the floor, on a bus, on the first floor"
+            ],
+            [
+              "AT",
+              "at 6:30, at noon, at night, at midnight",
+              "at home, at school, at work, at the airport, at the door"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "I always review my vocabulary at night before sleeping.",
+          "vi": "Tôi luôn ôn từ vựng vào buổi tối trước khi ngủ.",
+          "tag": "at night"
+        },
+        {
+          "en": "She was born on March 15th, 2008.",
+          "vi": "Cô ấy sinh ngày 15 tháng 3 năm 2008.",
+          "tag": "on + ngày đầy đủ"
+        },
+        {
+          "en": "There is a nice café on the corner of the street.",
+          "vi": "Có một quán cà phê đẹp ở góc phố.",
+          "tag": "vị trí"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I wake up in 6:30 on the morning.",
+          "right_en": "I wake up at 6:30 in the morning.",
+          "explanation_vi": "Giờ chính xác dùng 'at' (at 6:30), buổi trong ngày dùng 'in' (in the morning)."
+        },
+        {
+          "wrong_en": "See you on next Monday!",
+          "right_en": "See you next Monday!",
+          "explanation_vi": "KHÔNG dùng in/on/at trước 'next, last, this, every' (next Monday, last week, every day)."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt5_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Our English class starts ___ 8:00 a.m. ___ Mondays.",
+          "prompt_vi": "Chọn cặp giới từ đúng:",
+          "options": [
+            "in / on",
+            "at / on",
+            "on / in",
+            "at / in"
+          ],
+          "correct_answer": "at / on",
+          "explanation_vi": "Giờ cụ thể dùng 'at 8:00 a.m.', thứ trong tuần dùng 'on Mondays'."
+        },
+        {
+          "id": "gt5_q2",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "It is often very hot and humid ___ July.",
+          "prompt_vi": "Điền in, on hoặc at:",
+          "correct_answer": "in",
+          "accepted_answers": [
+            "in"
+          ],
+          "explanation_vi": "Trước tháng đứng một mình luôn dùng 'in' (in July)."
+        },
+        {
+          "id": "gt5_q3",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "We have a family dinner ___ Sunday evening.",
+          "prompt_vi": "Chọn giới từ đúng:",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "to"
+          ],
+          "correct_answer": "on",
+          "explanation_vi": "Dù có 'evening', nhưng đi kèm thứ 'Sunday' nên ưu tiên theo ngày -> dùng 'on Sunday evening'."
+        },
+        {
+          "id": "gt5_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "We are visiting our grandparents ___ next weekend.",
+          "prompt_vi": "Chọn đáp án đúng (chú ý bẫy!):",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "(không dùng giới từ)"
+          ],
+          "correct_answer": "(không dùng giới từ)",
+          "explanation_vi": "Không dùng in/on/at trước 'next / last / this / every' -> 'next weekend'."
+        }
+      ]
+    },
+    {
+      "id": "gt_6",
+      "order": 8,
+      "cefr": "A2",
+      "title_vi": "Thì Quá khứ đơn (Past Simple)",
+      "title_en": "Past Simple Tense",
+      "source": "NavsEnglish Foundation #6 • Cambridge Essential Grammar in Use Units 10–12",
+      "summary_vi": "Dùng để kể lại các sự việc đã xảy ra và chấm dứt hoàn toàn trong quá khứ (hôm qua, tuần trước, năm 2020...). Cần phân biệt động từ có quy tắc (-ed), bất quy tắc (V2) và trợ động từ 'did'.",
+      "key_points_vi": [
+        "Động từ 'to be': I/He/She/It -> was (wasn't); You/We/They -> were (weren't).",
+        "Động từ thường khẳng định: S + V2/ed (dùng chung cho TẤT CẢ các ngôi!).",
+        "Phủ định & Câu hỏi động từ thường: mượn 'did' / 'didn't' và ĐƯA ĐỘNG TỪ CHÍNH VỀ NGUYÊN MẪU (V0).",
+        "Dấu hiệu: yesterday, last night/week/year, two days ago, in 2022."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Khẳng định (+)",
+          "formula": "S + V2 / V-ed  |  S + was / were + ...",
+          "note_vi": "Ví dụ bất quy tắc: go -> went, buy -> bought, eat -> ate, see -> saw, have -> had.",
+          "example_en": "Yesterday I visited my grandparents and ate delicious pho.",
+          "example_vi": "Hôm qua tôi đã thăm ông bà và ăn phở rất ngon."
+        },
+        {
+          "label_vi": "Phủ định (-)",
+          "formula": "S + didn't + V0  |  S + wasn't / weren't + ...",
+          "note_vi": "Sau 'didn't', KHÔNG chia V2/ed nữa!",
+          "example_en": "I didn't go to the mall yesterday because it rained.",
+          "example_vi": "Hôm qua tôi không đi trung tâm thương mại vì trời mưa."
+        },
+        {
+          "label_vi": "Câu hỏi (?)",
+          "formula": "(Wh-) + Did + S + V0?  |  Was / Were + S + ...?",
+          "note_vi": "Trả lời ngắn: Yes, S + did / was / were.",
+          "example_en": "Did you enjoy your trip to Phu Quoc? — Yes, I did!",
+          "example_vi": "Bạn có thích chuyến đi Phú Quốc không? — Có chứ!"
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "10 động từ bất quy tắc phổ biến nhất (A1–A2)",
+          "headers": [
+            "Nguyên mẫu (V1)",
+            "Quá khứ đơn (V2)",
+            "Quá khứ phân từ (V3)",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "go",
+              "went",
+              "gone",
+              "đi"
+            ],
+            [
+              "have",
+              "had",
+              "had",
+              "có"
+            ],
+            [
+              "do",
+              "did",
+              "done",
+              "làm"
+            ],
+            [
+              "make",
+              "made",
+              "made",
+              "tạo ra / làm"
+            ],
+            [
+              "take",
+              "took",
+              "taken",
+              "lấy / chụp / uống thuốc"
+            ],
+            [
+              "see",
+              "saw",
+              "seen",
+              "nhìn thấy"
+            ],
+            [
+              "buy",
+              "bought",
+              "bought",
+              "mua"
+            ],
+            [
+              "eat",
+              "ate",
+              "eaten",
+              "ăn"
+            ],
+            [
+              "write",
+              "wrote",
+              "written",
+              "viết"
+            ],
+            [
+              "catch",
+              "caught",
+              "caught",
+              "bắt / bị (cảm)"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "She bought a warm jacket on sale last weekend.",
+          "vi": "Cuối tuần trước cô ấy mua một chiếc áo khoác ấm đang giảm giá.",
+          "tag": "Bất quy tắc"
+        },
+        {
+          "en": "Were you tired after the long flight?",
+          "vi": "Bạn có mệt sau chuyến bay dài không?",
+          "tag": "Câu hỏi với Were"
+        },
+        {
+          "en": "He didn't forget his passport this time.",
+          "vi": "Lần này anh ấy không quên hộ chiếu.",
+          "tag": "Phủ định"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I didn't went to school yesterday.",
+          "right_en": "I didn't go to school yesterday.",
+          "explanation_vi": "Sau 'didn't', động từ PHẢI trở về nguyên mẫu 'go', không giữ 'went'."
+        },
+        {
+          "wrong_en": "Did you were at home last night?",
+          "right_en": "Were you at home last night?",
+          "explanation_vi": "Với động từ 'to be' (was/were), đảo trực tiếp lên đầu câu hỏi, KHÔNG mượn 'Did'."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt6_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Last month, my brother ___ a new laptop.",
+          "prompt_vi": "Chọn dạng quá khứ đơn đúng:",
+          "options": [
+            "buy",
+            "buyed",
+            "bought",
+            "buys"
+          ],
+          "correct_answer": "bought",
+          "explanation_vi": "'buy' là động từ bất quy tắc, dạng V2 là 'bought'."
+        },
+        {
+          "id": "gt6_q2",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "We ___ (not / go) sightseeing because of the heavy storm.",
+          "prompt_vi": "Điền dạng phủ định quá khứ đơn:",
+          "correct_answer": "didn't go",
+          "accepted_answers": [
+            "didn't go",
+            "did not go"
+          ],
+          "explanation_vi": "Phủ định quá khứ đơn của động từ thường là 'didn't + V0' -> 'didn't go'."
+        },
+        {
+          "id": "gt6_q3",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "___ you happy with your exam grades last semester?",
+          "prompt_vi": "Chọn từ điền vào chỗ trống:",
+          "options": [
+            "Did",
+            "Was",
+            "Were",
+            "Are"
+          ],
+          "correct_answer": "Were",
+          "explanation_vi": "'happy' là tính từ + 'last semester' (quá khứ) + chủ ngữ 'you' -> dùng 'Were'."
+        },
+        {
+          "id": "gt6_q4",
+          "difficulty": "advanced",
+          "type": "fill",
+          "prompt_en": "Where did you ___ (catch) such a bad cold?",
+          "prompt_vi": "Điền dạng đúng của 'catch':",
+          "correct_answer": "catch",
+          "accepted_answers": [
+            "catch"
+          ],
+          "explanation_vi": "Trong câu hỏi đã có trợ động từ 'did' nên động từ chính giữ nguyên mẫu 'catch'."
+        }
+      ]
+    },
+    {
+      "id": "gt_past_cont",
+      "order": 9,
+      "cefr": "A2",
+      "title_vi": "Thì Quá khứ tiếp diễn (Past Continuous — was/were + V-ing)",
+      "title_en": "Past Continuous Tense",
+      "source": "Foundation Roadmap A2 #10 • Cambridge Essential Grammar in Use Units 13–14",
+      "summary_vi": "Diễn tả hành động ĐANG diễn ra tại một thời điểm cụ thể trong quá khứ (lúc 8 giờ tối qua), hoặc hành động đang diễn ra (Past Continuous) thì một hành động khác xen ngang (Past Simple).",
+      "key_points_vi": [
+        "Công thức: S + was / were + V-ing (I/He/She/It + was; You/We/They + were).",
+        "Kết hợp kinh điển với Quá khứ đơn: Hành động ĐANG diễn ra (dài) dùng Past Continuous; hành động XEN NGANG (ngắn) dùng Past Simple.",
+        "Hai hành động xảy ra song song cùng lúc trong quá khứ dùng \"while\" + cả hai vế Past Continuous."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Khẳng định (+)",
+          "formula": "S + was / were + V-ing",
+          "note_vi": "Dấu hiệu: at 8 p.m. yesterday, at that moment, when, while.",
+          "example_en": "At 8 p.m. last night, I was revising my English vocabulary.",
+          "example_vi": "Lúc 8 giờ tối qua tôi đang ôn tập từ vựng tiếng Anh."
+        },
+        {
+          "label_vi": "Hành động xen ngang (When / While)",
+          "formula": "S1 + was/were + V-ing + WHEN + S2 + V2/ed",
+          "note_vi": "Thường dùng \"while\" trước mệnh đề tiếp diễn và \"when\" trước mệnh đề quá khứ đơn.",
+          "example_en": "We were walking home when it suddenly started to rain.",
+          "example_vi": "Chúng tôi đang đi bộ về nhà thì trời bỗng đổ mưa."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "So sánh Quá khứ tiếp diễn vs. Quá khứ đơn",
+          "headers": [
+            "Thì",
+            "Bản chất",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Past Continuous",
+              "Đang diễn ra (làm nền)",
+              "I was cooking dinner... (Tôi đang nấu tối...)"
+            ],
+            [
+              "Past Simple",
+              "Xen ngang / hoàn tất ngắn",
+              "...when my phone rang. (...thì điện thoại reo.)"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "What were you doing at 9 o'clock last night?",
+          "vi": "Lúc 9 giờ tối qua bạn đang làm gì thế?",
+          "tag": "Thời điểm quá khứ"
+        },
+        {
+          "en": "While my mother was boiling soup, I was chopping onions.",
+          "vi": "Trong lúc mẹ tôi đang nấu súp thì tôi đang băm hành.",
+          "tag": "Song song (while)"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I was watch TV when he called.",
+          "right_en": "I was watching TV when he called.",
+          "explanation_vi": "Sau \"was/were\" ở thì tiếp diễn luôn là V-ing (\"was watching\")."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gtpc_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "At 7 p.m. yesterday, they ___ dinner together.",
+          "prompt_vi": "Chọn dạng đúng cho mốc giờ cụ thể trong quá khứ:",
+          "options": [
+            "had",
+            "were having",
+            "are having",
+            "was having"
+          ],
+          "correct_answer": "were having",
+          "explanation_vi": "Mốc giờ cụ thể quá khứ (\"At 7 p.m. yesterday\") + chủ ngữ số nhiều \"they\" -> \"were having\"."
+        },
+        {
+          "id": "gtpc_q2",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "I ___ my bike when I suddenly ___ my knee.",
+          "prompt_vi": "Kết hợp Quá khứ tiếp diễn & Quá khứ đơn:",
+          "options": [
+            "rode / was hurting",
+            "was riding / hurt",
+            "ride / hurt",
+            "was riding / was hurting"
+          ],
+          "correct_answer": "was riding / hurt",
+          "explanation_vi": "Đang đạp xe (hành động nền: was riding) thì bị đau gối xen ngang (hành động ngắn: hurt)."
+        },
+        {
+          "id": "gtpc_q3",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "While she ___ (study) in the library, her brother played football.",
+          "prompt_vi": "Chia động từ trong ngoặc ở Quá khứ tiếp diễn:",
+          "correct_answer": "was studying",
+          "accepted_answers": [
+            "was studying"
+          ],
+          "explanation_vi": "Sau \"While\" + chủ ngữ \"she\" -> \"was studying\"."
+        }
+      ]
+    },
+    {
+      "id": "gt_7",
+      "order": 10,
+      "cefr": "A2",
+      "title_vi": "Thì Hiện tại hoàn thành (Present Perfect)",
+      "title_en": "Present Perfect Tense",
+      "source": "NavsEnglish Foundation #7 • Cambridge Essential Grammar in Use Units 15–20",
+      "summary_vi": "Kết nối quá khứ với hiện tại: dùng cho trải nghiệm sống (chưa rõ thời điểm), hành động bắt đầu trong quá khứ kéo dài đến nay (since/for), hoặc hành động vừa mới xảy ra còn kết quả ở hiện tại.",
+      "key_points_vi": [
+        "Công thức: S + have / has + V3 (Past Participle).",
+        "FOR + khoảng thời gian (for 3 years, for two weeks); SINCE + mốc thời gian (since 2022, since Monday).",
+        "KHÔNG dùng Hiện tại hoàn thành với thời gian quá khứ xác định như 'yesterday', 'last year', 'in 2020' (phải dùng Quá khứ đơn!).",
+        "Từ hay đi kèm: ever, never, already, yet, just, recently, so far."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Khẳng định (+)",
+          "formula": "S + have / has + V3/ed",
+          "note_vi": "I/You/We/They + have ('ve); He/She/It + has ('s).",
+          "example_en": "I have learned 120 English words so far.",
+          "example_vi": "Cho đến nay tôi đã học được 120 từ tiếng Anh."
+        },
+        {
+          "label_vi": "Phủ định (-)",
+          "formula": "S + haven't / hasn't + V3/ed",
+          "note_vi": "'Yet' (chưa) thường đặt ở cuối câu phủ định và câu hỏi.",
+          "example_en": "She hasn't finished her homework yet.",
+          "example_vi": "Cô ấy vẫn chưa làm xong bài tập về nhà."
+        },
+        {
+          "label_vi": "Câu hỏi (?)",
+          "formula": "Have / Has + S + (ever) + V3/ed?",
+          "note_vi": "'Ever' (đã từng) dùng trong câu hỏi về trải nghiệm sống.",
+          "example_en": "Have you ever visited Ha Long Bay?",
+          "example_vi": "Bạn đã từng đến thăm Vịnh Hạ Long bao giờ chưa?"
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Phân biệt Hiện tại hoàn thành vs. Quá khứ đơn",
+          "headers": [
+            "Tiêu chí",
+            "Hiện tại hoàn thành (have/has + V3)",
+            "Quá khứ đơn (V2/ed)"
+          ],
+          "rows": [
+            [
+              "Thời điểm cụ thể",
+              "KHÔNG nêu thời điểm cụ thể",
+              "CÓ thời điểm cụ thể (yesterday, in 2023)"
+            ],
+            [
+              "Liên hệ hiện tại",
+              "Vẫn còn tiếp diễn hoặc còn kết quả ở hiện tại",
+              "Đã chấm dứt hoàn toàn trong quá khứ"
+            ],
+            [
+              "Ví dụ",
+              "I have lived here for 5 years. (Vẫn đang sống)",
+              "I lived there in 2020. (Giờ không sống nữa)"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "We have known each other since primary school.",
+          "vi": "Chúng tôi đã quen biết nhau từ hồi tiểu học.",
+          "tag": "since + mốc"
+        },
+        {
+          "en": "He has studied English for three years.",
+          "vi": "Cậu ấy đã học tiếng Anh được ba năm.",
+          "tag": "for + khoảng"
+        },
+        {
+          "en": "I have just completed today's review session.",
+          "vi": "Tôi vừa mới hoàn thành buổi ôn tập hôm nay.",
+          "tag": "just (vừa mới)"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I have seen that movie yesterday.",
+          "right_en": "I saw that movie yesterday.",
+          "explanation_vi": "Có mốc quá khứ đã kết thúc 'yesterday' -> BẮT BUỘC dùng Quá khứ đơn, không dùng Hiện tại hoàn thành."
+        },
+        {
+          "wrong_en": "She has worked here since five years.",
+          "right_en": "She has worked here for five years.",
+          "explanation_vi": "'Five years' là khoảng thời gian (bao lâu) -> dùng 'for'. Dùng 'since' với mốc ('since 2021')."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt7_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "I have lived in Da Nang ___ 2018.",
+          "prompt_vi": "Chọn 'for' hoặc 'since':",
+          "options": [
+            "for",
+            "since",
+            "ago",
+            "from"
+          ],
+          "correct_answer": "since",
+          "explanation_vi": "2018 là một mốc thời gian cụ thể -> dùng 'since'."
+        },
+        {
+          "id": "gt7_q2",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "Have you ever ___ (eat) Bun Bo Hue?",
+          "prompt_vi": "Điền dạng V3 (quá khứ phân từ) của 'eat':",
+          "correct_answer": "eaten",
+          "accepted_answers": [
+            "eaten"
+          ],
+          "explanation_vi": "eat - ate - eaten -> 'Have you ever eaten...?'"
+        },
+        {
+          "id": "gt7_q3",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "My brother ___ to Japan last year, and he ___ there twice in total.",
+          "prompt_vi": "Chọn cặp thì đúng (Quá khứ đơn vs Hiện tại hoàn thành):",
+          "options": [
+            "has gone / went",
+            "went / has been",
+            "has been / went",
+            "went / was"
+          ],
+          "correct_answer": "went / has been",
+          "explanation_vi": "'last year' dùng Quá khứ đơn ('went'); tổng số lần trải nghiệm tính đến nay ('twice in total') dùng Hiện tại hoàn thành ('has been')."
+        },
+        {
+          "id": "gt7_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Have you finished your homework ___? — Yes, I have ___ finished it.",
+          "prompt_vi": "Chọn cặp trạng từ đúng:",
+          "options": [
+            "already / yet",
+            "yet / already",
+            "since / for",
+            "ever / never"
+          ],
+          "correct_answer": "yet / already",
+          "explanation_vi": "'yet' đứng cuối câu hỏi/phủ định (chưa); 'already' đứng giữa have và V3 trong câu khẳng định (rồi)."
+        }
+      ]
+    },
+    {
+      "id": "gt_8",
+      "order": 11,
+      "cefr": "A2",
+      "title_vi": "Tương lai (Will vs. Be going to) & Động từ khuyết thiếu (Can / Should / Must)",
+      "title_en": "Future Forms & Modal Verbs",
+      "source": "NavsEnglish Foundation #8 • Cambridge Essential Grammar in Use Units 26–33",
+      "summary_vi": "Cách nói về dự định tương lai (be going to), quyết định tức thời/lời hứa (will), và cách diễn đạt khả năng (can), lời khuyên (should), nghĩa vụ (must/have to).",
+      "key_points_vi": [
+        "Sau TẤT CẢ động từ khuyết thiếu (will, can, could, should, must, might) luôn là động từ NGUYÊN MẪU KHÔNG 'TO' (V0) và KHÔNG thêm -s/-es.",
+        "WILL: quyết định ngay lúc nói ('It's hot, I'll open the window'), lời hứa, dự đoán cảm tính.",
+        "BE GOING TO: kế hoạch đã dự định từ trước, hoặc dự đoán có bằng chứng rõ ràng ('Look at those dark clouds! It is going to rain').",
+        "MUST vs SHOULD: 'must' (bắt buộc/quy định), 'should' (lời khuyên nên làm)."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Will (Quyết định tức thời / Lời hứa)",
+          "formula": "S + will ('ll) / will not (won't) + V0",
+          "note_vi": "Dùng chung 'will' cho mọi ngôi.",
+          "example_en": "Don't worry, I will help you revise before the exam.",
+          "example_vi": "Đừng lo, anh sẽ giúp em ôn bài trước kỳ thi."
+        },
+        {
+          "label_vi": "Be going to (Dự định có sẵn / Dự đoán có căn cứ)",
+          "formula": "S + am / is / are + going to + V0",
+          "note_vi": "Thể hiện ý định rõ ràng đã tính trước.",
+          "example_en": "I am going to learn 15 new words every day this month.",
+          "example_vi": "Tháng này tôi dự định sẽ học 15 từ mới mỗi ngày."
+        },
+        {
+          "label_vi": "Động từ khuyết thiếu (Can / Should / Must)",
+          "formula": "S + can / should / must (+ not) + V0",
+          "note_vi": "KHÔNG thêm 'to' sau can/should/must (sai: 'should to study').",
+          "example_en": "You should sleep early. / Passengers must fasten their seatbelts.",
+          "example_vi": "Bạn nên đi ngủ sớm. / Hành khách phải thắt dây an toàn."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Tóm tắt ý nghĩa các động từ khuyết thiếu thông dụng",
+          "headers": [
+            "Modal Verb",
+            "Chức năng chính",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "can / can't",
+              "Khả năng, xin phép",
+              "She can speak English fluently."
+            ],
+            [
+              "should / shouldn't",
+              "Lời khuyên (nên / không nên)",
+              "You should review words after 3 days."
+            ],
+            [
+              "must",
+              "Nghĩa vụ mạnh, quy định",
+              "You must bring your passport to the airport."
+            ],
+            [
+              "mustn't",
+              "Cấm đoán (không được phép)",
+              "You mustn't share your password."
+            ],
+            [
+              "don't have to",
+              "Không cần thiết (tùy chọn)",
+              "You don't have to wear a suit today."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Look at the dark sky! It is going to storm soon.",
+          "vi": "Nhìn bầu trời đen kịt kìa! Sắp có bão rồi.",
+          "tag": "Có dấu hiệu -> going to"
+        },
+        {
+          "en": "Oh, I forgot my pen. — Don't worry, I'll lend you mine.",
+          "vi": "Ôi tôi quên bút rồi. — Đừng lo, tôi sẽ cho bạn mượn.",
+          "tag": "Quyết định tức thời -> will"
+        },
+        {
+          "en": "You shouldn't drink coffee on an empty stomach.",
+          "vi": "Bạn không nên uống cà phê khi bụng đói.",
+          "tag": "Lời khuyên"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He can speaks English very well.",
+          "right_en": "He can speak English very well.",
+          "explanation_vi": "Sau 'can' (và các modal verbs), động từ luôn ở dạng nguyên mẫu, KHÔNG thêm 's'."
+        },
+        {
+          "wrong_en": "You should to practice every day.",
+          "right_en": "You should practice every day.",
+          "explanation_vi": "KHÔNG có 'to' sau 'should / must / can / will'."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt8_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "You have a sore throat. You ___ drink warm water and rest.",
+          "prompt_vi": "Chọn động từ khuyết thiếu đưa ra lời khuyên:",
+          "options": [
+            "should",
+            "should to",
+            "mustn't",
+            "can't"
+          ],
+          "correct_answer": "should",
+          "explanation_vi": "'should + V0' dùng để khuyên nhủ (nên làm gì), không có 'to'."
+        },
+        {
+          "id": "gt8_q2",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "Look at those black clouds! It ___ rain in a few minutes.",
+          "prompt_vi": "Chọn dạng tương lai phù hợp nhất:",
+          "options": [
+            "will",
+            "is going to",
+            "shall",
+            "goes to"
+          ],
+          "correct_answer": "is going to",
+          "explanation_vi": "Dự đoán dựa trên bằng chứng nhìn thấy rõ trước mắt (mây đen) -> dùng 'be going to'."
+        },
+        {
+          "id": "gt8_q3",
+          "difficulty": "intermediate",
+          "type": "fill",
+          "prompt_en": "Wait a moment! I ___ (carry) that heavy luggage for you.",
+          "prompt_vi": "Điền dạng tương lai cho quyết định giúp đỡ ngay lúc nói:",
+          "correct_answer": "will carry",
+          "accepted_answers": [
+            "will carry",
+            "'ll carry"
+          ],
+          "explanation_vi": "Đề nghị giúp đỡ ngay tại thời điểm nói dùng 'will + V0'."
+        },
+        {
+          "id": "gt8_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "Entrance to the museum is free on Sunday, so we ___ buy tickets.",
+          "prompt_vi": "Phân biệt 'mustn't' (cấm) và 'don't have to' (không cần):",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "shouldn't",
+            "cannot"
+          ],
+          "correct_answer": "don't have to",
+          "explanation_vi": "Miễn phí nghĩa là 'không cần thiết phải mua vé' -> 'don't have to' (khác hoàn toàn 'mustn't' = bị cấm)."
+        }
+      ]
+    },
+    {
+      "id": "gt_9",
+      "order": 12,
+      "cefr": "A2",
+      "title_vi": "Câu So sánh (Comparatives & Superlatives)",
+      "title_en": "Comparatives & Superlatives",
+      "source": "NavsEnglish Foundation #9 • Cambridge Essential Grammar in Use Units 87–90",
+      "summary_vi": "So sánh hơn (A hơn B) và so sánh nhất (nhất trong nhóm). Phân biệt tính từ ngắn (1 âm tiết) và tính từ dài (2+ âm tiết), cùng các trường hợp bất quy tắc quan trọng.",
+      "key_points_vi": [
+        "Tính từ ngắn (tall, fast, big, hot): so sánh hơn thêm '-er + than'; so sánh nhất dùng 'the + -est'.",
+        "Tính từ 2 âm tiết tận cùng bằng -y (happy, busy, easy): đổi y thành -ier / -iest (easier, the happiest).",
+        "Tính từ dài (expensive, comfortable, useful): dùng 'more + adj + than' và 'the most + adj'.",
+        "Bất quy tắc bắt buộc thuộc: good -> better -> the best | bad -> worse -> the worst | far -> farther/further -> the farthest/furthest."
+      ],
+      "formulas": [
+        {
+          "label_vi": "So sánh hơn (Comparative)",
+          "formula": "S1 + be + adj-er / more adj + than + S2",
+          "note_vi": "Không bao giờ dùng gộp 'more' với '-er' (SAI: 'more cheaper').",
+          "example_en": "Studying 15 minutes every day is better than cramming once a month.",
+          "example_vi": "Học 15 phút mỗi ngày tốt hơn là học nhồi một lần mỗi tháng."
+        },
+        {
+          "label_vi": "So sánh nhất (Superlative)",
+          "formula": "S + be + THE + adj-est / most adj + (in/of ...)",
+          "note_vi": "Luôn có mạo từ 'THE' trước so sánh nhất!",
+          "example_en": "Fansipan is the highest mountain in Vietnam.",
+          "example_vi": "Fansipan là ngọn núi cao nhất Việt Nam."
+        },
+        {
+          "label_vi": "So sánh ngang bằng",
+          "formula": "S1 + be + (not) + as + adj + as + S2",
+          "note_vi": "Giữ tính từ ở dạng nguyên mẫu giữa 'as ... as'.",
+          "example_en": "This jacket is not as expensive as that one.",
+          "example_vi": "Chiếc áo khoác này không đắt bằng chiếc kia."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Bảng biến đổi tính từ so sánh",
+          "headers": [
+            "Tính từ gốc",
+            "So sánh hơn",
+            "So sánh nhất"
+          ],
+          "rows": [
+            [
+              "tall / fast",
+              "taller / faster",
+              "the tallest / the fastest"
+            ],
+            [
+              "big / hot (gấp đôi phụ âm)",
+              "bigger / hotter",
+              "the biggest / the hottest"
+            ],
+            [
+              "easy / busy (tận cùng -y)",
+              "easier / busier",
+              "the easiest / the busiest"
+            ],
+            [
+              "expensive / useful",
+              "more expensive / more useful",
+              "the most expensive / the most useful"
+            ],
+            [
+              "good (bất quy tắc)",
+              "better",
+              "the best"
+            ],
+            [
+              "bad (bất quy tắc)",
+              "worse",
+              "the worst"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Da Lat is cooler than Ho Chi Minh City.",
+          "vi": "Đà Lạt mát mẻ hơn TP. Hồ Chí Minh.",
+          "tag": "Tính từ ngắn"
+        },
+        {
+          "en": "This sofa is much more comfortable than the wooden chair.",
+          "vi": "Chiếc sofa này thoải mái hơn chiếc ghế gỗ nhiều.",
+          "tag": "Tính từ dài"
+        },
+        {
+          "en": "Today is the happiest day of my life.",
+          "vi": "Hôm nay là ngày hạnh phúc nhất cuộc đời tôi.",
+          "tag": "So sánh nhất"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "This phone is more cheaper than mine.",
+          "right_en": "This phone is cheaper than mine.",
+          "explanation_vi": "'cheap' là tính từ ngắn -> chỉ dùng 'cheaper', không thêm 'more'."
+        },
+        {
+          "wrong_en": "She is best student in our class.",
+          "right_en": "She is the best student in our class.",
+          "explanation_vi": "Quên mạo từ 'the' trước so sánh nhất ('the best')."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gt9_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "This blue jacket is ___ than the red one.",
+          "prompt_vi": "Chọn dạng so sánh hơn đúng:",
+          "options": [
+            "expensiver",
+            "more expensive",
+            "most expensive",
+            "expensive"
+          ],
+          "correct_answer": "more expensive",
+          "explanation_vi": "'expensive' là tính từ dài (3 âm tiết) -> dùng 'more expensive than'."
+        },
+        {
+          "id": "gt9_q2",
+          "difficulty": "basic",
+          "type": "fill",
+          "prompt_en": "English is much ___ (easy) when you practice a little every day.",
+          "prompt_vi": "Điền dạng so sánh hơn của 'easy':",
+          "correct_answer": "easier",
+          "accepted_answers": [
+            "easier"
+          ],
+          "explanation_vi": "'easy' tận cùng bằng 'y' -> đổi 'y' thành 'ier': 'easier'."
+        },
+        {
+          "id": "gt9_q3",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "My aunt makes ___ pho in our whole family.",
+          "prompt_vi": "Chọn dạng so sánh nhất đúng:",
+          "options": [
+            "better",
+            "best",
+            "the best",
+            "the most good"
+          ],
+          "correct_answer": "the best",
+          "explanation_vi": "'good' là tính từ bất quy tắc -> so sánh nhất là 'the best'."
+        },
+        {
+          "id": "gt9_q4",
+          "difficulty": "advanced",
+          "type": "mcq",
+          "prompt_en": "The weather today is ___ than yesterday.",
+          "prompt_vi": "Chọn dạng so sánh hơn của 'bad':",
+          "options": [
+            "badder",
+            "more bad",
+            "worse",
+            "worst"
+          ],
+          "correct_answer": "worse",
+          "explanation_vi": "bad -> worse (so sánh hơn) -> the worst (so sánh nhất)."
+        }
+      ]
+    },
+    {
+      "id": "gt_conditionals",
+      "order": 13,
+      "cefr": "B1",
+      "title_vi": "Câu Điều kiện (Conditionals Type 0, 1 & 2)",
+      "title_en": "Conditional Sentences (Zero, First & Second)",
+      "source": "Foundation Roadmap B1 #13 • Cambridge English Grammar in Use Units 38–39",
+      "summary_vi": "Diễn đạt quan hệ nguyên nhân–kết quả với \"If\": Loại 0 (sự thật khoa học), Loại 1 (có thật ở hiện tại/tương lai) và Loại 2 (giả định trái ngược hiện tại — \"Giá như...\").",
+      "key_points_vi": [
+        "Loại 0 (Sự thật hiển nhiên): If + Hiện tại đơn, Hiện tại đơn.",
+        "Loại 1 (Có khả năng xảy ra ở tương lai): If + Hiện tại đơn, S + will / can / should + V0. (KHÔNG dùng \"will\" trong mệnh đề If!).",
+        "Loại 2 (Giả định KHÔNG có thật ở hiện tại): If + Quá khứ đơn (to be dùng WERE cho mọi ngôi!), S + would / could + V0.",
+        "Nếu mệnh đề If đứng đầu câu thì CÓ dấu phẩy (,) ngăn cách; nếu If đứng giữa câu thì KHÔNG cần dấu phẩy."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Điều kiện Loại 0 (Sự thật khoa học)",
+          "formula": "If + S + V(s/es), S + V(s/es)",
+          "note_vi": "Luôn đúng mọi lúc.",
+          "example_en": "If you heat water to 100 degrees, it boils.",
+          "example_vi": "Nếu bạn đun nước tới 100 độ, nó sẽ sôi."
+        },
+        {
+          "label_vi": "Điều kiện Loại 1 (Có thể xảy ra)",
+          "formula": "If + S + V(Hiện tại đơn), S + will / can / should + V0",
+          "note_vi": "Cực hay dùng trong kế hoạch và lời khuyên hằng ngày.",
+          "example_en": "If you review vocabulary every day, you will remember it for months.",
+          "example_vi": "Nếu bạn ôn từ vựng mỗi ngày, bạn sẽ nhớ nó suốt nhiều tháng."
+        },
+        {
+          "label_vi": "Điều kiện Loại 2 (Giả định trái hiện tại)",
+          "formula": "If + S + V2/ed (were), S + would / could + V0",
+          "note_vi": "Dùng \"If I were you, I would...\" để khuyên nhủ cực tự nhiên.",
+          "example_en": "If I had more free time, I would learn a third language.",
+          "example_vi": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học thêm một ngoại ngữ thứ ba."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Tóm tắt nhanh 3 loại Câu điều kiện thông dụng nhất",
+          "headers": [
+            "Loại",
+            "Mệnh đề If",
+            "Mệnh đề chính",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Loại 0",
+              "Hiện tại đơn",
+              "Hiện tại đơn",
+              "Quy luật tự nhiên / luôn đúng"
+            ],
+            [
+              "Loại 1",
+              "Hiện tại đơn",
+              "will / can + V0",
+              "Có thật ở hiện tại / tương lai"
+            ],
+            [
+              "Loại 2",
+              "Quá khứ đơn / were",
+              "would / could + V0",
+              "Giả định không có thật ở hiện tại"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "If it rains tomorrow, we will stay at home and watch a comedy.",
+          "vi": "Nếu ngày mai trời mưa, chúng ta sẽ ở nhà xem phim hài.",
+          "tag": "Loại 1"
+        },
+        {
+          "en": "If I were you, I would practice listening for 15 minutes a day.",
+          "vi": "Nếu tôi là bạn, tôi sẽ luyện nghe 15 phút mỗi ngày.",
+          "tag": "Loại 2 (Lời khuyên)"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "If it will rain tomorrow, I will stay home.",
+          "right_en": "If it rains tomorrow, I will stay home.",
+          "explanation_vi": "LỖI KINH ĐIỂN: KHÔNG đặt \"will\" ngay sau \"If\" trong câu điều kiện loại 1 — mệnh đề If luôn chia Hiện tại đơn."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gtc_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "If you ___ hard, you will pass the entrance exam.",
+          "prompt_vi": "Chia động từ cho Câu điều kiện Loại 1:",
+          "options": [
+            "will study",
+            "study",
+            "studied",
+            "studying"
+          ],
+          "correct_answer": "study",
+          "explanation_vi": "Mệnh đề If của điều kiện loại 1 chia Hiện tại đơn -> \"study\" (không dùng \"will study\")."
+        },
+        {
+          "id": "gtc_q2",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "If I ___ you, I would book the flight tickets early.",
+          "prompt_vi": "Chọn đáp án chuẩn cho Câu điều kiện Loại 2:",
+          "options": [
+            "am",
+            "was",
+            "were",
+            "will be"
+          ],
+          "correct_answer": "were",
+          "explanation_vi": "Cấu trúc lời khuyên kinh điển loại 2 luôn dùng \"If I were you, I would...\"."
+        },
+        {
+          "id": "gtc_q3",
+          "difficulty": "advanced",
+          "type": "fill",
+          "prompt_en": "If she lived closer to the beach, she ___ (go) swimming every morning.",
+          "prompt_vi": "Chia động từ mệnh đề chính Câu điều kiện Loại 2:",
+          "correct_answer": "would go",
+          "accepted_answers": [
+            "would go",
+            "'d go"
+          ],
+          "explanation_vi": "Mệnh đề If chia quá khứ đơn (\"lived\") -> Loại 2 -> mệnh đề chính dùng \"would + V0\": \"would go\"."
+        }
+      ]
+    },
+    {
+      "id": "gt_passive_rel",
+      "order": 14,
+      "cefr": "B1",
+      "title_vi": "Câu Bị động (Passive Voice) & Mệnh đề quan hệ (Who / Which / That)",
+      "title_en": "Passive Voice & Relative Clauses",
+      "source": "Foundation Roadmap B1 #14 • British Council LearnEnglish B1",
+      "summary_vi": "Hai cấu trúc nâng tầm viết & nói lên trình độ B1: Câu bị động (be + V3/ed) nhấn mạnh vào đối tượng chịu tác động, và Mệnh đề quan hệ (who, which, that, where) nối hai câu đơn thành câu phức tự nhiên.",
+      "key_points_vi": [
+        "Cốt lõi Câu bị động: LUÔN có \"BE (chia theo thì) + V3/ed\" (am/is/are + V3; was/were + V3; will be + V3; have/has been + V3).",
+        "Mệnh đề quan hệ: WHO thay cho người; WHICH thay cho vật/sự việc; THAT thay được cả người và vật (trong mệnh đề xác định, không đứng sau dấu phẩy); WHERE chỉ nơi chốn."
+      ],
+      "formulas": [
+        {
+          "label_vi": "Bị động Hiện tại đơn",
+          "formula": "S + am / is / are + V3/ed (+ by O)",
+          "note_vi": "Dùng khi hành động lặp lại hoặc sự thật khách quan.",
+          "example_en": "English is spoken in more than sixty countries.",
+          "example_vi": "Tiếng Anh được nói ở hơn 60 quốc gia."
+        },
+        {
+          "label_vi": "Bị động Quá khứ đơn",
+          "formula": "S + was / were + V3/ed (+ by O)",
+          "note_vi": "Dùng cho sự kiện quá khứ đã hoàn tất.",
+          "example_en": "Our flight was delayed by heavy rain yesterday.",
+          "example_vi": "Chuyến bay của chúng tôi bị hoãn vì mưa lớn hôm qua."
+        },
+        {
+          "label_vi": "Mệnh đề quan hệ (Who / Which / Where)",
+          "formula": "N(người) + who + V...  |  N(vật) + which/that + ...  |  N(nơi chốn) + where + S + V",
+          "note_vi": "Giúp miêu tả rõ người hoặc vật đang nhắc tới.",
+          "example_en": "The teacher who helped me is very patient. / This is the café where we study.",
+          "example_vi": "Cô giáo người đã giúp tôi rất kiên nhẫn. / Đây là quán cà phê nơi chúng tôi học bài."
+        }
+      ],
+      "tables": [
+        {
+          "title_vi": "Chuyển đổi Chủ động -> Bị động theo 4 thì chính",
+          "headers": [
+            "Thì",
+            "Chủ động",
+            "Bị động (be + V3)"
+          ],
+          "rows": [
+            [
+              "Hiện tại đơn",
+              "People speak English.",
+              "English is spoken."
+            ],
+            [
+              "Quá khứ đơn",
+              "They built this bridge.",
+              "This bridge was built."
+            ],
+            [
+              "Hiện tại hoàn thành",
+              "She has finished the task.",
+              "The task has been finished."
+            ],
+            [
+              "Tương lai / Modal",
+              "We will send the email.",
+              "The email will be sent."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Coffee is grown in the Central Highlands of Vietnam.",
+          "vi": "Cà phê được trồng ở vùng Tây Nguyên của Việt Nam.",
+          "tag": "Bị động hiện tại"
+        },
+        {
+          "en": "The dictionary which I bought yesterday is very useful.",
+          "vi": "Cuốn từ điển mà tôi mua hôm qua rất hữu ích.",
+          "tag": "Mệnh đề quan hệ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "The train delayed by thirty minutes.",
+          "right_en": "The train was delayed by thirty minutes.",
+          "explanation_vi": "Tàu KHÔNG tự hoãn mà \"bị hoãn\" -> cần câu bị động \"was delayed\"."
+        },
+        {
+          "wrong_en": "The student which won the prize is my cousin.",
+          "right_en": "The student who won the prize is my cousin.",
+          "explanation_vi": "\"The student\" là người -> dùng \"who\" (hoặc \"that\"), KHÔNG dùng \"which\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "gtpr_q1",
+          "difficulty": "basic",
+          "type": "mcq",
+          "prompt_en": "Pho ___ enjoyed by visitors from all over the world.",
+          "prompt_vi": "Chọn dạng bị động hiện tại đơn đúng:",
+          "options": [
+            "is",
+            "are",
+            "does",
+            "has"
+          ],
+          "correct_answer": "is",
+          "explanation_vi": "\"Pho\" không đếm được (số ít) + V3 \"enjoyed\" -> dùng \"is enjoyed\"."
+        },
+        {
+          "id": "gtpr_q2",
+          "difficulty": "intermediate",
+          "type": "mcq",
+          "prompt_en": "The woman ___ lives next door is an English teacher.",
+          "prompt_vi": "Chọn đại từ quan hệ chỉ người:",
+          "options": [
+            "which",
+            "who",
+            "where",
+            "what"
+          ],
+          "correct_answer": "who",
+          "explanation_vi": "\"The woman\" là người làm chủ ngữ của động từ \"lives\" -> dùng \"who\"."
+        },
+        {
+          "id": "gtpr_q3",
+          "difficulty": "advanced",
+          "type": "fill",
+          "prompt_en": "This ancient pagoda ___ (build) over three hundred years ago.",
+          "prompt_vi": "Chia bị động quá khứ đơn cho \"build\":",
+          "correct_answer": "was built",
+          "accepted_answers": [
+            "was built"
+          ],
+          "explanation_vi": "\"over 300 years ago\" = quá khứ đơn; chùa được xây -> bị động \"was built\" (build-built-built)."
+        }
+      ]
+    }
+  ]
+}

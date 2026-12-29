@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: vieteng-studio
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22.14.0"
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: VAPID_SUBJECT
+        value: mailto:study@vieteng.studio
+      - key: DATABASE_URL
+        sync: false
+      - key: CRON_SECRET
+        generateValue: true
