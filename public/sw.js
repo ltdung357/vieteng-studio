@@ -1,8 +1,8 @@
-const CACHE_NAME = 'vieteng-studio-v6';
+const CACHE_NAME = 'vieteng-studio-v7';
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/styles.css?v=6',
+  '/styles.css?v=7',
   '/manifest.webmanifest',
   '/favicon.png',
   '/icons/icon-192.png',
