@@ -40,7 +40,7 @@ try {
   const a = new Client();
   const b = new Client();
 
-  // 1. Health & curriculum counts
+  // 1. Health & curriculum counts (English + Korean)
   const health = await a.req('GET', '/api/health');
   assert.equal(health.status, 200);
   assert.equal(health.data.ok, true);
@@ -49,7 +49,10 @@ try {
   assert.equal(health.data.units, 14);
   assert.equal(health.data.words, 178);
   assert.equal(health.data.grammarTopics, 14);
-  console.log('[PASS] Health & curriculum dataset integrity (14 units, 178 words, 14 grammar topics)');
+  assert.equal(health.data.koUnits, 10);
+  assert.equal(health.data.koWords, 150);
+  assert.equal(health.data.koGrammarTopics, 10);
+  console.log('[PASS] Health & EN+KO curriculum integrity (EN: 14u/178w/14g, KO: 10u/150w/10g)');
 
   // 1b. Cron tick security check
   process.env.CRON_SECRET = 'test_secret_123';
@@ -102,7 +105,47 @@ try {
   assert.equal(customUnitA.words.length, 1);
   assert.equal(customUnitA.words[0].word, 'resilient');
   assert.equal(customUnitB.words.length, 0);
-  console.log('[PASS] Custom wordbook CRUD & strict multi-user data isolation');
+
+  // 4b. Korean curriculum, Korean custom word & Korean SRS + grammar
+  assert.ok(curA.data.languages && curA.data.languages.ko);
+  assert.equal(curA.data.languages.ko.units.length, 11); // 10 TOPIK I units + custom_personal_ko
+  assert.equal(curA.data.languages.ko.grammarTopics.length, 10);
+  const koQTotal = curA.data.languages.ko.grammarTopics.reduce((acc, t) => acc + t.questions.length, 0);
+  assert.equal(koQTotal, 50);
+
+  const addCustomKo = await a.req('POST', '/api/vocab/custom', {
+    lang: 'ko',
+    word: '사랑하다',
+    ipa: '[sa-rang-ha-da]',
+    pos: 'v.',
+    meaningVi: 'yêu thương',
+    exampleEn: '가족을 사랑해요.'
+  });
+  assert.equal(addCustomKo.status, 201);
+  assert.ok(addCustomKo.data.id.startsWith('custom_kr_'));
+
+  const curA2 = await a.req('GET', '/api/curriculum');
+  const customKoA = curA2.data.languages.ko.units.find((u) => u.id === 'custom_personal_ko');
+  const customEnA2 = curA2.data.languages.en.units.find((u) => u.id === 'custom_personal');
+  assert.equal(customKoA.words.length, 1);
+  assert.equal(customKoA.words[0].word, '사랑하다');
+  assert.equal(customEnA2.words.length, 1); // EN and KO custom decks stay cleanly separated
+
+  const koEnroll = await a.req('POST', '/api/vocab/mode', { wordId: 'kr01_01', mode: 'enroll' });
+  assert.equal(koEnroll.status, 200);
+  assert.equal(koEnroll.data.progress.srsStage, 1);
+
+  const koGp = await a.req('POST', '/api/grammar/progress', {
+    topicId: 'kr_gt_1',
+    theoryCompleted: true,
+    bestScore: 5,
+    totalQuestions: 5,
+    answeredDelta: 5,
+    incrementAttempts: true
+  });
+  assert.equal(koGp.status, 200);
+  assert.equal(koGp.data.grammarProgress.kr_gt_1.bestScore, 5);
+  console.log('[PASS] Korean TOPIK I curriculum (10u/150w/10g/50q), KO custom deck, KO SRS & KO grammar');
 
   // 5. Đường thuộc từ -> SRS auto-enrollment (Flashcard + 2 of 3 modes)
   const wordId = 'evu01_13'; // mother
@@ -172,6 +215,7 @@ try {
   assert.ok(ics.data.includes('BEGIN:VEVENT'));
   assert.ok(ics.data.includes('BEGIN:VALARM'));
   assert.ok(ics.data.includes('mother'));
+  assert.ok(ics.data.includes('안녕하세요'));
   assert.ok(ics.data.includes('END:VCALENDAR'));
 
   const vapid = await a.req('GET', '/api/push/vapid-public-key');
@@ -183,7 +227,7 @@ try {
   const backup = await a.req('GET', '/api/backup');
   assert.equal(backup.status, 200);
   assert.equal(backup.data.user.username, 'alice');
-  assert.equal(backup.data.customWords.length, 1);
+  assert.equal(backup.data.customWords.length, 2);
 
   const delC = await a.req('DELETE', `/api/vocab/custom/${customId}`);
   assert.equal(delC.status, 200);

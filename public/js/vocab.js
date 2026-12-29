@@ -22,8 +22,9 @@ export function renderVocab(container, ctx) {
   }
 
   // Folder Grid View
+  const isKo = ctx.activeLang === 'ko';
   if (vocabState.view === 'folder') {
-    renderFolderGrid(container, units, state, vocabState, () => renderVocab(container, ctx));
+    renderFolderGrid(container, units, state, vocabState, isKo, () => renderVocab(container, ctx));
     return;
   }
 
@@ -66,7 +67,7 @@ export function renderVocab(container, ctx) {
       <!-- LEFT COLUMN (~44%) -->
       <div class="sd-left">
         <div class="sd-setnav">
-          <button type="button" class="btn btn-outline btn-sm" id="btn-back-folder">← Quay lại EVU Elementary</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-back-folder">← ${isKo ? 'Quay lại TOPIK I (Hàn)' : 'Quay lại EVU Elementary'}</button>
           <div class="sd-setnav-switcher">
             <button type="button" class="icon-btn" id="btn-prev-unit" ${unitIdx <= 0 ? 'disabled' : ''} title="Bộ trước">‹</button>
             <select id="sel-unit-jump" class="unit-select" aria-label="Chọn bộ từ">
@@ -345,19 +346,19 @@ export function renderVocab(container, ctx) {
     ctx.openAddWordModal(async () => {
       await refreshCurriculum();
       await refreshState();
-      vocabState.selectedUnitId = 'custom_personal';
+      vocabState.selectedUnitId = isKo ? 'custom_personal_ko' : 'custom_personal';
       renderVocab(container, ctx);
     });
   });
 }
 
-function renderFolderGrid(container, units, state, vocabState, rerender) {
+function renderFolderGrid(container, units, state, vocabState, isKo, rerender) {
   const wp = state.wordProgress || {};
   container.innerHTML = `
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px">
       <div>
-        <h2 style="margin:0;font-size:22px;font-weight:800">📘 Thư mục EVU Elementary (A1–A2)</h2>
-        <div style="font-size:13.5px;color:var(--hsk-text-muted)">Cambridge English Vocabulary in Use • Chọn bộ từ để học 8 chế độ chuẩn NavsEnglish</div>
+        <h2 style="margin:0;font-size:22px;font-weight:800">${isKo ? '🇰🇷 Thư mục Từ vựng Tiếng Hàn (TOPIK I • Sejong 1–2)' : '🇬🇧 Thư mục EVU Elementary (A1–A2)'}</h2>
+        <div style="font-size:13.5px;color:var(--hsk-text-muted)">${isKo ? '150 từ vựng cốt lõi tiếng Hàn có phiên âm đọc & phát âm chuẩn Hàn Quốc • Đủ 8 chế độ học' : 'Cambridge English Vocabulary in Use • Chọn bộ từ để học 8 chế độ chuẩn NavsEnglish'}</div>
       </div>
       <span class="chip teal">${units.length} bộ từ</span>
     </div>
@@ -718,13 +719,16 @@ function runQuizOrListenMode(container, unit, deck, allWords, mode, onExit, ctx)
 
 function runTypingOrFillMode(container, unit, deck, mode, onExit, ctx) {
   const isFill = mode === 'fill';
+  const isKo = ctx.activeLang === 'ko';
   const queue = shuffle(deck);
   let idx = 0;
   let score = 0;
 
   const makeBlankSentence = (w) => {
-    if (!w.example_en) return `Nghĩa: "${w.meaning_vi}" → Gõ từ tiếng Anh tương ứng: ___`;
-    const re = new RegExp(`\\b${w.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+    if (!w.example_en) return `Nghĩa: "${w.meaning_vi}" → Gõ từ tương ứng: ___`;
+    const escaped = w.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const isAscii = /^[a-z0-9\s'-]+$/i.test(w.word);
+    const re = isAscii ? new RegExp(`\\b${escaped}\\b`, 'i') : new RegExp(escaped, 'i');
     return re.test(w.example_en) ? w.example_en.replace(re, '______') : `${w.example_en} (Từ cần điền: ______)`;
   };
 
@@ -761,7 +765,7 @@ function runTypingOrFillMode(container, unit, deck, mode, onExit, ctx) {
         </div>
 
         <form id="tp-form" style="display:flex;gap:8px">
-          <input id="tp-input" class="input" type="text" autocomplete="off" spellcheck="false" placeholder="Nhập từ tiếng Anh..." autofocus />
+          <input id="tp-input" class="input" type="text" autocomplete="off" spellcheck="false" placeholder="${isKo ? 'Nhập từ tiếng Hàn (Hangul)...' : 'Nhập từ tiếng Anh...'}" autofocus />
           <button type="submit" class="btn btn-primary">Kiểm tra</button>
         </form>
         <div id="tp-fb"></div>
@@ -972,8 +976,8 @@ function runContextDictationMode(container, unit, onExit) {
     container.querySelector('#ctx-vi').classList.toggle('hidden', !showVi);
   });
   container.querySelector('#ctx-grade').addEventListener('click', () => {
-    const refWords = normalizeAnswer(unit.context_en || '').replace(/[^a-z0-9'\s]/g, '').split(' ').filter(Boolean);
-    const userWords = normalizeAnswer(container.querySelector('#ctx-dict-box').value).replace(/[^a-z0-9'\s]/g, '').split(' ').filter(Boolean);
+    const refWords = normalizeAnswer(unit.context_en || '').replace(/[^\p{L}\p{N}'\s]/gu, '').split(' ').filter(Boolean);
+    const userWords = normalizeAnswer(container.querySelector('#ctx-dict-box').value).replace(/[^\p{L}\p{N}'\s]/gu, '').split(' ').filter(Boolean);
     const refSet = new Set(userWords);
     const hits = refWords.filter((w) => refSet.has(w)).length;
     const pct = refWords.length ? Math.round((hits / refWords.length) * 100) : 0;

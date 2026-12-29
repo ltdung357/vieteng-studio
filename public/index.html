@@ -7,14 +7,14 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="VietEng" />
-  <title>VietEng Studio — Học Tiếng Anh Chuẩn Quốc Tế</title>
+  <title>VietEng Studio — Học Tiếng Anh &amp; Tiếng Hàn Chuẩn Quốc Tế</title>
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=5" />
+  <link rel="stylesheet" href="/styles.css?v=6" />
 </head>
 <body>
   <!-- AUTH SCREEN -->
@@ -24,7 +24,7 @@
         <div class="brand-badge">VE</div>
         <div>
           <h1>VietEng Studio</h1>
-          <p>Học tiếng Anh chuẩn Cambridge EVU &amp; SRS đa thiết bị</p>
+          <p>Học Tiếng Anh (EVU) &amp; Tiếng Hàn (TOPIK I) chuẩn quốc tế</p>
         </div>
       </div>
 
@@ -52,8 +52,8 @@
       </form>
 
       <div class="auth-features">
-        <div>✅ 178 từ EVU Elementary</div>
-        <div>✅ 14 bài Ngữ pháp A1–B1</div>
+        <div>🇬🇧 178 từ EVU + 14 Ngữ pháp</div>
+        <div>🇰🇷 150 từ TOPIK I + 10 Hangul</div>
         <div>✅ Nhắc ôn 1–3–7–14–30 ngày</div>
         <div>✅ Đồng bộ ĐT &amp; Máy tính</div>
       </div>
@@ -70,13 +70,17 @@
       <div class="nav-left">
         <div class="nav-brand" id="nav-brand-home">
           <div class="brand-badge sm">VE</div>
-          <span>VietEng Studio</span>
-          <span class="sub">EVU + SRS</span>
+          <span class="brand-title">VietEng Studio</span>
+          <span class="sub">EN + KR</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Chọn ngôn ngữ học">
+          <button type="button" class="lang-btn active" data-lang="en">🇬🇧 <span>Anh</span></button>
+          <button type="button" class="lang-btn" data-lang="ko">🇰🇷 <span>Hàn</span></button>
         </div>
         <nav class="nav-links" aria-label="Điều hướng chính">
           <button type="button" class="nav-link" data-route="dashboard">Tổng quan</button>
-          <button type="button" class="nav-link" data-route="vocab">Từ vựng EVU</button>
-          <button type="button" class="nav-link" data-route="grammar">Lộ trình Ngữ pháp</button>
+          <button type="button" class="nav-link" data-route="vocab" id="nav-vocab-label">Từ vựng EVU</button>
+          <button type="button" class="nav-link" data-route="grammar" id="nav-grammar-label">Lộ trình Ngữ pháp</button>
           <button type="button" class="nav-link" data-route="review">
             Ôn tập SRS <span id="nav-due-badge" class="nav-badge hidden">0</span>
           </button>
@@ -104,7 +108,7 @@
 
     <footer class="app-footer no-print">
       <div class="app-footer-inner">
-        <span><strong>VietEng Studio</strong> — Nền tảng học Tiếng Anh chuẩn Cambridge EVU &amp; SRS</span>
+        <span><strong>VietEng Studio</strong> — Học Tiếng Anh (EVU) &amp; Tiếng Hàn (TOPIK I) chuẩn SRS</span>
         <span class="footer-sep">•</span>
         <span>Thiết kế &amp; phát triển bởi <strong>Lê Trí Dũng</strong></span>
       </div>
@@ -139,6 +143,6 @@
   <!-- TOASTS -->
   <div id="toast-root" class="toast-container"></div>
 
-  <script type="module" src="/js/app.js?v=5"></script>
+  <script type="module" src="/js/app.js?v=6"></script>
 </body>
 </html>

@@ -20,10 +20,14 @@ export function cleanupReviewTimers() {
 
 export function renderReview(container, ctx) {
   cleanupReviewTimers();
-  const { state, curriculum, reviewState, refreshState, navigate } = ctx;
+  const { state, allLanguagesCurriculum, reviewState, refreshState, navigate } = ctx;
   const wordIndex = new Map();
-  for (const u of curriculum.units || []) {
-    for (const w of u.words || []) wordIndex.set(w.id, { ...w, unitTitle: u.title_vi });
+  for (const [langCode, langObj] of Object.entries(allLanguagesCurriculum || {})) {
+    for (const u of langObj.units || []) {
+      for (const w of u.words || []) {
+        wordIndex.set(w.id, { ...w, lang: langCode, unitTitle: `${langCode === 'ko' ? '🇰🇷' : '🇬🇧'} ${u.title_vi}` });
+      }
+    }
   }
 
   const wp = state.wordProgress || {};
@@ -216,9 +220,9 @@ function runSrsSession(container, dueList, intervals, mode, onExit) {
         ${mode === 'typing' && !revealed ? `
           <div class="card" style="text-align:center;margin-bottom:14px">
             <div class="fc-meaning">${escHtml(word.meaning_vi)}</div>
-            <div style="font-size:13.5px;color:var(--hsk-text-muted);margin-bottom:12px">Gõ từ tiếng Anh tương ứng (hoặc bấm Space để xem đáp án):</div>
+            <div style="font-size:13.5px;color:var(--hsk-text-muted);margin-bottom:12px">Gõ từ ${word.lang === 'ko' ? 'tiếng Hàn (Hangul)' : 'tiếng Anh'} tương ứng (hoặc bấm Space để xem đáp án):</div>
             <form id="srs-type-form" style="display:flex;gap:8px;max-width:460px;margin:0 auto">
-              <input id="srs-type-inp" class="input" type="text" autocomplete="off" spellcheck="false" placeholder="Nhập từ tiếng Anh..." />
+              <input id="srs-type-inp" class="input" type="text" autocomplete="off" spellcheck="false" placeholder="${word.lang === 'ko' ? 'Nhập từ tiếng Hàn...' : 'Nhập từ tiếng Anh...'}" />
               <button type="submit" class="btn btn-primary">Kiểm tra</button>
             </form>
           </div>

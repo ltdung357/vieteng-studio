@@ -8,8 +8,9 @@ export function renderGrammar(container, ctx) {
   const topics = curriculum.grammarTopics || [];
   const gp = state.grammarProgress || {};
 
+  const isKo = ctx.activeLang === 'ko';
   if (!grammarState.selectedTopicId) {
-    renderRoadmap(container, topics, gp, grammarState, () => renderGrammar(container, ctx));
+    renderRoadmap(container, topics, gp, grammarState, isKo, () => renderGrammar(container, ctx));
     return;
   }
 
@@ -17,7 +18,7 @@ export function renderGrammar(container, ctx) {
   const topic = topics[idx >= 0 ? idx : 0];
   if (!topic) {
     grammarState.selectedTopicId = null;
-    renderRoadmap(container, topics, gp, grammarState, () => renderGrammar(container, ctx));
+    renderRoadmap(container, topics, gp, grammarState, isKo, () => renderGrammar(container, ctx));
     return;
   }
 
@@ -311,25 +312,33 @@ export function renderGrammar(container, ctx) {
   });
 }
 
-function renderRoadmap(container, topics, gp, grammarState, rerender) {
+function renderRoadmap(container, topics, gp, grammarState, isKo, rerender) {
   const cefrFilter = grammarState.cefrFilter || 'ALL';
-  const levels = [
-    { code: 'A1', label: 'A1 — Nền tảng (Beginner)', desc: 'Xây dựng câu chuẩn, thì cơ bản, mạo từ, giới từ & câu hỏi.' },
-    { code: 'A2', label: 'A2 — Tiền trung cấp (Elementary)', desc: 'Quá khứ, tương lai, so sánh, động từ khuyết thiếu & hiện tại hoàn thành.' },
-    { code: 'B1', label: 'B1 — Trung cấp (Intermediate)', desc: 'Câu điều kiện và câu bị động cho giao tiếp & IELTS/TOEIC.' }
-  ];
+  const levels = isKo
+    ? [
+        { code: 'Hangul', label: 'Nhập môn — Bảng chữ cái Hangul & Phát âm', desc: 'Ghép âm, phụ âm cuối Batchim và quy tắc nối âm chuẩn Hàn.' },
+        { code: 'TOPIK 1', label: 'TOPIK I (Sơ cấp 1) — Trật tự S-O-V, Tiểu từ & Thì', desc: 'Giới thiệu bản thân, tiểu từ 은/는/이/가/을/를/에/에서, chia đuôi hiện tại, quá khứ, tương lai, phủ định.' },
+        { code: 'TOPIK 1–2', label: 'TOPIK I (Chuyển tiếp) — Giao tiếp thực chiến', desc: 'Mong muốn -고 싶다, nhờ vả -(으)세요 và rủ rê -(으)ㄹ까요?.' },
+        { code: 'TOPIK 2', label: 'TOPIK I Cấp 2 — Liên từ & Bất quy tắc', desc: 'Nối câu tự nhiên (-고, -지만, -아/어서, -(으)니까), 4 bất quy tắc và định ngữ.' }
+      ]
+    : [
+        { code: 'A1', label: 'A1 — Nền tảng (Beginner)', desc: 'Xây dựng câu chuẩn, thì cơ bản, mạo từ, giới từ & câu hỏi.' },
+        { code: 'A2', label: 'A2 — Tiền trung cấp (Elementary)', desc: 'Quá khứ, tương lai, so sánh, động từ khuyết thiếu & hiện tại hoàn thành.' },
+        { code: 'B1', label: 'B1 — Trung cấp (Intermediate)', desc: 'Câu điều kiện và câu bị động cho giao tiếp & IELTS/TOEIC.' }
+      ];
 
+  const filterCodes = ['ALL', ...levels.map((l) => l.code)];
   const doneCount = topics.filter((t) => gp[t.id]?.theoryCompleted).length;
 
   container.innerHTML = `
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px">
       <div>
-        <h2 style="margin:0;font-size:22px;font-weight:800">🧭 Lộ trình Ngữ pháp Nền tảng (CEFR A1–B1)</h2>
-        <div style="font-size:13.5px;color:var(--hsk-text-muted)">Tổng hợp chuẩn Cambridge Grammar in Use &amp; British Council • Đã hoàn thành ${doneCount}/${topics.length} bài</div>
+        <h2 style="margin:0;font-size:22px;font-weight:800">${isKo ? '🇰🇷 Lộ trình Ngữ pháp Tiếng Hàn (Hangul & TOPIK I)' : '🇬🇧 Lộ trình Ngữ pháp Tiếng Anh (CEFR A1–B1)'}</h2>
+        <div style="font-size:13.5px;color:var(--hsk-text-muted)">${isKo ? 'Chuẩn Sejong Korean 1–2 & TOPIK I' : 'Tổng hợp chuẩn Cambridge Grammar in Use & British Council'} • Đã hoàn thành ${doneCount}/${topics.length} bài</div>
       </div>
       <div class="sd-wl-filters">
-        ${['ALL', 'A1', 'A2', 'B1'].map((lv) => `
-          <button type="button" class="pill-filter ${cefrFilter === lv ? 'active' : ''}" data-cefr="${lv}">${lv === 'ALL' ? 'Tất cả' : lv}</button>
+        ${filterCodes.map((lv) => `
+          <button type="button" class="pill-filter ${cefrFilter === lv ? 'active' : ''}" data-cefr="${escHtml(lv)}">${lv === 'ALL' ? 'Tất cả' : escHtml(lv)}</button>
         `).join('')}
       </div>
     </div>
@@ -338,11 +347,12 @@ function renderRoadmap(container, topics, gp, grammarState, rerender) {
       .filter((lv) => cefrFilter === 'ALL' || cefrFilter === lv.code)
       .map((lv) => {
         const list = topics.filter((t) => t.cefr === lv.code);
+        if (list.length === 0) return '';
         return `
           <div class="cefr-group">
             <div class="cefr-head">
-              <span class="chip ${lv.code === 'A1' ? 'teal' : lv.code === 'A2' ? 'amber' : 'emerald'}">${lv.code}</span>
-              <h3>${lv.label}</h3>
+              <span class="chip ${lv.code === 'A1' || lv.code === 'Hangul' ? 'teal' : lv.code === 'A2' || lv.code === 'TOPIK 1' ? 'amber' : 'emerald'}">${escHtml(lv.code)}</span>
+              <h3>${escHtml(lv.label)}</h3>
               <span style="font-size:13px;color:var(--hsk-text-muted)">(${list.length} bài)</span>
             </div>
             <div class="roadmap-grid">

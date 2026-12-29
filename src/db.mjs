@@ -414,21 +414,23 @@ export class AppDatabase {
       synonyms: [],
       word_family: [],
       usage_note_vi: r.usage_note_vi || '',
-      isCustom: true
+      isCustom: true,
+      lang: r.id.startsWith('custom_kr_') ? 'ko' : 'en'
     }));
   }
 
   async addCustomWord(userId, w) {
-    const id = `custom_${crypto.randomBytes(6).toString('hex')}`;
+    const isKo = w.lang === 'ko';
+    const id = `${isKo ? 'custom_kr_' : 'custom_'}${crypto.randomBytes(6).toString('hex')}`;
     const now = new Date().toISOString();
     await this.driver.run(`
       INSERT INTO custom_words (
         id, user_id, word, ipa_uk, ipa_us, pos, cefr, meaning_vi,
         definition_en, example_en, example_vi, usage_note_vi, created_at
-      ) VALUES (?, ?, ?, ?, ?, ?, 'Custom', ?, '', ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, '', ?, ?, ?, ?)
     `, [
       id, userId, w.word.trim(), (w.ipa || '').trim(), (w.ipa || '').trim(),
-      (w.pos || 'n.').trim(), w.meaningVi.trim(),
+      (w.pos || 'n.').trim(), isKo ? 'Custom-KR' : 'Custom', w.meaningVi.trim(),
       (w.exampleEn || '').trim(), (w.exampleVi || '').trim(), (w.usageNoteVi || '').trim(), now
     ]);
     return id;

@@ -1,29 +1,33 @@
 import { api } from './api.js';
-import { renderDashboard } from './dashboard.js';
-import { renderGrammar } from './grammar.js';
-import { cleanupReviewTimers, renderReview } from './review.js';
-import { renderSettings } from './settings.js?v=5';
-import { configureSpeech, stopSpeech } from './speech.js';
+import { renderDashboard } from './dashboard.js?v=6';
+import { renderGrammar } from './grammar.js?v=6';
+import { cleanupReviewTimers, renderReview } from './review.js?v=6';
+import { renderSettings } from './settings.js?v=6';
+import { configureSpeech, setActiveSpeechLang, stopSpeech } from './speech.js?v=6';
 import { escHtml, showToast } from './utils.js';
-import { cleanupVocabTimers, renderVocab } from './vocab.js';
+import { cleanupVocabTimers, renderVocab } from './vocab.js?v=6';
+
+function loadSavedLang() {
+  try {
+    return localStorage.getItem('ve_active_lang') === 'ko' ? 'ko' : 'en';
+  } catch {
+    return 'en';
+  }
+}
 
 const appState = {
+  lang: loadSavedLang(),
   route: 'vocab',
   curriculum: null,
   state: null,
   deferredInstallPrompt: null,
-  vocabState: {
-    view: 'detail',
-    selectedUnitId: 'evu_01',
-    mode: null,
-    filter: 'all',
-    search: '',
-    expandedWordId: null
+  vocabStateByLang: {
+    en: { view: 'detail', selectedUnitId: 'evu_01', mode: null, filter: 'all', search: '', expandedWordId: null },
+    ko: { view: 'detail', selectedUnitId: 'kr_01', mode: null, filter: 'all', search: '', expandedWordId: null }
   },
-  grammarState: {
-    selectedTopicId: null,
-    cefrFilter: 'ALL',
-    tier: 'all'
+  grammarStateByLang: {
+    en: { selectedTopicId: null, cefrFilter: 'ALL', tier: 'all' },
+    ko: { selectedTopicId: null, cefrFilter: 'ALL', tier: 'all' }
   },
   reviewState: {
     inSession: false,
@@ -31,6 +35,40 @@ const appState = {
     filter: 'all'
   }
 };
+
+function getAllLanguagesCurriculum() {
+  if (!appState.curriculum) return {};
+  if (appState.curriculum.languages) return appState.curriculum.languages;
+  return { en: appState.curriculum };
+}
+
+function getActiveCurriculum() {
+  const all = getAllLanguagesCurriculum();
+  return all[appState.lang] || all.en || appState.curriculum;
+}
+
+function setLanguage(lang) {
+  const next = lang === 'ko' ? 'ko' : 'en';
+  cleanupVocabTimers();
+  cleanupReviewTimers();
+  stopSpeech();
+  appState.lang = next;
+  setActiveSpeechLang(next);
+  try { localStorage.setItem('ve_active_lang', next); } catch { /* ignore */ }
+  updateLangButtons();
+  if (appState.state) {
+    renderActiveView();
+    showToast(next === 'ko' ? '🇰🇷 Đã chuyển sang chế độ học Tiếng Hàn (TOPIK I)' : '🇬🇧 Đã chuyển sang chế độ học Tiếng Anh (EVU)', 'ok');
+  }
+}
+
+function updateLangButtons() {
+  document.querySelectorAll('.lang-btn').forEach((b) => {
+    b.classList.toggle('active', b.dataset.lang === appState.lang);
+  });
+  const vocabLabel = document.getElementById('nav-vocab-label');
+  if (vocabLabel) vocabLabel.textContent = appState.lang === 'ko' ? 'Từ vựng Hàn' : 'Từ vựng EVU';
+}
 
 // ===== PWA Service Worker, Auto Install Banner & iOS Guide =====
 if ('serviceWorker' in navigator) {
@@ -229,13 +267,18 @@ function renderActiveView() {
   document.querySelectorAll('.nav-link, .mob-tab').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.route === appState.route);
   });
+  updateLangButtons();
+  setActiveSpeechLang(appState.lang);
 
   const main = document.getElementById('app-main');
   const ctx = {
+    activeLang: appState.lang,
+    setLanguage,
     state: appState.state,
-    curriculum: appState.curriculum,
-    vocabState: appState.vocabState,
-    grammarState: appState.grammarState,
+    curriculum: getActiveCurriculum(),
+    allLanguagesCurriculum: getAllLanguagesCurriculum(),
+    vocabState: appState.vocabStateByLang[appState.lang],
+    grammarState: appState.grammarStateByLang[appState.lang],
     reviewState: appState.reviewState,
     deferredInstallPrompt: appState.deferredInstallPrompt,
     canInstallPwa: !isStandalonePwa() && (Boolean(appState.deferredInstallPrompt) || isIosDevice()),
@@ -263,19 +306,20 @@ function closeModal() {
 }
 
 function openAddWordModal(onCreated) {
+  const isKo = appState.lang === 'ko';
   const root = document.getElementById('modal-root');
   root.classList.remove('hidden');
   root.innerHTML = `
     <div class="modal-card">
       <div class="modal-head">
-        <h3>➕ Thêm từ vựng vào Sổ từ cá nhân</h3>
+        <h3>➕ Thêm từ ${isKo ? 'Tiếng Hàn 🇰🇷' : 'Tiếng Anh 🇬🇧'} vào Sổ từ cá nhân</h3>
         <button type="button" class="icon-btn" id="mod-close">✕</button>
       </div>
       <form id="add-word-form">
         <div style="display:grid;grid-template-columns:2fr 1fr;gap:10px">
           <div class="form-group">
-            <label>Từ tiếng Anh *</label>
-            <input name="word" class="input" required placeholder="vd: deadline" />
+            <label>${isKo ? 'Từ tiếng Hàn (Hangul) *' : 'Từ tiếng Anh *'}</label>
+            <input name="word" class="input" required placeholder="${isKo ? 'vd: 사랑하다' : 'vd: deadline'}" />
           </div>
           <div class="form-group">
             <label>Loại từ</label>
@@ -290,25 +334,25 @@ function openAddWordModal(onCreated) {
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
           <div class="form-group">
-            <label>Phiên âm IPA</label>
-            <input name="ipa" class="input" placeholder="vd: /ˈded.laɪn/" />
+            <label>${isKo ? 'Phiên âm (Romanization)' : 'Phiên âm IPA'}</label>
+            <input name="ipa" class="input" placeholder="${isKo ? 'vd: [sa-rang-ha-da]' : 'vd: /ˈded.laɪn/'}" />
           </div>
           <div class="form-group">
             <label>Nghĩa tiếng Việt *</label>
-            <input name="meaningVi" class="input" required placeholder="vd: hạn chót" />
+            <input name="meaningVi" class="input" required placeholder="${isKo ? 'vd: yêu thương' : 'vd: hạn chót'}" />
           </div>
         </div>
         <div class="form-group">
-          <label>Câu ví dụ tiếng Anh</label>
-          <input name="exampleEn" class="input" placeholder="We must meet the project deadline." />
+          <label>${isKo ? 'Câu ví dụ tiếng Hàn' : 'Câu ví dụ tiếng Anh'}</label>
+          <input name="exampleEn" class="input" placeholder="${isKo ? '가족을 정말 사랑해요.' : 'We must meet the project deadline.'}" />
         </div>
         <div class="form-group">
           <label>Dịch câu ví dụ</label>
-          <input name="exampleVi" class="input" placeholder="Chúng ta phải kịp hạn chót dự án." />
+          <input name="exampleVi" class="input" placeholder="${isKo ? 'Tôi thật sự yêu thương gia đình.' : 'Chúng ta phải kịp hạn chót dự án.'}" />
         </div>
         <div class="form-group">
           <label>Ghi chú cách dùng</label>
-          <input name="usageNoteVi" class="input" placeholder="Hay đi với: meet a deadline, miss a deadline" />
+          <input name="usageNoteVi" class="input" placeholder="${isKo ? 'Chia đuôi 요: 사랑해요' : 'Hay đi với: meet a deadline, miss a deadline'}" />
         </div>
         <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px">
           <button type="button" class="btn btn-outline" id="mod-cancel">Hủy</button>
@@ -326,9 +370,9 @@ function openAddWordModal(onCreated) {
     e.preventDefault();
     const fd = new FormData(e.target);
     try {
-      await api.addCustomWord(Object.fromEntries(fd.entries()));
+      await api.addCustomWord({ ...Object.fromEntries(fd.entries()), lang: appState.lang });
       closeModal();
-      showToast('Đã thêm từ mới vào Sổ từ cá nhân!', 'ok');
+      showToast(`Đã thêm từ mới vào Sổ từ ${isKo ? 'Tiếng Hàn' : 'Tiếng Anh'}!`, 'ok');
       if (onCreated) await onCreated();
     } catch (err) {
       showToast(err.message, 'err');
@@ -343,10 +387,10 @@ function openSearchModal() {
   root.innerHTML = `
     <div class="modal-card">
       <div class="modal-head">
-        <h3>🔍 Tìm kiếm nhanh Từ vựng &amp; Ngữ pháp</h3>
+        <h3>🔍 Tìm kiếm nhanh (Tiếng Anh &amp; Tiếng Hàn)</h3>
         <button type="button" class="icon-btn" id="mod-close">✕</button>
       </div>
-      <input id="global-search-inp" class="input" type="search" placeholder="Gõ từ tiếng Anh, nghĩa tiếng Việt hoặc bài ngữ pháp..." autofocus />
+      <input id="global-search-inp" class="input" type="search" placeholder="Gõ từ Anh/Hàn, phiên âm, nghĩa Việt hoặc bài ngữ pháp..." autofocus />
       <div id="global-search-results" style="margin-top:12px;display:flex;flex-direction:column;gap:8px"></div>
     </div>
   `;
@@ -358,27 +402,34 @@ function openSearchModal() {
   const resBox = root.querySelector('#global-search-results');
   inp.focus();
 
+  const allLangs = getAllLanguagesCurriculum();
+
   const renderResults = (q) => {
     const clean = q.trim().toLowerCase();
     if (!clean) {
-      resBox.innerHTML = `<div style="font-size:13px;color:var(--hsk-text-muted);padding:12px 4px">Nhập từ khóa (ví dụ: <code>family</code>, <code>mother</code>, <code>to be</code>, <code>passive</code>)...</div>`;
+      resBox.innerHTML = `<div style="font-size:13px;color:var(--hsk-text-muted);padding:12px 4px">Nhập từ khóa Anh hoặc Hàn (ví dụ: <code>mother</code>, <code>안녕</code>, <code>김치</code>, <code>hangul</code>, <code>to be</code>)...</div>`;
       return;
     }
 
     const wordHits = [];
-    for (const u of appState.curriculum.units || []) {
-      for (const w of u.words || []) {
-        if (`${w.word} ${w.meaning_vi}`.toLowerCase().includes(clean)) {
-          wordHits.push({ word: w, unit: u });
-          if (wordHits.length >= 10) break;
+    const grammarHits = [];
+    for (const [langCode, langData] of Object.entries(allLangs)) {
+      for (const u of langData.units || []) {
+        for (const w of u.words || []) {
+          if (`${w.word} ${w.ipa_uk || ''} ${w.meaning_vi}`.toLowerCase().includes(clean)) {
+            wordHits.push({ langCode, word: w, unit: u });
+            if (wordHits.length >= 12) break;
+          }
+        }
+        if (wordHits.length >= 12) break;
+      }
+      for (const t of langData.grammarTopics || []) {
+        if (`${t.title_vi} ${t.title_en} ${t.summary_vi}`.toLowerCase().includes(clean)) {
+          grammarHits.push({ langCode, topic: t });
+          if (grammarHits.length >= 8) break;
         }
       }
-      if (wordHits.length >= 10) break;
     }
-
-    const grammarHits = (appState.curriculum.grammarTopics || [])
-      .filter((t) => `${t.title_vi} ${t.title_en} ${t.summary_vi}`.toLowerCase().includes(clean))
-      .slice(0, 6);
 
     if (wordHits.length === 0 && grammarHits.length === 0) {
       resBox.innerHTML = `<div style="font-size:13.5px;color:var(--hsk-text-muted);padding:12px 4px">Không tìm thấy kết quả nào cho "${escHtml(q)}".</div>`;
@@ -386,18 +437,18 @@ function openSearchModal() {
     }
 
     resBox.innerHTML = `
-      ${wordHits.map(({ word, unit }) => `
-        <button type="button" class="mode-tile" data-jump-unit="${escHtml(unit.id)}" data-jump-word="${escHtml(word.id)}">
-          <span>📘</span>
+      ${wordHits.map(({ langCode, word, unit }) => `
+        <button type="button" class="mode-tile" data-jump-lang="${langCode}" data-jump-unit="${escHtml(unit.id)}" data-jump-word="${escHtml(word.id)}">
+          <span>${langCode === 'ko' ? '🇰🇷' : '🇬🇧'}</span>
           <div>
             <strong>${escHtml(word.word)} <span style="color:var(--hsk-primary-hover);font-weight:600">${escHtml(word.ipa_uk || '')}</span> — ${escHtml(word.meaning_vi)}</strong>
             <small>${escHtml(unit.title_en)} (${escHtml(unit.title_vi)})</small>
           </div>
         </button>
       `).join('')}
-      ${grammarHits.map((t) => `
-        <button type="button" class="mode-tile" data-jump-topic="${escHtml(t.id)}">
-          <span>🧭</span>
+      ${grammarHits.map(({ langCode, topic: t }) => `
+        <button type="button" class="mode-tile" data-jump-lang="${langCode}" data-jump-topic="${escHtml(t.id)}">
+          <span>${langCode === 'ko' ? '🇰🇷' : '🧭'}</span>
           <div>
             <strong>${escHtml(t.title_vi)}</strong>
             <small>Ngữ pháp ${escHtml(t.cefr)} • ${escHtml(t.title_en)}</small>
@@ -408,17 +459,25 @@ function openSearchModal() {
 
     resBox.querySelectorAll('[data-jump-unit]').forEach((b) => {
       b.addEventListener('click', () => {
-        appState.vocabState.view = 'detail';
-        appState.vocabState.mode = null;
-        appState.vocabState.selectedUnitId = b.dataset.jumpUnit;
-        appState.vocabState.expandedWordId = b.dataset.jumpWord;
+        const lc = b.dataset.jumpLang || 'en';
+        appState.lang = lc;
+        setActiveSpeechLang(lc);
+        try { localStorage.setItem('ve_active_lang', lc); } catch { /* ignore */ }
+        appState.vocabStateByLang[lc].view = 'detail';
+        appState.vocabStateByLang[lc].mode = null;
+        appState.vocabStateByLang[lc].selectedUnitId = b.dataset.jumpUnit;
+        appState.vocabStateByLang[lc].expandedWordId = b.dataset.jumpWord;
         closeModal();
         navigate('vocab');
       });
     });
     resBox.querySelectorAll('[data-jump-topic]').forEach((b) => {
       b.addEventListener('click', () => {
-        appState.grammarState.selectedTopicId = b.dataset.jumpTopic;
+        const lc = b.dataset.jumpLang || 'en';
+        appState.lang = lc;
+        setActiveSpeechLang(lc);
+        try { localStorage.setItem('ve_active_lang', lc); } catch { /* ignore */ }
+        appState.grammarStateByLang[lc].selectedTopicId = b.dataset.jumpTopic;
         closeModal();
         navigate('grammar');
       });
@@ -509,6 +568,10 @@ function setupGlobalNav() {
   document.querySelectorAll('[data-route]').forEach((btn) => {
     btn.addEventListener('click', () => navigate(btn.dataset.route));
   });
+  document.querySelectorAll('.lang-btn').forEach((btn) => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+  });
+  updateLangButtons();
   document.getElementById('nav-brand-home').addEventListener('click', () => navigate('dashboard'));
   document.getElementById('btn-open-search').addEventListener('click', openSearchModal);
   document.getElementById('pwa-banner-action')?.addEventListener('click', triggerInstallPwa);

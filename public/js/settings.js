@@ -1,5 +1,5 @@
 import { api } from './api.js';
-import { configureSpeech, listEnglishVoices, speakEnglish } from './speech.js';
+import { configureSpeech, listEnglishVoices, speakEnglish, speakText } from './speech.js';
 import { escHtml, showToast, urlBase64ToUint8Array } from './utils.js';
 
 export function renderSettings(container, ctx) {
@@ -108,7 +108,8 @@ export function renderSettings(container, ctx) {
 
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
           <button type="submit" class="btn btn-primary">💾 Lưu cài đặt</button>
-          <button type="button" class="btn btn-outline" id="btn-test-tts">🔊 Nghe thử giọng đọc</button>
+          <button type="button" class="btn btn-outline" id="btn-test-tts">🇬🇧 Nghe thử giọng Anh</button>
+          <button type="button" class="btn btn-soft" id="btn-test-tts-ko">🇰🇷 Nghe thử giọng Hàn</button>
         </div>
       </form>
 
@@ -131,11 +132,11 @@ export function renderSettings(container, ctx) {
           </div>
         </div>
         <p style="margin:0 0 10px;font-size:14px;color:var(--hsk-text-secondary)">
-          <strong>VietEng Studio</strong> là ứng dụng web học Tiếng Anh dành riêng cho người Việt, được xây dựng bởi <strong>Lê Trí Dũng</strong> nhằm giúp người học ghi nhớ từ vựng bền vững và nắm chắc ngữ pháp nền tảng trên cả điện thoại lẫn máy tính.
+          <strong>VietEng Studio</strong> là ứng dụng web học <strong>Tiếng Anh &amp; Tiếng Hàn</strong> dành riêng cho người Việt, được xây dựng bởi <strong>Lê Trí Dũng</strong> nhằm giúp người học ghi nhớ từ vựng bền vững và nắm chắc ngữ pháp nền tảng trên cả điện thoại lẫn máy tính.
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
-          <span class="chip teal">📘 178 từ Cambridge EVU Elementary (14 Units)</span>
-          <span class="chip emerald">🧭 14 bài Ngữ pháp A1–B1 + 60 câu bài tập</span>
+          <span class="chip teal">🇬🇧 178 từ EVU + 14 bài Ngữ pháp A1–B1</span>
+          <span class="chip emerald">🇰🇷 150 từ TOPIK I + 10 bài Hangul–Sơ cấp</span>
           <span class="chip amber">⏰ Nhắc ôn SRS 1–3–7–14–30–60 ngày</span>
           <span class="chip">👤 Tác giả: Lê Trí Dũng</span>
         </div>
@@ -156,7 +157,15 @@ export function renderSettings(container, ctx) {
       ttsVoice: container.querySelector('#set-voice').value,
       ttsRate: Number(rateInput.value)
     });
-    speakEnglish('Welcome to VietEng Studio. Practice English every day to remember words forever!');
+    speakEnglish('Welcome to VietEng Studio. Practice English every day to remember words forever!', { lang: 'en' });
+  });
+
+  container.querySelector('#btn-test-tts-ko')?.addEventListener('click', () => {
+    configureSpeech({
+      ttsVoice: container.querySelector('#set-voice').value,
+      ttsRate: Number(rateInput.value)
+    });
+    speakText('안녕하세요? VietEng Studio에서 한국어를 매일 즐겁게 공부해 보세요!', { lang: 'ko' });
   });
 
   container.querySelector('#settings-form').addEventListener('submit', async (e) => {

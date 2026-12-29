@@ -26,19 +26,41 @@ function loadCurriculum() {
     ? localDataDir
     : fallbackDataDir;
 
-  const vocabRaw = JSON.parse(fs.readFileSync(path.join(dataDir, 'vocab_evu_elementary.json'), 'utf8'));
-  const grammarRaw = JSON.parse(fs.readFileSync(path.join(dataDir, 'grammar_foundation.json'), 'utf8'));
+  const vocabEn = JSON.parse(fs.readFileSync(path.join(dataDir, 'vocab_evu_elementary.json'), 'utf8'));
+  const grammarEn = JSON.parse(fs.readFileSync(path.join(dataDir, 'grammar_foundation.json'), 'utf8'));
+
+  const koVocabPath = path.join(dataDir, 'vocab_korean_topik1.json');
+  const koGrammarPath = path.join(dataDir, 'grammar_korean_topik1.json');
+  const vocabKo = fs.existsSync(koVocabPath)
+    ? JSON.parse(fs.readFileSync(koVocabPath, 'utf8'))
+    : { curriculum: 'TOPIK I', units: [] };
+  const grammarKo = fs.existsSync(koGrammarPath)
+    ? JSON.parse(fs.readFileSync(koGrammarPath, 'utf8'))
+    : { curriculum: 'TOPIK I Grammar', topics: [] };
 
   const wordMap = new Map();
-  for (const unit of vocabRaw.units || []) {
+  let enWordCount = 0;
+  let koWordCount = 0;
+  for (const unit of vocabEn.units || []) {
     for (const w of unit.words || []) {
-      wordMap.set(w.id, { ...w, unitId: unit.id, unitTitle: unit.title_en });
+      wordMap.set(w.id, { ...w, lang: 'en', unitId: unit.id, unitTitle: unit.title_en });
+      enWordCount += 1;
+    }
+  }
+  for (const unit of vocabKo.units || []) {
+    for (const w of unit.words || []) {
+      wordMap.set(w.id, { ...w, lang: 'ko', unitId: unit.id, unitTitle: unit.title_en });
+      koWordCount += 1;
     }
   }
 
   return {
-    vocab: vocabRaw,
-    grammar: grammarRaw,
+    vocab: vocabEn,
+    grammar: grammarEn,
+    vocabKo,
+    grammarKo,
+    enWordCount,
+    koWordCount,
     wordMap
   };
 }
@@ -240,8 +262,11 @@ export async function createApp(options = {}) {
       author: 'Lê Trí Dũng',
       dbDialect: appDb.dialect,
       units: (curriculum.vocab.units || []).length,
-      words: curriculum.wordMap.size,
-      grammarTopics: (curriculum.grammar.topics || []).length
+      words: curriculum.enWordCount,
+      grammarTopics: (curriculum.grammar.topics || []).length,
+      koUnits: (curriculum.vocabKo.units || []).length,
+      koWords: curriculum.koWordCount,
+      koGrammarTopics: (curriculum.grammarKo.topics || []).length
     });
   });
 
@@ -288,35 +313,81 @@ export async function createApp(options = {}) {
     return res.json({ user: req.user || null });
   });
 
-  // ---- Curriculum ----
+  // ---- Curriculum (English + Korean) ----
   app.get('/api/curriculum', requireAuth, async (req, res) => {
-    const customWords = await appDb.getCustomWords(req.user.id);
-    const units = [
+    const allCustomWords = await appDb.getCustomWords(req.user.id);
+    const customEn = allCustomWords.filter((w) => w.lang !== 'ko');
+    const customKo = allCustomWords.filter((w) => w.lang === 'ko');
+
+    const enUnits = [
       ...(curriculum.vocab.units || []),
       {
         id: 'custom_personal',
         order: (curriculum.vocab.units || []).length + 1,
-        title_en: 'Unit Cá nhân · Sổ từ của bạn',
-        title_vi: 'Từ vựng tự thêm',
+        title_en: 'Unit Cá nhân · Sổ từ Tiếng Anh',
+        title_vi: 'Từ vựng tự thêm (EN)',
         cefr: 'Custom',
         source: 'Sổ từ cá nhân đồng bộ đa thiết bị',
         description_vi: 'Các từ vựng tiếng Anh bạn tự thêm từ công việc, phim ảnh hoặc bài đọc — học đủ 8 chế độ và tự nhắc ôn SRS.',
-        context_title: 'Your Personal Vocabulary Notebook',
-        context_en: customWords.length
-          ? customWords.map((w) => w.example_en || `Remember the word ${w.word}.`).join(' ')
-          : 'Add your own words to build a personalized English study deck.',
-        context_vi: customWords.length
-          ? 'Các câu ví dụ từ sổ từ cá nhân của bạn.'
-          : 'Hãy bấm "+ Thêm từ mới" để lưu từ vựng bạn gặp hằng ngày.',
+        context_title: 'Your Personal English Notebook',
+        context_en: customEn.length
+          ? customEn.map((w) => w.example_en || `Remember the word ${w.word}.`).join(' ')
+          : 'Add your own English words to build a personalized study deck.',
+        context_vi: customEn.length
+          ? 'Các câu ví dụ từ sổ từ tiếng Anh cá nhân của bạn.'
+          : 'Hãy bấm "+ Thêm từ mới" để lưu từ vựng tiếng Anh bạn gặp hằng ngày.',
         isCustomUnit: true,
-        words: customWords
+        words: customEn
       }
     ];
+
+    const koUnits = [
+      ...(curriculum.vocabKo.units || []),
+      {
+        id: 'custom_personal_ko',
+        order: (curriculum.vocabKo.units || []).length + 1,
+        title_en: 'Bài Cá nhân · 나의 한국어 단어장',
+        title_vi: 'Sổ từ Tiếng Hàn tự thêm',
+        cefr: 'Custom-KR',
+        source: 'Sổ từ tiếng Hàn cá nhân đồng bộ đa thiết bị',
+        description_vi: 'Các từ vựng tiếng Hàn (Hangul) bạn tự thêm từ phim Hàn, công việc hoặc bài đọc — học đủ 8 chế độ và nhắc ôn SRS.',
+        context_title: '나의 한국어 단어장 (Sổ từ Tiếng Hàn của bạn)',
+        context_en: customKo.length
+          ? customKo.map((w) => w.example_en || `${w.word}.`).join(' ')
+          : '새로운 한국어 단어를 추가해서 매일 복습해 보세요.',
+        context_vi: customKo.length
+          ? 'Các câu ví dụ từ sổ từ tiếng Hàn cá nhân của bạn.'
+          : 'Hãy bấm "+ Thêm từ mới" để lưu từ vựng tiếng Hàn bạn gặp hằng ngày.',
+        isCustomUnit: true,
+        words: customKo
+      }
+    ];
+
     res.json({
       vocabCurriculum: curriculum.vocab.curriculum,
       grammarCurriculum: curriculum.grammar.curriculum,
-      units,
-      grammarTopics: curriculum.grammar.topics || []
+      units: enUnits,
+      grammarTopics: curriculum.grammar.topics || [],
+      languages: {
+        en: {
+          code: 'en',
+          label: 'Tiếng Anh',
+          flag: '🇬🇧',
+          vocabCurriculum: curriculum.vocab.curriculum,
+          grammarCurriculum: curriculum.grammar.curriculum,
+          units: enUnits,
+          grammarTopics: curriculum.grammar.topics || []
+        },
+        ko: {
+          code: 'ko',
+          label: 'Tiếng Hàn',
+          flag: '🇰🇷',
+          vocabCurriculum: curriculum.vocabKo.curriculum,
+          grammarCurriculum: curriculum.grammarKo.curriculum,
+          units: koUnits,
+          grammarTopics: curriculum.grammarKo.topics || []
+        }
+      }
     });
   });
 
@@ -413,11 +484,12 @@ export async function createApp(options = {}) {
 
   // ---- Custom Words CRUD ----
   app.post('/api/vocab/custom', requireAuth, async (req, res) => {
-    const { word, ipa, pos, meaningVi, exampleEn, exampleVi, usageNoteVi } = req.body || {};
+    const { word, ipa, pos, meaningVi, exampleEn, exampleVi, usageNoteVi, lang } = req.body || {};
     if (!word || !String(word).trim() || !meaningVi || !String(meaningVi).trim()) {
-      return res.status(400).json({ error: 'Vui lòng nhập ít nhất Từ tiếng Anh và Nghĩa tiếng Việt.' });
+      return res.status(400).json({ error: 'Vui lòng nhập ít nhất Từ vựng và Nghĩa tiếng Việt.' });
     }
     const id = await appDb.addCustomWord(req.user.id, {
+      lang: lang === 'ko' ? 'ko' : 'en',
       word: String(word).slice(0, 80),
       ipa: String(ipa || '').slice(0, 80),
       pos: String(pos || 'n.').slice(0, 20),
