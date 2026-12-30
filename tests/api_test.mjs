@@ -44,6 +44,7 @@ try {
   const health = await a.req('GET', '/api/health');
   assert.equal(health.status, 200);
   assert.equal(health.data.ok, true);
+  assert.equal(health.data.dbReady, true);
   assert.equal(health.data.author, 'Lê Trí Dũng');
   assert.equal(health.data.dbDialect, 'sqlite');
   assert.equal(health.data.units, 14);

@@ -224,16 +224,76 @@ export async function createApp(options = {}) {
   const databaseUrl = options.databaseUrl ?? (options.dbPath ? '' : (process.env.DATABASE_URL || ''));
   const dbPath = options.dbPath || process.env.DB_PATH || path.join(__dirname, 'storage', 'vieteng_web.db');
   const appDb = new AppDatabase({ dbPath, databaseUrl });
-  await appDb.init();
-
   const curriculum = loadCurriculum();
   const pushManager = new PushManager(appDb);
-  await pushManager.init();
+
+  // Database init runs in the background with retries so the HTTP port binds instantly
+  // (Render marks a service unhealthy / returns 502 if the port is not open quickly,
+  // and Neon Free can take several seconds to wake from scale-to-zero).
+  let dbReady = false;
+  let lastInitError = '';
+  const readyPromise = (async () => {
+    const maxAttempts = 8;
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      try {
+        await appDb.init();
+        await pushManager.init();
+        dbReady = true;
+        lastInitError = '';
+        console.log(`[VietEng] Database ready (${appDb.dialect}) after ${attempt} attempt(s).`);
+        return true;
+      } catch (err) {
+        lastInitError = String(err?.message || err);
+        console.warn(`[VietEng] DB init attempt ${attempt}/${maxAttempts} failed: ${lastInitError}`);
+        if (attempt === maxAttempts) throw err;
+        await new Promise((r) => setTimeout(r, Math.min(2000 * attempt, 10000)));
+      }
+    }
+    return false;
+  })();
+  readyPromise.catch(() => { /* surfaced via /api/health and 503 responses */ });
+
+  if (options.waitForReady !== false) {
+    await readyPromise;
+  }
 
   const app = express();
   app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(express.json({ limit: '1mb' }));
+
+  // ---- Health (answers immediately, even while the database is still waking up) ----
+  app.get('/api/health', (_req, res) => {
+    res.json({
+      ok: true,
+      dbReady,
+      app: 'VietEng Studio WebApp',
+      author: 'Lê Trí Dũng',
+      dbDialect: appDb.dialect,
+      units: (curriculum.vocab.units || []).length,
+      words: curriculum.enWordCount,
+      grammarTopics: (curriculum.grammar.topics || []).length,
+      koUnits: (curriculum.vocabKo.units || []).length,
+      koWords: curriculum.koWordCount,
+      koGrammarTopics: (curriculum.grammarKo.topics || []).length,
+      ...(dbReady ? {} : { initError: lastInitError ? 'Database is waking up' : undefined })
+    });
+  });
+
+  // ---- Readiness gate: API calls wait (up to 25s) for the database instead of failing ----
+  app.use(async (req, res, next) => {
+    if (dbReady || !req.path.startsWith('/api/')) return next();
+    try {
+      await Promise.race([
+        readyPromise,
+        new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 25000))
+      ]);
+      return next();
+    } catch {
+      res.setHeader('Retry-After', '5');
+      return res.status(503).json({ error: 'Máy chủ đang khởi động cơ sở dữ liệu, vui lòng thử lại sau vài giây.' });
+    }
+  });
 
   // Attach authenticated user if session cookie valid
   app.use(async (req, _res, next) => {
@@ -254,21 +314,6 @@ export async function createApp(options = {}) {
     return next();
   }
 
-  // ---- Health ----
-  app.get('/api/health', (_req, res) => {
-    res.json({
-      ok: true,
-      app: 'VietEng Studio WebApp',
-      author: 'Lê Trí Dũng',
-      dbDialect: appDb.dialect,
-      units: (curriculum.vocab.units || []).length,
-      words: curriculum.enWordCount,
-      grammarTopics: (curriculum.grammar.topics || []).length,
-      koUnits: (curriculum.vocabKo.units || []).length,
-      koWords: curriculum.koWordCount,
-      koGrammarTopics: (curriculum.grammarKo.topics || []).length
-    });
-  });
 
   // ---- Auth ----
   app.post('/api/auth/register', async (req, res) => {
@@ -656,7 +701,7 @@ export async function createApp(options = {}) {
   });
 
   if (!options.disableScheduler) {
-    pushManager.startScheduler(countDueForUser);
+    readyPromise.then(() => pushManager.startScheduler(countDueForUser)).catch(() => {});
   }
 
   return { app, appDb, pushManager, curriculum };
@@ -671,7 +716,7 @@ if (isMain) {
 
   const port = Number.parseInt(process.env.PORT || '3000', 10);
   const host = process.env.HOST || '0.0.0.0';
-  const { app, appDb } = await createApp();
+  const { app, appDb } = await createApp({ waitForReady: false });
   app.listen(port, host, () => {
     console.log(`VietEng Studio WebApp (${appDb.dialect}) running at http://localhost:${port}`);
   });
